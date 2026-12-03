@@ -660,7 +660,7 @@ def find_wsgust_column_index(columns):
     for column_index, column_name in enumerate(columns):
         normalized_name = str(column_name).strip()
         if (
-            normalized_name in {'最大瞬間風(m/s)', '最大瞬間風'}
+            normalized_name in {'最大瞬間風(m/s) ', '最大瞬間風'}
             or 'WSGust' in normalized_name
         ):
             return column_index
