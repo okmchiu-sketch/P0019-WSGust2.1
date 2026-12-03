@@ -1,0 +1,1722 @@
+2026-09-10 15:39:33,734 - INFO - 開始檢查 CODIS 資料完整性: 測站數=155, 開始時間=2026-07-10-01, 結束時間=2026-07-10-17
+2026-09-10 15:39:33,849 - WARNING - CODIS 資料完整性檢查發現 3 筆缺漏，獨立 Log: C:\Python\P0019-WSGust2.0\LOG\CODIS缺漏觀測站_20260910_153933.log
+2026-09-10 15:39:35,854 - WARNING - 使用者確認忽略 CODIS 資料缺漏並繼續執行
+2026-09-10 15:39:36,359 - INFO - ==================================================
+2026-09-10 15:39:36,359 - INFO - 執行開始 - P0019-WSGust
+2026-09-10 15:39:36,359 - INFO - ==================================================
+2026-09-10 15:39:36,359 - INFO - 正在讀取config文件: C:\Python\P0019-WSGust2.0\config-codis.ini
+2026-09-10 15:39:36,361 - INFO - 輸入目錄: C:\Python\P0019-WSGust2.0\CODIS
+2026-09-10 15:39:36,361 - INFO - 輸出目錄: C:\Python\P0019-WSGust2.0\OUTPUT
+2026-09-10 15:39:36,361 - INFO - 輸出檔案: merged_WSGust.xlsx
+2026-09-10 15:39:36,361 - INFO - 保單觀測站檔案: C:\Python\P0019-WSGust2.0\香蕉參數險_保單觀測站資訊.xlsx
+2026-09-10 15:39:36,361 - INFO - 允許測站代號數: 155
+2026-09-10 15:39:36,361 - INFO - Log目錄: C:\Python\P0019-WSGust2.0\LOG
+2026-09-10 15:39:36,363 - INFO - 已移除前次風速合併檔案: C:\Python\P0019-WSGust2.0\OUTPUT\merged_WSGust.xlsx
+2026-09-10 15:39:36,391 - INFO - Skip CSV not listed in policy stations: 12J990-2026-05-11.csv
+2026-09-10 15:39:36,393 - INFO - Skip CSV not listed in policy stations: 12Q980-2026-05-11.csv
+2026-09-10 15:39:36,393 - INFO - Skip CSV not listed in policy stations: 42HA10-2026-05-11.csv
+2026-09-10 15:39:36,393 - INFO - Skip CSV not listed in policy stations: 466930-2026-05-11.csv
+2026-09-10 15:39:36,393 - INFO - Skip CSV not listed in policy stations: 466940-2026-05-11.csv
+2026-09-10 15:39:36,393 - INFO - Skip CSV not listed in policy stations: 466950-2026-05-11.csv
+2026-09-10 15:39:36,393 - INFO - Skip CSV not listed in policy stations: 466990-2026-05-11.csv
+2026-09-10 15:39:36,393 - INFO - Skip CSV not listed in policy stations: 467050-2026-05-11.csv
+2026-09-10 15:39:36,393 - INFO - Skip CSV not listed in policy stations: 467080-2026-05-11.csv
+2026-09-10 15:39:36,394 - INFO - Skip CSV not listed in policy stations: 467110-2026-05-11.csv
+2026-09-10 15:39:36,394 - INFO - Skip CSV not listed in policy stations: 467270-2026-05-11.csv
+2026-09-10 15:39:36,394 - INFO - Skip CSV not listed in policy stations: 467280-2026-05-11.csv
+2026-09-10 15:39:36,394 - INFO - Skip CSV not listed in policy stations: 467300-2026-05-11.csv
+2026-09-10 15:39:36,394 - INFO - Skip CSV not listed in policy stations: 467350-2026-05-10.csv
+2026-09-10 15:39:36,394 - INFO - Skip CSV not listed in policy stations: 467350-2026-05-11.csv
+2026-09-10 15:39:36,394 - INFO - Skip CSV not listed in policy stations: 467410-2026-05-10.csv
+2026-09-10 15:39:36,394 - INFO - Skip CSV not listed in policy stations: 467410-2026-05-11.csv
+2026-09-10 15:39:36,394 - INFO - Skip CSV not listed in policy stations: 467420-2026-05-10.csv
+2026-09-10 15:39:36,394 - INFO - Skip CSV not listed in policy stations: 467420-2026-05-11.csv
+2026-09-10 15:39:36,394 - INFO - Skip CSV not listed in policy stations: 467480-2026-05-10.csv
+2026-09-10 15:39:36,394 - INFO - Skip CSV not listed in policy stations: 467480-2026-05-11.csv
+2026-09-10 15:39:36,394 - INFO - Skip CSV not listed in policy stations: 467490-2026-05-10.csv
+2026-09-10 15:39:36,394 - INFO - Skip CSV not listed in policy stations: 467490-2026-05-11.csv
+2026-09-10 15:39:36,394 - INFO - Skip CSV not listed in policy stations: 467530-2026-05-10.csv
+2026-09-10 15:39:36,394 - INFO - Skip CSV not listed in policy stations: 467530-2026-05-11.csv
+2026-09-10 15:39:36,394 - INFO - Skip CSV not listed in policy stations: 467540-2026-05-10.csv
+2026-09-10 15:39:36,394 - INFO - Skip CSV not listed in policy stations: 467540-2026-05-11.csv
+2026-09-10 15:39:36,394 - INFO - Skip CSV not listed in policy stations: 467550-2026-05-10.csv
+2026-09-10 15:39:36,394 - INFO - Skip CSV not listed in policy stations: 467571-2026-05-10.csv
+2026-09-10 15:39:36,394 - INFO - Skip CSV not listed in policy stations: 467571-2026-05-11.csv
+2026-09-10 15:39:36,398 - INFO - Skip CSV not listed in policy stations: 467590-2026-05-10.csv
+2026-09-10 15:39:36,398 - INFO - Skip CSV not listed in policy stations: 467590-2026-05-11.csv
+2026-09-10 15:39:36,398 - INFO - Skip CSV not listed in policy stations: 467610-2026-05-10.csv
+2026-09-10 15:39:36,398 - INFO - Skip CSV not listed in policy stations: 467610-2026-05-11.csv
+2026-09-10 15:39:36,398 - INFO - Skip CSV not listed in policy stations: 467620-2026-05-10.csv
+2026-09-10 15:39:36,398 - INFO - Skip CSV not listed in policy stations: 467620-2026-05-11.csv
+2026-09-10 15:39:36,398 - INFO - Skip CSV not listed in policy stations: 467650-2026-05-10.csv
+2026-09-10 15:39:36,398 - INFO - Skip CSV not listed in policy stations: 467650-2026-05-11.csv
+2026-09-10 15:39:36,398 - INFO - Skip CSV not listed in policy stations: 467790-2026-05-11.csv
+2026-09-10 15:39:36,398 - INFO - Skip CSV not listed in policy stations: 467990-2026-05-11.csv
+2026-09-10 15:39:36,398 - INFO - Skip CSV not listed in policy stations: 72AI40-2026-05-11.csv
+2026-09-10 15:39:36,398 - INFO - Skip CSV not listed in policy stations: 72C440-2026-05-11.csv
+2026-09-10 15:39:36,398 - INFO - Skip CSV not listed in policy stations: 72D080-2026-05-11.csv
+2026-09-10 15:39:36,398 - INFO - Skip CSV not listed in policy stations: 72D680-2026-05-11.csv
+2026-09-10 15:39:36,398 - INFO - Skip CSV not listed in policy stations: 72G600-2026-05-11.csv
+2026-09-10 15:39:36,398 - INFO - Skip CSV not listed in policy stations: 72HA00-2026-05-11.csv
+2026-09-10 15:39:36,398 - INFO - Skip CSV not listed in policy stations: 72M360-2026-05-11.csv
+2026-09-10 15:39:36,398 - INFO - Skip CSV not listed in policy stations: 72M700-2026-05-11.csv
+2026-09-10 15:39:36,398 - INFO - Skip CSV not listed in policy stations: 72N240-2026-05-11.csv
+2026-09-10 15:39:36,398 - INFO - Skip CSV not listed in policy stations: 72U480-2026-05-11.csv
+2026-09-10 15:39:36,398 - INFO - Skip CSV not listed in policy stations: 82A750-2026-05-11.csv
+2026-09-10 15:39:36,398 - INFO - Skip CSV not listed in policy stations: 82C160-2026-05-11.csv
+2026-09-10 15:39:36,398 - INFO - Skip CSV not listed in policy stations: 82H320-2026-05-11.csv
+2026-09-10 15:39:36,398 - INFO - Skip CSV not listed in policy stations: 82H840-2026-05-11.csv
+2026-09-10 15:39:36,398 - INFO - Skip CSV not listed in policy stations: A2C560-2026-05-11.csv
+2026-09-10 15:39:36,398 - INFO - Skip CSV not listed in policy stations: A2K360-2026-05-11.csv
+2026-09-10 15:39:36,398 - INFO - Skip CSV not listed in policy stations: B2E890-2026-05-11.csv
+2026-09-10 15:39:36,398 - INFO - Skip CSV not listed in policy stations: B2N890-2026-05-11.csv
+2026-09-10 15:39:36,405 - INFO - Skip CSV not listed in policy stations: B2Q810-2026-05-11.csv
+2026-09-10 15:39:36,405 - INFO - Skip CSV not listed in policy stations: B2U990-2026-05-11.csv
+2026-09-10 15:39:36,405 - INFO - Skip CSV not listed in policy stations: C0AG80-2026-05-10.csv
+2026-09-10 15:39:36,405 - INFO - Skip CSV not listed in policy stations: C0AH00-2026-05-10.csv
+2026-09-10 15:39:36,405 - INFO - Skip CSV not listed in policy stations: C0AH70-2026-05-10.csv
+2026-09-10 15:39:36,405 - INFO - Skip CSV not listed in policy stations: C0AH80-2026-05-10.csv
+2026-09-10 15:39:36,405 - INFO - Skip CSV not listed in policy stations: C0AH90-2026-05-10.csv
+2026-09-10 15:39:36,405 - INFO - Skip CSV not listed in policy stations: C0AI00-2026-05-10.csv
+2026-09-10 15:39:36,405 - INFO - Skip CSV not listed in policy stations: C0AJ30-2026-05-10.csv
+2026-09-10 15:39:36,405 - INFO - Skip CSV not listed in policy stations: C0C490-2026-05-10.csv
+2026-09-10 15:39:36,405 - INFO - Skip CSV not listed in policy stations: C0C490-2026-05-11.csv
+2026-09-10 15:39:36,405 - INFO - Skip CSV not listed in policy stations: C0C620-2026-05-11.csv
+2026-09-10 15:39:36,405 - INFO - Skip CSV not listed in policy stations: C0C630-2026-05-11.csv
+2026-09-10 15:39:36,405 - INFO - Skip CSV not listed in policy stations: C0C650-2026-05-11.csv
+2026-09-10 15:39:36,407 - INFO - Skip CSV not listed in policy stations: C0C660-2026-05-11.csv
+2026-09-10 15:39:36,407 - INFO - Skip CSV not listed in policy stations: C0C670-2026-05-11.csv
+2026-09-10 15:39:36,407 - INFO - Skip CSV not listed in policy stations: C0C680-2026-05-11.csv
+2026-09-10 15:39:36,407 - INFO - Skip CSV not listed in policy stations: C0C700-2026-05-11.csv
+2026-09-10 15:39:36,407 - INFO - Skip CSV not listed in policy stations: C0C710-2026-05-11.csv
+2026-09-10 15:39:36,407 - INFO - Skip CSV not listed in policy stations: C0C720-2026-05-11.csv
+2026-09-10 15:39:36,407 - INFO - Skip CSV not listed in policy stations: C0C730-2026-05-11.csv
+2026-09-10 15:39:36,407 - INFO - Skip CSV not listed in policy stations: C0C740-2026-05-10.csv
+2026-09-10 15:39:36,407 - INFO - Skip CSV not listed in policy stations: C0C740-2026-05-11.csv
+2026-09-10 15:39:36,407 - INFO - Skip CSV not listed in policy stations: C0C750-2026-05-10.csv
+2026-09-10 15:39:36,407 - INFO - Skip CSV not listed in policy stations: C0C750-2026-05-11.csv
+2026-09-10 15:39:36,407 - INFO - Skip CSV not listed in policy stations: C0C790-2026-05-10.csv
+2026-09-10 15:39:36,407 - INFO - Skip CSV not listed in policy stations: C0C790-2026-05-11.csv
+2026-09-10 15:39:36,407 - INFO - Skip CSV not listed in policy stations: C0C800-2026-05-10.csv
+2026-09-10 15:39:36,407 - INFO - Skip CSV not listed in policy stations: C0C800-2026-05-11.csv
+2026-09-10 15:39:36,407 - INFO - Skip CSV not listed in policy stations: C0D360-2026-05-10.csv
+2026-09-10 15:39:36,407 - INFO - Skip CSV not listed in policy stations: C0D360-2026-05-11.csv
+2026-09-10 15:39:36,407 - INFO - Skip CSV not listed in policy stations: C0D550-2026-05-10.csv
+2026-09-10 15:39:36,407 - INFO - Skip CSV not listed in policy stations: C0D550-2026-05-11.csv
+2026-09-10 15:39:36,407 - INFO - Skip CSV not listed in policy stations: C0D560-2026-05-10.csv
+2026-09-10 15:39:36,407 - INFO - Skip CSV not listed in policy stations: C0D560-2026-05-11.csv
+2026-09-10 15:39:36,407 - INFO - Skip CSV not listed in policy stations: C0D590-2026-05-10.csv
+2026-09-10 15:39:36,407 - INFO - Skip CSV not listed in policy stations: C0D590-2026-05-11.csv
+2026-09-10 15:39:36,407 - INFO - Skip CSV not listed in policy stations: C0D650-2026-05-10.csv
+2026-09-10 15:39:36,407 - INFO - Skip CSV not listed in policy stations: C0D650-2026-05-11.csv
+2026-09-10 15:39:36,407 - INFO - Skip CSV not listed in policy stations: C0D660-2026-05-10.csv
+2026-09-10 15:39:36,407 - INFO - Skip CSV not listed in policy stations: C0D660-2026-05-11.csv
+2026-09-10 15:39:36,407 - INFO - Skip CSV not listed in policy stations: C0D670-2026-05-10.csv
+2026-09-10 15:39:36,407 - INFO - Skip CSV not listed in policy stations: C0D670-2026-05-11.csv
+2026-09-10 15:39:36,407 - INFO - Skip CSV not listed in policy stations: C0D680-2026-05-10.csv
+2026-09-10 15:39:36,407 - INFO - Skip CSV not listed in policy stations: C0D680-2026-05-11.csv
+2026-09-10 15:39:36,407 - INFO - Skip CSV not listed in policy stations: C0D690-2026-05-10.csv
+2026-09-10 15:39:36,407 - INFO - Skip CSV not listed in policy stations: C0D690-2026-05-11.csv
+2026-09-10 15:39:36,407 - INFO - Skip CSV not listed in policy stations: C0D700-2026-05-10.csv
+2026-09-10 15:39:36,407 - INFO - Skip CSV not listed in policy stations: C0D700-2026-05-11.csv
+2026-09-10 15:39:36,407 - INFO - Skip CSV not listed in policy stations: C0D750-2026-05-11.csv
+2026-09-10 15:39:36,407 - INFO - Skip CSV not listed in policy stations: C0D760-2026-05-11.csv
+2026-09-10 15:39:36,407 - INFO - Skip CSV not listed in policy stations: C0E550-2026-05-11.csv
+2026-09-10 15:39:36,407 - INFO - Skip CSV not listed in policy stations: C0E570-2026-05-11.csv
+2026-09-10 15:39:36,407 - INFO - Skip CSV not listed in policy stations: C0E590-2026-05-11.csv
+2026-09-10 15:39:36,407 - INFO - Skip CSV not listed in policy stations: C0E610-2026-05-11.csv
+2026-09-10 15:39:36,407 - INFO - Skip CSV not listed in policy stations: C0E730-2026-05-11.csv
+2026-09-10 15:39:36,407 - INFO - Skip CSV not listed in policy stations: C0E740-2026-05-11.csv
+2026-09-10 15:39:36,407 - INFO - Skip CSV not listed in policy stations: C0E750-2026-05-11.csv
+2026-09-10 15:39:36,415 - INFO - Skip CSV not listed in policy stations: C0E780-2026-05-11.csv
+2026-09-10 15:39:36,415 - INFO - Skip CSV not listed in policy stations: C0E791-2026-05-11.csv
+2026-09-10 15:39:36,415 - INFO - Skip CSV not listed in policy stations: C0E810-2026-05-11.csv
+2026-09-10 15:39:36,415 - INFO - Skip CSV not listed in policy stations: C0E820-2026-05-11.csv
+2026-09-10 15:39:36,415 - INFO - Skip CSV not listed in policy stations: C0E830-2026-05-11.csv
+2026-09-10 15:39:36,415 - INFO - Skip CSV not listed in policy stations: C0E850-2026-05-11.csv
+2026-09-10 15:39:36,415 - INFO - Skip CSV not listed in policy stations: C0E870-2026-05-11.csv
+2026-09-10 15:39:36,415 - INFO - Skip CSV not listed in policy stations: C0E910-2026-05-11.csv
+2026-09-10 15:39:36,415 - INFO - Skip CSV not listed in policy stations: C0E920-2026-05-11.csv
+2026-09-10 15:39:36,415 - INFO - Skip CSV not listed in policy stations: C0E930-2026-05-11.csv
+2026-09-10 15:39:36,415 - INFO - Skip CSV not listed in policy stations: C0E940-2026-05-11.csv
+2026-09-10 15:39:36,415 - INFO - Skip CSV not listed in policy stations: C0E950-2026-05-11.csv
+2026-09-10 15:39:36,415 - INFO - Skip CSV not listed in policy stations: C0E960-2026-05-11.csv
+2026-09-10 15:39:36,415 - INFO - Skip CSV not listed in policy stations: C0F0A0-2026-05-11.csv
+2026-09-10 15:39:36,417 - INFO - Skip CSV not listed in policy stations: C0F0C0-2026-05-11.csv
+2026-09-10 15:39:36,417 - INFO - Skip CSV not listed in policy stations: C0F0D0-2026-05-11.csv
+2026-09-10 15:39:36,417 - INFO - Skip CSV not listed in policy stations: C0F0E0-2026-05-11.csv
+2026-09-10 15:39:36,417 - INFO - Skip CSV not listed in policy stations: C0F970-2026-05-11.csv
+2026-09-10 15:39:36,417 - INFO - Skip CSV not listed in policy stations: C0F9I0-2026-05-11.csv
+2026-09-10 15:39:36,417 - INFO - Skip CSV not listed in policy stations: C0F9K0-2026-05-11.csv
+2026-09-10 15:39:36,417 - INFO - Skip CSV not listed in policy stations: C0F9L0-2026-05-11.csv
+2026-09-10 15:39:36,419 - INFO - Skip CSV not listed in policy stations: C0F9O0-2026-05-11.csv
+2026-09-10 15:39:36,419 - INFO - Skip CSV not listed in policy stations: C0F9P0-2026-05-11.csv
+2026-09-10 15:39:36,419 - INFO - Skip CSV not listed in policy stations: C0F9Q0-2026-05-11.csv
+2026-09-10 15:39:36,419 - INFO - Skip CSV not listed in policy stations: C0F9R0-2026-05-11.csv
+2026-09-10 15:39:36,419 - INFO - Skip CSV not listed in policy stations: C0F9S0-2026-05-11.csv
+2026-09-10 15:39:36,419 - INFO - Skip CSV not listed in policy stations: C0F9T0-2026-05-11.csv
+2026-09-10 15:39:36,419 - INFO - Skip CSV not listed in policy stations: C0F9U0-2026-05-11.csv
+2026-09-10 15:39:36,419 - INFO - Skip CSV not listed in policy stations: C0F9V0-2026-05-11.csv
+2026-09-10 15:39:36,419 - INFO - Skip CSV not listed in policy stations: C0F9X0-2026-05-11.csv
+2026-09-10 15:39:36,420 - INFO - Skip CSV not listed in policy stations: C0F9Y0-2026-05-11.csv
+2026-09-10 15:39:36,420 - INFO - Skip CSV not listed in policy stations: C0F9Z0-2026-05-11.csv
+2026-09-10 15:39:36,420 - INFO - Skip CSV not listed in policy stations: C0FA10-2026-05-11.csv
+2026-09-10 15:39:36,420 - INFO - Skip CSV not listed in policy stations: C0FA20-2026-05-11.csv
+2026-09-10 15:39:36,420 - INFO - Skip CSV not listed in policy stations: C0FA30-2026-05-11.csv
+2026-09-10 15:39:36,420 - INFO - Skip CSV not listed in policy stations: C0FA40-2026-05-11.csv
+2026-09-10 15:39:36,420 - INFO - Skip CSV not listed in policy stations: C0FA60-2026-05-11.csv
+2026-09-10 15:39:36,420 - INFO - Skip CSV not listed in policy stations: C0FA70-2026-05-11.csv
+2026-09-10 15:39:36,420 - INFO - Skip CSV not listed in policy stations: C0FA80-2026-05-11.csv
+2026-09-10 15:39:36,420 - INFO - Skip CSV not listed in policy stations: C0FA90-2026-05-11.csv
+2026-09-10 15:39:36,420 - INFO - Skip CSV not listed in policy stations: C0FB00-2026-05-11.csv
+2026-09-10 15:39:36,420 - INFO - Skip CSV not listed in policy stations: C0FB10-2026-05-11.csv
+2026-09-10 15:39:36,420 - INFO - Skip CSV not listed in policy stations: C0FB20-2026-05-11.csv
+2026-09-10 15:39:36,420 - INFO - Skip CSV not listed in policy stations: C0FB30-2026-05-11.csv
+2026-09-10 15:39:36,420 - INFO - Skip CSV not listed in policy stations: C0FB40-2026-05-11.csv
+2026-09-10 15:39:36,420 - INFO - Skip CSV not listed in policy stations: C0FB70-2026-05-11.csv
+2026-09-10 15:39:36,420 - INFO - Skip CSV not listed in policy stations: C0G620-2026-05-11.csv
+2026-09-10 15:39:36,420 - INFO - Skip CSV not listed in policy stations: C0G660-2026-05-11.csv
+2026-09-10 15:39:36,420 - INFO - Skip CSV not listed in policy stations: C0G720-2026-05-11.csv
+2026-09-10 15:39:36,420 - INFO - Skip CSV not listed in policy stations: C0G730-2026-05-11.csv
+2026-09-10 15:39:36,420 - INFO - Skip CSV not listed in policy stations: C0G740-2026-05-11.csv
+2026-09-10 15:39:36,420 - INFO - Skip CSV not listed in policy stations: C0G770-2026-05-11.csv
+2026-09-10 15:39:36,423 - INFO - Skip CSV not listed in policy stations: C0G780-2026-05-11.csv
+2026-09-10 15:39:36,423 - INFO - Skip CSV not listed in policy stations: C0G800-2026-05-11.csv
+2026-09-10 15:39:36,423 - INFO - Skip CSV not listed in policy stations: C0G810-2026-05-11.csv
+2026-09-10 15:39:36,423 - INFO - Skip CSV not listed in policy stations: C0G820-2026-05-11.csv
+2026-09-10 15:39:36,423 - INFO - Skip CSV not listed in policy stations: C0G830-2026-05-11.csv
+2026-09-10 15:39:36,423 - INFO - Skip CSV not listed in policy stations: C0G860-2026-05-11.csv
+2026-09-10 15:39:36,425 - INFO - Skip CSV not listed in policy stations: C0R890-2026-05-10.csv
+2026-09-10 15:39:36,425 - INFO - Skip CSV not listed in policy stations: C0R900-2026-05-10.csv
+2026-09-10 15:39:36,425 - INFO - Skip CSV not listed in policy stations: C0S970-2026-05-10.csv
+2026-09-10 15:39:36,425 - INFO - Skip CSV not listed in policy stations: C0S980-2026-05-10.csv
+2026-09-10 15:39:36,425 - INFO - Skip CSV not listed in policy stations: C0S990-2026-05-10.csv
+2026-09-10 15:39:36,425 - INFO - Skip CSV not listed in policy stations: C0SA30-2026-05-10.csv
+2026-09-10 15:39:36,425 - INFO - Skip CSV not listed in policy stations: C0SA80-2026-05-10.csv
+2026-09-10 15:39:36,425 - INFO - Skip CSV not listed in policy stations: C0SA90-2026-05-10.csv
+2026-09-10 15:39:36,425 - INFO - Skip CSV not listed in policy stations: C0SB60-2026-05-10.csv
+2026-09-10 15:39:36,425 - INFO - Skip CSV not listed in policy stations: C0SB70-2026-05-10.csv
+2026-09-10 15:39:36,425 - INFO - Skip CSV not listed in policy stations: C0T9I0-2026-05-10.csv
+2026-09-10 15:39:36,425 - INFO - Skip CSV not listed in policy stations: C0T9M0-2026-05-10.csv
+2026-09-10 15:39:36,425 - INFO - Skip CSV not listed in policy stations: C0TA80-2026-05-10.csv
+2026-09-10 15:39:36,425 - INFO - Skip CSV not listed in policy stations: C0TA80-2026-05-11.csv
+2026-09-10 15:39:36,425 - INFO - Skip CSV not listed in policy stations: C0TB40-2026-05-11.csv
+2026-09-10 15:39:36,425 - INFO - Skip CSV not listed in policy stations: C0U520-2026-05-11.csv
+2026-09-10 15:39:36,425 - INFO - Skip CSV not listed in policy stations: C0U600-2026-05-11.csv
+2026-09-10 15:39:36,425 - INFO - Skip CSV not listed in policy stations: C0U650-2026-05-11.csv
+2026-09-10 15:39:36,425 - INFO - Skip CSV not listed in policy stations: C0U710-2026-05-11.csv
+2026-09-10 15:39:36,425 - INFO - Skip CSV not listed in policy stations: C0U720-2026-05-11.csv
+2026-09-10 15:39:36,425 - INFO - Skip CSV not listed in policy stations: C0U750-2026-05-11.csv
+2026-09-10 15:39:36,425 - INFO - Skip CSV not listed in policy stations: C0U760-2026-05-11.csv
+2026-09-10 15:39:36,425 - INFO - Skip CSV not listed in policy stations: C0U770-2026-05-11.csv
+2026-09-10 15:39:36,425 - INFO - Skip CSV not listed in policy stations: C0U780-2026-05-11.csv
+2026-09-10 15:39:36,425 - INFO - Skip CSV not listed in policy stations: C0U860-2026-05-10.csv
+2026-09-10 15:39:36,425 - INFO - Skip CSV not listed in policy stations: C0U860-2026-05-11.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0U870-2026-05-10.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0U870-2026-05-11.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0U890-2026-05-10.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0U890-2026-05-11.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0U900-2026-05-10.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0U900-2026-05-11.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0U910-2026-05-10.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0U910-2026-05-11.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0U940-2026-05-10.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0U940-2026-05-11.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0U950-2026-05-10.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0U950-2026-05-11.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0U960-2026-05-10.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0U960-2026-05-11.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0U970-2026-05-10.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0U970-2026-05-11.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0U980-2026-05-10.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0U980-2026-05-11.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0U990-2026-05-10.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0U990-2026-05-11.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0UA00-2026-05-10.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0UA00-2026-05-11.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0UA10-2026-05-10.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0UA10-2026-05-11.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0UA20-2026-05-10.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0UA20-2026-05-11.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0UA30-2026-05-10.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0UA30-2026-05-11.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0UA40-2026-05-11.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0UA50-2026-05-11.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0UA60-2026-05-11.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0UA70-2026-05-11.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0UA80-2026-05-11.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0UA90-2026-05-11.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0UB00-2026-05-11.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0UB10-2026-05-11.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0UB20-2026-05-11.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0UB60-2026-05-11.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0UB70-2026-05-11.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0UB80-2026-05-11.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0UB90-2026-05-11.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0V210-2026-05-11.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0V400-2026-05-11.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0V450-2026-05-11.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0V490-2026-05-11.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0V530-2026-05-11.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0V610-2026-05-11.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0V620-2026-05-11.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0V630-2026-05-11.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0V640-2026-05-11.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0V650-2026-05-11.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0V660-2026-05-11.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0V690-2026-05-11.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0V700-2026-05-11.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0V710-2026-05-11.csv
+2026-09-10 15:39:36,435 - INFO - Skip CSV not listed in policy stations: C0V720-2026-05-11.csv
+2026-09-10 15:39:36,445 - INFO - Skip CSV not listed in policy stations: C0V750-2026-05-11.csv
+2026-09-10 15:39:36,446 - INFO - Skip CSV not listed in policy stations: C0V810-2026-05-11.csv
+2026-09-10 15:39:36,447 - INFO - Skip CSV not listed in policy stations: C0V840-2026-05-11.csv
+2026-09-10 15:39:36,447 - INFO - Skip CSV not listed in policy stations: C0V850-2026-05-11.csv
+2026-09-10 15:39:36,447 - INFO - Skip CSV not listed in policy stations: C0V860-2026-05-11.csv
+2026-09-10 15:39:36,447 - INFO - Skip CSV not listed in policy stations: C0V870-2026-05-11.csv
+2026-09-10 15:39:36,447 - INFO - Skip CSV not listed in policy stations: C0V880-2026-05-11.csv
+2026-09-10 15:39:36,447 - INFO - Skip CSV not listed in policy stations: C0V890-2026-05-11.csv
+2026-09-10 15:39:36,447 - INFO - Skip CSV not listed in policy stations: C0W110-2026-05-11.csv
+2026-09-10 15:39:36,447 - INFO - Skip CSV not listed in policy stations: C0W120-2026-05-11.csv
+2026-09-10 15:39:36,447 - INFO - Skip CSV not listed in policy stations: C0W140-2026-05-11.csv
+2026-09-10 15:39:36,449 - INFO - Skip CSV not listed in policy stations: C0W150-2026-05-11.csv
+2026-09-10 15:39:36,449 - INFO - Skip CSV not listed in policy stations: C0W160-2026-05-11.csv
+2026-09-10 15:39:36,449 - INFO - Skip CSV not listed in policy stations: C0W180-2026-05-11.csv
+2026-09-10 15:39:36,449 - INFO - Skip CSV not listed in policy stations: C0W190-2026-05-11.csv
+2026-09-10 15:39:36,449 - INFO - Skip CSV not listed in policy stations: C0W200-2026-05-11.csv
+2026-09-10 15:39:36,449 - INFO - Skip CSV not listed in policy stations: C0W220-2026-05-11.csv
+2026-09-10 15:39:36,449 - INFO - Skip CSV not listed in policy stations: C0W240-2026-05-11.csv
+2026-09-10 15:39:36,449 - INFO - Skip CSV not listed in policy stations: C0X050-2026-05-11.csv
+2026-09-10 15:39:36,449 - INFO - Skip CSV not listed in policy stations: C0X080-2026-05-11.csv
+2026-09-10 15:39:36,449 - INFO - Skip CSV not listed in policy stations: C0X100-2026-05-11.csv
+2026-09-10 15:39:36,449 - INFO - Skip CSV not listed in policy stations: C0X110-2026-05-11.csv
+2026-09-10 15:39:36,449 - INFO - Skip CSV not listed in policy stations: C0X120-2026-05-11.csv
+2026-09-10 15:39:36,451 - INFO - Skip CSV not listed in policy stations: C0X130-2026-05-11.csv
+2026-09-10 15:39:36,451 - INFO - Skip CSV not listed in policy stations: C0X140-2026-05-11.csv
+2026-09-10 15:39:36,451 - INFO - Skip CSV not listed in policy stations: C0X150-2026-05-11.csv
+2026-09-10 15:39:36,451 - INFO - Skip CSV not listed in policy stations: C0X160-2026-05-11.csv
+2026-09-10 15:39:36,451 - INFO - Skip CSV not listed in policy stations: C0X170-2026-05-11.csv
+2026-09-10 15:39:36,451 - INFO - Skip CSV not listed in policy stations: C0X190-2026-05-11.csv
+2026-09-10 15:39:36,451 - INFO - Skip CSV not listed in policy stations: C2A540-2026-05-11.csv
+2026-09-10 15:39:36,451 - INFO - Skip CSV not listed in policy stations: C2A560-2026-05-11.csv
+2026-09-10 15:39:36,451 - INFO - Skip CSV not listed in policy stations: C2A650-2026-05-11.csv
+2026-09-10 15:39:36,451 - INFO - Skip CSV not listed in policy stations: C2A660-2026-05-11.csv
+2026-09-10 15:39:36,451 - INFO - Skip CSV not listed in policy stations: C2A880-2026-05-11.csv
+2026-09-10 15:39:36,451 - INFO - Skip CSV not listed in policy stations: C2A920-2026-05-11.csv
+2026-09-10 15:39:36,451 - INFO - Skip CSV not listed in policy stations: C2AA10-2026-05-11.csv
+2026-09-10 15:39:36,451 - INFO - Skip CSV not listed in policy stations: C2AK30-2026-05-11.csv
+2026-09-10 15:39:36,451 - INFO - Skip CSV not listed in policy stations: C2AK40-2026-05-11.csv
+2026-09-10 15:39:36,451 - INFO - Skip CSV not listed in policy stations: C2C410-2026-05-11.csv
+2026-09-10 15:39:36,451 - INFO - Skip CSV not listed in policy stations: C2C480-2026-05-11.csv
+2026-09-10 15:39:36,451 - INFO - Skip CSV not listed in policy stations: C2C590-2026-05-11.csv
+2026-09-10 15:39:36,451 - INFO - Skip CSV not listed in policy stations: C2C810-2026-05-11.csv
+2026-09-10 15:39:36,454 - INFO - Skip CSV not listed in policy stations: C2C830-2026-05-11.csv
+2026-09-10 15:39:36,454 - INFO - Skip CSV not listed in policy stations: C2D480-2026-05-11.csv
+2026-09-10 15:39:36,454 - INFO - Skip CSV not listed in policy stations: C2D720-2026-05-11.csv
+2026-09-10 15:39:36,454 - INFO - Skip CSV not listed in policy stations: C2D730-2026-05-11.csv
+2026-09-10 15:39:36,454 - INFO - Skip CSV not listed in policy stations: C2D770-2026-05-11.csv
+2026-09-10 15:39:36,454 - INFO - Skip CSV not listed in policy stations: C2D790-2026-05-11.csv
+2026-09-10 15:39:36,454 - INFO - Skip CSV not listed in policy stations: C2E420-2026-05-11.csv
+2026-09-10 15:39:36,454 - INFO - Skip CSV not listed in policy stations: C2E430-2026-05-11.csv
+2026-09-10 15:39:36,456 - INFO - Skip CSV not listed in policy stations: C2E520-2026-05-11.csv
+2026-09-10 15:39:36,456 - INFO - Skip CSV not listed in policy stations: C2E540-2026-05-11.csv
+2026-09-10 15:39:36,456 - INFO - Skip CSV not listed in policy stations: C2E880-2026-05-11.csv
+2026-09-10 15:39:36,456 - INFO - Skip CSV not listed in policy stations: C2E970-2026-05-11.csv
+2026-09-10 15:39:36,456 - INFO - Skip CSV not listed in policy stations: C2E980-2026-05-11.csv
+2026-09-10 15:39:36,456 - INFO - Skip CSV not listed in policy stations: C2E990-2026-05-11.csv
+2026-09-10 15:39:36,456 - INFO - Skip CSV not listed in policy stations: C2EA10-2026-05-11.csv
+2026-09-10 15:39:36,456 - INFO - Skip CSV not listed in policy stations: C2F000-2026-05-11.csv
+2026-09-10 15:39:36,456 - INFO - Skip CSV not listed in policy stations: C2F860-2026-05-11.csv
+2026-09-10 15:39:36,456 - INFO - Skip CSV not listed in policy stations: C2F930-2026-05-11.csv
+2026-09-10 15:39:36,456 - INFO - Skip CSV not listed in policy stations: C2F990-2026-05-11.csv
+2026-09-10 15:39:36,456 - INFO - Skip CSV not listed in policy stations: C2FA00-2026-05-11.csv
+2026-09-10 15:39:36,456 - INFO - Skip CSV not listed in policy stations: C2FB50-2026-05-11.csv
+2026-09-10 15:39:36,456 - INFO - Skip CSV not listed in policy stations: U2HA40-2026-05-10.csv
+2026-09-10 15:39:36,456 - INFO - 根據日期範圍篩選: 2026-07-10-01 至 2026-07-10-17
+2026-09-10 15:39:36,456 - INFO - 過濾後 152 個CSV檔案
+2026-09-10 15:39:36,456 - INFO - 正在處理: 12Q970-2026-07-10.csv
+2026-09-10 15:39:36,476 - INFO - 完成: 12Q970-2026-07-10.csv - 觀測站: 12Q970 - WSGust 欄位索引: 8
+2026-09-10 15:39:36,476 - INFO - 正在處理: 467290-2026-07-10.csv
+2026-09-10 15:39:36,491 - INFO - 完成: 467290-2026-07-10.csv - 觀測站: 467290 - WSGust 欄位索引: 8
+2026-09-10 15:39:36,491 - INFO - 正在處理: 467441-2026-07-10.csv
+2026-09-10 15:39:36,503 - INFO - 完成: 467441-2026-07-10.csv - 觀測站: 467441 - WSGust 欄位索引: 8
+2026-09-10 15:39:36,503 - INFO - 正在處理: 467660-2026-07-10.csv
+2026-09-10 15:39:36,518 - INFO - 完成: 467660-2026-07-10.csv - 觀測站: 467660 - WSGust 欄位索引: 8
+2026-09-10 15:39:36,518 - INFO - 正在處理: 72K220-2026-07-10.csv
+2026-09-10 15:39:36,527 - INFO - 完成: 72K220-2026-07-10.csv - 觀測站: 72K220 - WSGust 欄位索引: 8
+2026-09-10 15:39:36,527 - INFO - 正在處理: 72N100-2026-07-10.csv
+2026-09-10 15:39:36,537 - INFO - 完成: 72N100-2026-07-10.csv - 觀測站: 72N100 - WSGust 欄位索引: 8
+2026-09-10 15:39:36,537 - INFO - 正在處理: 72Q010-2026-07-10.csv
+2026-09-10 15:39:36,547 - INFO - 完成: 72Q010-2026-07-10.csv - 觀測站: 72Q010 - WSGust 欄位索引: 8
+2026-09-10 15:39:36,547 - INFO - 正在處理: 72S200-2026-07-10.csv
+2026-09-10 15:39:36,569 - INFO - 完成: 72S200-2026-07-10.csv - 觀測站: 72S200 - WSGust 欄位索引: 8
+2026-09-10 15:39:36,569 - INFO - 正在處理: 72S590-2026-07-10.csv
+2026-09-10 15:39:36,578 - INFO - 完成: 72S590-2026-07-10.csv - 觀測站: 72S590 - WSGust 欄位索引: 8
+2026-09-10 15:39:36,578 - INFO - 正在處理: 72T250-2026-07-10.csv
+2026-09-10 15:39:36,593 - INFO - 完成: 72T250-2026-07-10.csv - 觀測站: 72T250 - WSGust 欄位索引: 8
+2026-09-10 15:39:36,593 - INFO - 正在處理: 72V140-2026-07-10.csv
+2026-09-10 15:39:36,605 - INFO - 完成: 72V140-2026-07-10.csv - 觀測站: 72V140 - WSGust 欄位索引: 8
+2026-09-10 15:39:36,605 - INFO - 正在處理: 82S580-2026-07-10.csv
+2026-09-10 15:39:36,617 - INFO - 完成: 82S580-2026-07-10.csv - 觀測站: 82S580 - WSGust 欄位索引: 8
+2026-09-10 15:39:36,619 - INFO - 正在處理: A2K570-2026-07-10.csv
+2026-09-10 15:39:36,630 - INFO - 完成: A2K570-2026-07-10.csv - 觀測站: A2K570 - WSGust 欄位索引: 8
+2026-09-10 15:39:36,630 - INFO - 正在處理: A2K630-2026-07-10.csv
+2026-09-10 15:39:36,640 - INFO - 完成: A2K630-2026-07-10.csv - 觀測站: A2K630 - WSGust 欄位索引: 8
+2026-09-10 15:39:36,640 - INFO - 正在處理: A2N290-2026-07-10.csv
+2026-09-10 15:39:36,650 - INFO - 完成: A2N290-2026-07-10.csv - 觀測站: A2N290 - WSGust 欄位索引: 8
+2026-09-10 15:39:36,650 - INFO - 正在處理: C0D540-2026-07-10.csv
+2026-09-10 15:39:36,662 - INFO - 完成: C0D540-2026-07-10.csv - 觀測站: C0D540 - WSGust 欄位索引: 6
+2026-09-10 15:39:36,662 - INFO - 正在處理: C0D580-2026-07-10.csv
+2026-09-10 15:39:36,671 - INFO - 完成: C0D580-2026-07-10.csv - 觀測站: C0D580 - WSGust 欄位索引: 6
+2026-09-10 15:39:36,671 - INFO - 正在處理: C0F0B0-2026-07-10.csv
+2026-09-10 15:39:36,683 - INFO - 完成: C0F0B0-2026-07-10.csv - 觀測站: C0F0B0 - WSGust 欄位索引: 6
+2026-09-10 15:39:36,683 - INFO - 正在處理: C0F850-2026-07-10.csv
+2026-09-10 15:39:36,701 - INFO - 完成: C0F850-2026-07-10.csv - 觀測站: C0F850 - WSGust 欄位索引: 6
+2026-09-10 15:39:36,701 - INFO - 正在處理: C0F9M0-2026-07-10.csv
+2026-09-10 15:39:36,711 - INFO - 完成: C0F9M0-2026-07-10.csv - 觀測站: C0F9M0 - WSGust 欄位索引: 6
+2026-09-10 15:39:36,711 - INFO - 正在處理: C0F9N0-2026-07-10.csv
+2026-09-10 15:39:36,723 - INFO - 完成: C0F9N0-2026-07-10.csv - 觀測站: C0F9N0 - WSGust 欄位索引: 6
+2026-09-10 15:39:36,723 - INFO - 正在處理: C0FA50-2026-07-10.csv
+2026-09-10 15:39:36,736 - INFO - 完成: C0FA50-2026-07-10.csv - 觀測站: C0FA50 - WSGust 欄位索引: 6
+2026-09-10 15:39:36,736 - INFO - 正在處理: C0G650-2026-07-10.csv
+2026-09-10 15:39:36,742 - INFO - 完成: C0G650-2026-07-10.csv - 觀測站: C0G650 - WSGust 欄位索引: 6
+2026-09-10 15:39:36,742 - INFO - 正在處理: C0H960-2026-07-10.csv
+2026-09-10 15:39:36,753 - INFO - 完成: C0H960-2026-07-10.csv - 觀測站: C0H960 - WSGust 欄位索引: 6
+2026-09-10 15:39:36,753 - INFO - 正在處理: C0I360-2026-07-10.csv
+2026-09-10 15:39:36,770 - INFO - 完成: C0I360-2026-07-10.csv - 觀測站: C0I360 - WSGust 欄位索引: 6
+2026-09-10 15:39:36,770 - INFO - 正在處理: C0I380-2026-07-10.csv
+2026-09-10 15:39:36,783 - INFO - 完成: C0I380-2026-07-10.csv - 觀測站: C0I380 - WSGust 欄位索引: 6
+2026-09-10 15:39:36,783 - INFO - 正在處理: C0I410-2026-07-10.csv
+2026-09-10 15:39:36,795 - INFO - 完成: C0I410-2026-07-10.csv - 觀測站: C0I410 - WSGust 欄位索引: 6
+2026-09-10 15:39:36,795 - INFO - 正在處理: C0I460-2026-07-10.csv
+2026-09-10 15:39:36,804 - INFO - 完成: C0I460-2026-07-10.csv - 觀測站: C0I460 - WSGust 欄位索引: 6
+2026-09-10 15:39:36,804 - INFO - 正在處理: C0K330-2026-07-10.csv
+2026-09-10 15:39:36,820 - INFO - 完成: C0K330-2026-07-10.csv - 觀測站: C0K330 - WSGust 欄位索引: 6
+2026-09-10 15:39:36,820 - INFO - 正在處理: C0K390-2026-07-10.csv
+2026-09-10 15:39:36,837 - INFO - 完成: C0K390-2026-07-10.csv - 觀測站: C0K390 - WSGust 欄位索引: 6
+2026-09-10 15:39:36,837 - INFO - 正在處理: C0K400-2026-07-10.csv
+2026-09-10 15:39:36,845 - INFO - 完成: C0K400-2026-07-10.csv - 觀測站: C0K400 - WSGust 欄位索引: 6
+2026-09-10 15:39:36,845 - INFO - 正在處理: C0K410-2026-07-10.csv
+2026-09-10 15:39:36,865 - INFO - 完成: C0K410-2026-07-10.csv - 觀測站: C0K410 - WSGust 欄位索引: 6
+2026-09-10 15:39:36,865 - INFO - 正在處理: C0K420-2026-07-10.csv
+2026-09-10 15:39:36,878 - INFO - 完成: C0K420-2026-07-10.csv - 觀測站: C0K420 - WSGust 欄位索引: 6
+2026-09-10 15:39:36,878 - INFO - 正在處理: C0K450-2026-07-10.csv
+2026-09-10 15:39:36,893 - INFO - 完成: C0K450-2026-07-10.csv - 觀測站: C0K450 - WSGust 欄位索引: 6
+2026-09-10 15:39:36,893 - INFO - 正在處理: C0K460-2026-07-10.csv
+2026-09-10 15:39:36,906 - INFO - 完成: C0K460-2026-07-10.csv - 觀測站: C0K460 - WSGust 欄位索引: 6
+2026-09-10 15:39:36,906 - INFO - 正在處理: C0K470-2026-07-10.csv
+2026-09-10 15:39:36,920 - INFO - 完成: C0K470-2026-07-10.csv - 觀測站: C0K470 - WSGust 欄位索引: 6
+2026-09-10 15:39:36,920 - INFO - 正在處理: C0K480-2026-07-10.csv
+2026-09-10 15:39:36,935 - INFO - 完成: C0K480-2026-07-10.csv - 觀測站: C0K480 - WSGust 欄位索引: 6
+2026-09-10 15:39:36,935 - INFO - 正在處理: C0K550-2026-07-10.csv
+2026-09-10 15:39:36,947 - INFO - 完成: C0K550-2026-07-10.csv - 觀測站: C0K550 - WSGust 欄位索引: 6
+2026-09-10 15:39:36,948 - INFO - 正在處理: C0K560-2026-07-10.csv
+2026-09-10 15:39:36,959 - INFO - 完成: C0K560-2026-07-10.csv - 觀測站: C0K560 - WSGust 欄位索引: 6
+2026-09-10 15:39:36,959 - INFO - 正在處理: C0K580-2026-07-10.csv
+2026-09-10 15:39:36,969 - INFO - 完成: C0K580-2026-07-10.csv - 觀測站: C0K580 - WSGust 欄位索引: 6
+2026-09-10 15:39:36,969 - INFO - 正在處理: C0M520-2026-07-10.csv
+2026-09-10 15:39:36,987 - INFO - 完成: C0M520-2026-07-10.csv - 觀測站: C0M520 - WSGust 欄位索引: 6
+2026-09-10 15:39:36,987 - INFO - 正在處理: C0M640-2026-07-10.csv
+2026-09-10 15:39:37,003 - INFO - 完成: C0M640-2026-07-10.csv - 觀測站: C0M640 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,003 - INFO - 正在處理: C0M660-2026-07-10.csv
+2026-09-10 15:39:37,020 - INFO - 完成: C0M660-2026-07-10.csv - 觀測站: C0M660 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,020 - INFO - 正在處理: C0M670-2026-07-10.csv
+2026-09-10 15:39:37,036 - INFO - 完成: C0M670-2026-07-10.csv - 觀測站: C0M670 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,036 - INFO - 正在處理: C0M690-2026-07-10.csv
+2026-09-10 15:39:37,053 - INFO - 完成: C0M690-2026-07-10.csv - 觀測站: C0M690 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,054 - INFO - 正在處理: C0M700-2026-07-10.csv
+2026-09-10 15:39:37,065 - INFO - 完成: C0M700-2026-07-10.csv - 觀測站: C0M700 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,065 - INFO - 正在處理: C0M720-2026-07-10.csv
+2026-09-10 15:39:37,080 - INFO - 完成: C0M720-2026-07-10.csv - 觀測站: C0M720 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,080 - INFO - 正在處理: C0M730-2026-07-10.csv
+2026-09-10 15:39:37,096 - INFO - 完成: C0M730-2026-07-10.csv - 觀測站: C0M730 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,096 - INFO - 正在處理: C0M740-2026-07-10.csv
+2026-09-10 15:39:37,112 - INFO - 完成: C0M740-2026-07-10.csv - 觀測站: C0M740 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,114 - INFO - 正在處理: C0M760-2026-07-10.csv
+2026-09-10 15:39:37,122 - INFO - 完成: C0M760-2026-07-10.csv - 觀測站: C0M760 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,122 - INFO - 正在處理: C0M770-2026-07-10.csv
+2026-09-10 15:39:37,137 - INFO - 完成: C0M770-2026-07-10.csv - 觀測站: C0M770 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,137 - INFO - 正在處理: C0M790-2026-07-10.csv
+2026-09-10 15:39:37,152 - INFO - 完成: C0M790-2026-07-10.csv - 觀測站: C0M790 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,152 - INFO - 正在處理: C0O830-2026-07-10.csv
+2026-09-10 15:39:37,170 - INFO - 完成: C0O830-2026-07-10.csv - 觀測站: C0O830 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,170 - INFO - 正在處理: C0O960-2026-07-10.csv
+2026-09-10 15:39:37,185 - INFO - 完成: C0O960-2026-07-10.csv - 觀測站: C0O960 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,185 - INFO - 正在處理: C0R150-2026-07-10.csv
+2026-09-10 15:39:37,197 - INFO - 完成: C0R150-2026-07-10.csv - 觀測站: C0R150 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,203 - INFO - 正在處理: C0R160-2026-07-10.csv
+2026-09-10 15:39:37,214 - INFO - 完成: C0R160-2026-07-10.csv - 觀測站: C0R160 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,214 - INFO - 正在處理: C0R190-2026-07-10.csv
+2026-09-10 15:39:37,225 - INFO - 完成: C0R190-2026-07-10.csv - 觀測站: C0R190 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,225 - INFO - 正在處理: C0R220-2026-07-10.csv
+2026-09-10 15:39:37,246 - INFO - 完成: C0R220-2026-07-10.csv - 觀測站: C0R220 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,246 - INFO - 正在處理: C0R470-2026-07-10.csv
+2026-09-10 15:39:37,254 - INFO - 完成: C0R470-2026-07-10.csv - 觀測站: C0R470 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,254 - INFO - 正在處理: C0R480-2026-07-10.csv
+2026-09-10 15:39:37,275 - INFO - 完成: C0R480-2026-07-10.csv - 觀測站: C0R480 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,275 - INFO - 正在處理: C0R520-2026-07-10.csv
+2026-09-10 15:39:37,285 - INFO - 完成: C0R520-2026-07-10.csv - 觀測站: C0R520 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,285 - INFO - 正在處理: C0R540-2026-07-10.csv
+2026-09-10 15:39:37,305 - INFO - 完成: C0R540-2026-07-10.csv - 觀測站: C0R540 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,305 - INFO - 正在處理: C0R560-2026-07-10.csv
+2026-09-10 15:39:37,320 - INFO - 完成: C0R560-2026-07-10.csv - 觀測站: C0R560 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,320 - INFO - 正在處理: C0R570-2026-07-10.csv
+2026-09-10 15:39:37,326 - INFO - 完成: C0R570-2026-07-10.csv - 觀測站: C0R570 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,326 - INFO - 正在處理: C0R580-2026-07-10.csv
+2026-09-10 15:39:37,346 - INFO - 完成: C0R580-2026-07-10.csv - 觀測站: C0R580 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,346 - INFO - 正在處理: C0R590-2026-07-10.csv
+2026-09-10 15:39:37,357 - INFO - 完成: C0R590-2026-07-10.csv - 觀測站: C0R590 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,357 - INFO - 正在處理: C0R650-2026-07-10.csv
+2026-09-10 15:39:37,378 - INFO - 完成: C0R650-2026-07-10.csv - 觀測站: C0R650 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,378 - INFO - 正在處理: C0R850-2026-07-10.csv
+2026-09-10 15:39:37,389 - INFO - 完成: C0R850-2026-07-10.csv - 觀測站: C0R850 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,389 - INFO - 正在處理: C0R910-2026-07-10.csv
+2026-09-10 15:39:37,397 - INFO - 完成: C0R910-2026-07-10.csv - 觀測站: C0R910 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,397 - INFO - 正在處理: C0R930-2026-07-10.csv
+2026-09-10 15:39:37,407 - INFO - 完成: C0R930-2026-07-10.csv - 觀測站: C0R930 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,407 - INFO - 正在處理: C0R950-2026-07-10.csv
+2026-09-10 15:39:37,421 - INFO - 完成: C0R950-2026-07-10.csv - 觀測站: C0R950 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,421 - INFO - 正在處理: C0R960-2026-07-10.csv
+2026-09-10 15:39:37,438 - INFO - 完成: C0R960-2026-07-10.csv - 觀測站: C0R960 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,438 - INFO - 正在處理: C0S710-2026-07-10.csv
+2026-09-10 15:39:37,455 - INFO - 完成: C0S710-2026-07-10.csv - 觀測站: C0S710 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,455 - INFO - 正在處理: C0S740-2026-07-10.csv
+2026-09-10 15:39:37,469 - INFO - 完成: C0S740-2026-07-10.csv - 觀測站: C0S740 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,469 - INFO - 正在處理: C0S930-2026-07-10.csv
+2026-09-10 15:39:37,483 - INFO - 完成: C0S930-2026-07-10.csv - 觀測站: C0S930 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,483 - INFO - 正在處理: C0SA10-2026-07-10.csv
+2026-09-10 15:39:37,499 - INFO - 完成: C0SA10-2026-07-10.csv - 觀測站: C0SA10 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,499 - INFO - 正在處理: C0SA60-2026-07-10.csv
+2026-09-10 15:39:37,514 - INFO - 完成: C0SA60-2026-07-10.csv - 觀測站: C0SA60 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,514 - INFO - 正在處理: C0SB10-2026-07-10.csv
+2026-09-10 15:39:37,521 - INFO - 完成: C0SB10-2026-07-10.csv - 觀測站: C0SB10 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,530 - INFO - 正在處理: C0SB20-2026-07-10.csv
+2026-09-10 15:39:37,541 - INFO - 完成: C0SB20-2026-07-10.csv - 觀測站: C0SB20 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,541 - INFO - 正在處理: C0SD20-2026-07-10.csv
+2026-09-10 15:39:37,560 - INFO - 完成: C0SD20-2026-07-10.csv - 觀測站: C0SD20 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,560 - INFO - 正在處理: C0T9B0-2026-07-10.csv
+2026-09-10 15:39:37,571 - INFO - 完成: C0T9B0-2026-07-10.csv - 觀測站: C0T9B0 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,571 - INFO - 正在處理: C0T9N0-2026-07-10.csv
+2026-09-10 15:39:37,592 - INFO - 完成: C0T9N0-2026-07-10.csv - 觀測站: C0T9N0 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,592 - INFO - 正在處理: C0V350-2026-07-10.csv
+2026-09-10 15:39:37,602 - INFO - 完成: C0V350-2026-07-10.csv - 觀測站: C0V350 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,602 - INFO - 正在處理: C0V360-2026-07-10.csv
+2026-09-10 15:39:37,612 - INFO - 完成: C0V360-2026-07-10.csv - 觀測站: C0V360 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,612 - INFO - 正在處理: C0V370-2026-07-10.csv
+2026-09-10 15:39:37,632 - INFO - 完成: C0V370-2026-07-10.csv - 觀測站: C0V370 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,632 - INFO - 正在處理: C0V440-2026-07-10.csv
+2026-09-10 15:39:37,650 - INFO - 完成: C0V440-2026-07-10.csv - 觀測站: C0V440 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,650 - INFO - 正在處理: C0V680-2026-07-10.csv
+2026-09-10 15:39:37,663 - INFO - 完成: C0V680-2026-07-10.csv - 觀測站: C0V680 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,663 - INFO - 正在處理: C0V730-2026-07-10.csv
+2026-09-10 15:39:37,673 - INFO - 完成: C0V730-2026-07-10.csv - 觀測站: C0V730 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,673 - INFO - 正在處理: C0V740-2026-07-10.csv
+2026-09-10 15:39:37,694 - INFO - 完成: C0V740-2026-07-10.csv - 觀測站: C0V740 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,694 - INFO - 正在處理: C0V760-2026-07-10.csv
+2026-09-10 15:39:37,704 - INFO - 完成: C0V760-2026-07-10.csv - 觀測站: C0V760 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,704 - INFO - 正在處理: C0V770-2026-07-10.csv
+2026-09-10 15:39:37,725 - INFO - 完成: C0V770-2026-07-10.csv - 觀測站: C0V770 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,725 - INFO - 正在處理: C0V790-2026-07-10.csv
+2026-09-10 15:39:37,735 - INFO - 完成: C0V790-2026-07-10.csv - 觀測站: C0V790 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,735 - INFO - 正在處理: C0V800-2026-07-10.csv
+2026-09-10 15:39:37,755 - INFO - 完成: C0V800-2026-07-10.csv - 觀測站: C0V800 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,755 - INFO - 正在處理: C0V900-2026-07-10.csv
+2026-09-10 15:39:37,768 - INFO - 完成: C0V900-2026-07-10.csv - 觀測站: C0V900 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,770 - INFO - 正在處理: C0V910-2026-07-10.csv
+2026-09-10 15:39:37,777 - INFO - 完成: C0V910-2026-07-10.csv - 觀測站: C0V910 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,777 - INFO - 正在處理: C0X180-2026-07-10.csv
+2026-09-10 15:39:37,798 - INFO - 完成: C0X180-2026-07-10.csv - 觀測站: C0X180 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,798 - INFO - 正在處理: C0X200-2026-07-10.csv
+2026-09-10 15:39:37,815 - INFO - 完成: C0X200-2026-07-10.csv - 觀測站: C0X200 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,817 - INFO - 正在處理: C0X210-2026-07-10.csv
+2026-09-10 15:39:37,828 - INFO - 完成: C0X210-2026-07-10.csv - 觀測站: C0X210 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,828 - INFO - 正在處理: C0X240-2026-07-10.csv
+2026-09-10 15:39:37,841 - INFO - 完成: C0X240-2026-07-10.csv - 觀測站: C0X240 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,841 - INFO - 正在處理: C0X300-2026-07-10.csv
+2026-09-10 15:39:37,859 - INFO - 完成: C0X300-2026-07-10.csv - 觀測站: C0X300 - WSGust 欄位索引: 6
+2026-09-10 15:39:37,859 - INFO - 正在處理: C2D430-2026-07-10.csv
+2026-09-10 15:39:37,876 - INFO - 完成: C2D430-2026-07-10.csv - 觀測站: C2D430 - WSGust 欄位索引: 8
+2026-09-10 15:39:37,878 - INFO - 正在處理: C2F9A0-2026-07-10.csv
+2026-09-10 15:39:37,890 - INFO - 完成: C2F9A0-2026-07-10.csv - 觀測站: C2F9A0 - WSGust 欄位索引: 8
+2026-09-10 15:39:37,890 - INFO - 正在處理: C2FB60-2026-07-10.csv
+2026-09-10 15:39:37,911 - INFO - 完成: C2FB60-2026-07-10.csv - 觀測站: C2FB60 - WSGust 欄位索引: 8
+2026-09-10 15:39:37,911 - INFO - 正在處理: C2H950-2026-07-10.csv
+2026-09-10 15:39:37,932 - INFO - 完成: C2H950-2026-07-10.csv - 觀測站: C2H950 - WSGust 欄位索引: 8
+2026-09-10 15:39:37,932 - INFO - 正在處理: C2H9D0-2026-07-10.csv
+2026-09-10 15:39:37,947 - INFO - 完成: C2H9D0-2026-07-10.csv - 觀測站: C2H9D0 - WSGust 欄位索引: 8
+2026-09-10 15:39:37,948 - INFO - 正在處理: C2H9E0-2026-07-10.csv
+2026-09-10 15:39:37,961 - INFO - 完成: C2H9E0-2026-07-10.csv - 觀測站: C2H9E0 - WSGust 欄位索引: 8
+2026-09-10 15:39:37,961 - INFO - 正在處理: C2H9F0-2026-07-10.csv
+2026-09-10 15:39:37,974 - INFO - 完成: C2H9F0-2026-07-10.csv - 觀測站: C2H9F0 - WSGust 欄位索引: 8
+2026-09-10 15:39:37,974 - INFO - 正在處理: C2H9H0-2026-07-10.csv
+2026-09-10 15:39:37,994 - INFO - 完成: C2H9H0-2026-07-10.csv - 觀測站: C2H9H0 - WSGust 欄位索引: 8
+2026-09-10 15:39:37,994 - INFO - 正在處理: C2H9S0-2026-07-10.csv
+2026-09-10 15:39:38,012 - INFO - 完成: C2H9S0-2026-07-10.csv - 觀測站: C2H9S0 - WSGust 欄位索引: 8
+2026-09-10 15:39:38,012 - INFO - 正在處理: C2H9U0-2026-07-10.csv
+2026-09-10 15:39:38,030 - INFO - 完成: C2H9U0-2026-07-10.csv - 觀測站: C2H9U0 - WSGust 欄位索引: 8
+2026-09-10 15:39:38,030 - INFO - 正在處理: C2I210-2026-07-10.csv
+2026-09-10 15:39:38,043 - INFO - 完成: C2I210-2026-07-10.csv - 觀測站: C2I210 - WSGust 欄位索引: 8
+2026-09-10 15:39:38,043 - INFO - 正在處理: C2K620-2026-07-10.csv
+2026-09-10 15:39:38,065 - INFO - 完成: C2K620-2026-07-10.csv - 觀測站: C2K620 - WSGust 欄位索引: 8
+2026-09-10 15:39:38,065 - INFO - 正在處理: C2K630-2026-07-10.csv
+2026-09-10 15:39:38,085 - INFO - 完成: C2K630-2026-07-10.csv - 觀測站: C2K630 - WSGust 欄位索引: 8
+2026-09-10 15:39:38,085 - INFO - 正在處理: C2M410-2026-07-10.csv
+2026-09-10 15:39:38,101 - INFO - 完成: C2M410-2026-07-10.csv - 觀測站: C2M410 - WSGust 欄位索引: 8
+2026-09-10 15:39:38,101 - INFO - 正在處理: C2M910-2026-07-10.csv
+2026-09-10 15:39:38,115 - INFO - 完成: C2M910-2026-07-10.csv - 觀測站: C2M910 - WSGust 欄位索引: 8
+2026-09-10 15:39:38,115 - INFO - 正在處理: C2M920-2026-07-10.csv
+2026-09-10 15:39:38,136 - INFO - 完成: C2M920-2026-07-10.csv - 觀測站: C2M920 - WSGust 欄位索引: 8
+2026-09-10 15:39:38,136 - INFO - 正在處理: C2M970-2026-07-10.csv
+2026-09-10 15:39:38,148 - INFO - 完成: C2M970-2026-07-10.csv - 觀測站: C2M970 - WSGust 欄位索引: 8
+2026-09-10 15:39:38,148 - INFO - 正在處理: C2M980-2026-07-10.csv
+2026-09-10 15:39:38,167 - INFO - 完成: C2M980-2026-07-10.csv - 觀測站: C2M980 - WSGust 欄位索引: 8
+2026-09-10 15:39:38,167 - INFO - 正在處理: C2M990-2026-07-10.csv
+2026-09-10 15:39:38,187 - INFO - 完成: C2M990-2026-07-10.csv - 觀測站: C2M990 - WSGust 欄位索引: 8
+2026-09-10 15:39:38,187 - INFO - 正在處理: C2M9C0-2026-07-10.csv
+2026-09-10 15:39:38,205 - INFO - 完成: C2M9C0-2026-07-10.csv - 觀測站: C2M9C0 - WSGust 欄位索引: 8
+2026-09-10 15:39:38,205 - INFO - 正在處理: C2M9D0-2026-07-10.csv
+2026-09-10 15:39:38,224 - INFO - 完成: C2M9D0-2026-07-10.csv - 觀測站: C2M9D0 - WSGust 欄位索引: 8
+2026-09-10 15:39:38,224 - INFO - 正在處理: C2M9E0-2026-07-10.csv
+2026-09-10 15:39:38,242 - INFO - 完成: C2M9E0-2026-07-10.csv - 觀測站: C2M9E0 - WSGust 欄位索引: 8
+2026-09-10 15:39:38,242 - INFO - 正在處理: C2M9F0-2026-07-10.csv
+2026-09-10 15:39:38,259 - INFO - 完成: C2M9F0-2026-07-10.csv - 觀測站: C2M9F0 - WSGust 欄位索引: 8
+2026-09-10 15:39:38,259 - INFO - 正在處理: C2M9G0-2026-07-10.csv
+2026-09-10 15:39:38,279 - INFO - 完成: C2M9G0-2026-07-10.csv - 觀測站: C2M9G0 - WSGust 欄位索引: 8
+2026-09-10 15:39:38,279 - INFO - 正在處理: C2R170-2026-07-10.csv
+2026-09-10 15:39:38,290 - INFO - 完成: C2R170-2026-07-10.csv - 觀測站: C2R170 - WSGust 欄位索引: 8
+2026-09-10 15:39:38,290 - INFO - 正在處理: C2R240-2026-07-10.csv
+2026-09-10 15:39:38,311 - INFO - 完成: C2R240-2026-07-10.csv - 觀測站: C2R240 - WSGust 欄位索引: 8
+2026-09-10 15:39:38,311 - INFO - 正在處理: C2R490-2026-07-10.csv
+2026-09-10 15:39:38,331 - INFO - 完成: C2R490-2026-07-10.csv - 觀測站: C2R490 - WSGust 欄位索引: 8
+2026-09-10 15:39:38,331 - INFO - 正在處理: C2R550-2026-07-10.csv
+2026-09-10 15:39:38,351 - INFO - 完成: C2R550-2026-07-10.csv - 觀測站: C2R550 - WSGust 欄位索引: 8
+2026-09-10 15:39:38,352 - INFO - 正在處理: C2R970-2026-07-10.csv
+2026-09-10 15:39:38,364 - INFO - 完成: C2R970-2026-07-10.csv - 觀測站: C2R970 - WSGust 欄位索引: 8
+2026-09-10 15:39:38,364 - INFO - 正在處理: C2R980-2026-07-10.csv
+2026-09-10 15:39:38,386 - INFO - 完成: C2R980-2026-07-10.csv - 觀測站: C2R980 - WSGust 欄位索引: 8
+2026-09-10 15:39:38,386 - INFO - 正在處理: C2RA10-2026-07-10.csv
+2026-09-10 15:39:38,404 - INFO - 完成: C2RA10-2026-07-10.csv - 觀測站: C2RA10 - WSGust 欄位索引: 8
+2026-09-10 15:39:38,404 - INFO - 正在處理: C2S800-2026-07-10.csv
+2026-09-10 15:39:38,413 - INFO - 完成: C2S800-2026-07-10.csv - 觀測站: C2S800 - WSGust 欄位索引: 8
+2026-09-10 15:39:38,413 - INFO - 正在處理: C2S890-2026-07-10.csv
+2026-09-10 15:39:38,423 - INFO - 完成: C2S890-2026-07-10.csv - 觀測站: C2S890 - WSGust 欄位索引: 8
+2026-09-10 15:39:38,423 - INFO - 正在處理: C2S9A0-2026-07-10.csv
+2026-09-10 15:39:38,441 - INFO - 完成: C2S9A0-2026-07-10.csv - 觀測站: C2S9A0 - WSGust 欄位索引: 8
+2026-09-10 15:39:38,441 - INFO - 正在處理: C2S9B0-2026-07-10.csv
+2026-09-10 15:39:38,457 - INFO - 完成: C2S9B0-2026-07-10.csv - 觀測站: C2S9B0 - WSGust 欄位索引: 8
+2026-09-10 15:39:38,457 - INFO - 正在處理: C2SA40-2026-07-10.csv
+2026-09-10 15:39:38,478 - INFO - 完成: C2SA40-2026-07-10.csv - 觀測站: C2SA40 - WSGust 欄位索引: 8
+2026-09-10 15:39:38,478 - INFO - 正在處理: C2SD60-2026-07-10.csv
+2026-09-10 15:39:38,494 - INFO - 完成: C2SD60-2026-07-10.csv - 觀測站: C2SD60 - WSGust 欄位索引: 8
+2026-09-10 15:39:38,494 - INFO - 正在處理: C2SD70-2026-07-10.csv
+2026-09-10 15:39:38,510 - INFO - 完成: C2SD70-2026-07-10.csv - 觀測站: C2SD70 - WSGust 欄位索引: 8
+2026-09-10 15:39:38,512 - INFO - 正在處理: C2TB30-2026-07-10.csv
+2026-09-10 15:39:38,525 - INFO - 完成: C2TB30-2026-07-10.csv - 觀測站: C2TB30 - WSGust 欄位索引: 8
+2026-09-10 15:39:38,525 - INFO - 正在處理: C2V260-2026-07-10.csv
+2026-09-10 15:39:38,547 - INFO - 完成: C2V260-2026-07-10.csv - 觀測站: C2V260 - WSGust 欄位索引: 8
+2026-09-10 15:39:38,547 - INFO - 正在處理: C2V310-2026-07-10.csv
+2026-09-10 15:39:38,566 - INFO - 完成: C2V310-2026-07-10.csv - 觀測站: C2V310 - WSGust 欄位索引: 8
+2026-09-10 15:39:38,566 - INFO - 正在處理: C2V570-2026-07-10.csv
+2026-09-10 15:39:38,576 - INFO - 完成: C2V570-2026-07-10.csv - 觀測站: C2V570 - WSGust 欄位索引: 8
+2026-09-10 15:39:38,576 - INFO - 正在處理: C2V580-2026-07-10.csv
+2026-09-10 15:39:38,597 - INFO - 完成: C2V580-2026-07-10.csv - 觀測站: C2V580 - WSGust 欄位索引: 8
+2026-09-10 15:39:38,597 - INFO - 正在處理: C2V920-2026-07-10.csv
+2026-09-10 15:39:38,607 - INFO - 完成: C2V920-2026-07-10.csv - 觀測站: C2V920 - WSGust 欄位索引: 8
+2026-09-10 15:39:38,607 - INFO - 正在處理: CAL110-2026-07-10.csv
+2026-09-10 15:39:38,630 - INFO - 完成: CAL110-2026-07-10.csv - 觀測站: CAL110 - WSGust 欄位索引: 8
+2026-09-10 15:39:38,630 - INFO - 正在處理: E2P980-2026-07-10.csv
+2026-09-10 15:39:38,638 - INFO - 完成: E2P980-2026-07-10.csv - 觀測站: E2P980 - WSGust 欄位索引: 8
+2026-09-10 15:39:38,638 - INFO - 正在處理: E2P990-2026-07-10.csv
+2026-09-10 15:39:38,650 - INFO - 完成: E2P990-2026-07-10.csv - 觀測站: E2P990 - WSGust 欄位索引: 8
+2026-09-10 15:39:38,650 - INFO - 正在處理: G2F820-2026-07-10.csv
+2026-09-10 15:39:38,658 - INFO - 完成: G2F820-2026-07-10.csv - 觀測站: G2F820 - WSGust 欄位索引: 8
+2026-09-10 15:39:38,668 - INFO - 正在處理: G2L020-2026-07-10.csv
+2026-09-10 15:39:38,684 - INFO - 完成: G2L020-2026-07-10.csv - 觀測站: G2L020 - WSGust 欄位索引: 8
+2026-09-10 15:39:38,684 - INFO - 正在處理: G2M350-2026-07-10.csv
+2026-09-10 15:39:38,705 - INFO - 完成: G2M350-2026-07-10.csv - 觀測站: G2M350 - WSGust 欄位索引: 8
+2026-09-10 15:39:38,705 - INFO - 正在處理: G2P820-2026-07-10.csv
+2026-09-10 15:39:38,720 - INFO - 完成: G2P820-2026-07-10.csv - 觀測站: G2P820 - WSGust 欄位索引: 8
+2026-09-10 15:39:38,720 - INFO - 正在處理: K2F750-2026-07-10.csv
+2026-09-10 15:39:38,740 - INFO - 完成: K2F750-2026-07-10.csv - 觀測站: K2F750 - WSGust 欄位索引: 8
+2026-09-10 15:39:38,740 - INFO - 提取到 152 個觀測站
+2026-09-10 15:39:38,740 - INFO - 提取到 17 個時間戳記錄
+2026-09-10 15:39:38,934 - INFO - Excel檔案已保存: C:\Python\P0019-WSGust2.0\OUTPUT\merged_WSGust.xlsx
+2026-09-10 15:39:38,934 - INFO - ==================================================
+2026-09-10 15:39:38,934 - INFO - 合併完成!
+2026-09-10 15:39:38,934 - INFO - 觀測站數: 152
+2026-09-10 15:39:38,944 - INFO - 時間戳數: 17
+2026-09-10 15:39:38,944 - INFO - 輸出檔案: C:\Python\P0019-WSGust2.0\OUTPUT\merged_WSGust.xlsx
+2026-09-10 15:39:38,944 - INFO - ==================================================
+2026-09-10 15:39:38,944 - INFO - 執行成功
+2026-09-10 15:39:40,244 - INFO - 保單 0326EBW0000001: 最大風速=7.8, 日期時間=2026-07-10-12, 測站=C2D430, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,244 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0326EBW0000001-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,254 - INFO - 保單 0426EBW0000001: 最大風速=14.2, 日期時間=2026-07-10-14, 測站=C0F0B0, 賠付比例=2, 預估理賠金額=1478.5
+2026-09-10 15:39:40,254 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0426EBW0000001-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,264 - INFO - 保單 0426EBW0000002: 最大風速=11.6, 日期時間=2026-07-10-17, 測站=C0FA50, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,264 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0426EBW0000002-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,276 - INFO - 保單 0426EBW0000003: 最大風速=11.6, 日期時間=2026-07-10-17, 測站=C2F9A0, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,277 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0426EBW0000003-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,287 - INFO - 保單 0426EBW0000004: 最大風速=11.6, 日期時間=2026-07-10-17, 測站=C2F9A0, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,287 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0426EBW0000004-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,295 - INFO - 保單 0426EBW0000005: 最大風速=8.6, 日期時間=2026-07-10-17, 測站=C2FB60, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,295 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0426EBW0000005-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,305 - INFO - 保單 0426EBW0000006: 最大風速=8.6, 日期時間=2026-07-10-17, 測站=C2FB60, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,305 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0426EBW0000006-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,320 - INFO - 保單 0426EBW0000007: 最大風速=8.6, 日期時間=2026-07-10-17, 測站=C2FB60, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,320 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0426EBW0000007-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,331 - INFO - 保單 0426EBW0000008: 最大風速=8.6, 日期時間=2026-07-10-17, 測站=C2FB60, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,331 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0426EBW0000008-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,344 - INFO - 保單 0426EBW0000009: 最大風速=4.8, 日期時間=2026-07-10-17, 測站=C2R170, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,344 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0426EBW0000009-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,353 - INFO - 保單 0426EBW0000010: 最大風速=4.8, 日期時間=2026-07-10-17, 測站=C2R170, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,353 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0426EBW0000010-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,358 - INFO - 保單 0426EBW0000011: 最大風速=4.8, 日期時間=2026-07-10-17, 測站=C2R170, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,358 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0426EBW0000011-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,368 - INFO - 保單 0426EBW0000012: 最大風速=10.5, 日期時間=2026-07-10-16, 測站=C0R930, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,368 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0426EBW0000012-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,377 - INFO - 保單 0426EBW0000013: 最大風速=10.5, 日期時間=2026-07-10-16, 測站=C0R930, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,377 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0426EBW0000013-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,378 - INFO - 保單 0526EBW0000001: 最大風速=8.2, 日期時間=2026-07-10-17, 測站=C0M720, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,378 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000001-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,393 - INFO - 保單 0526EBW0000002: 最大風速=8.9, 日期時間=2026-07-10-17, 測站=C2M910, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,393 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000002-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,397 - INFO - 保單 0526EBW0000003: 最大風速=8.2, 日期時間=2026-07-10-17, 測站=C0M720, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,397 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000003-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,408 - INFO - 保單 0526EBW0000004: 最大風速=9.8, 日期時間=2026-07-10-09, 測站=C2M9C0, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,408 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000004-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,408 - INFO - 保單 0526EBW0000005: 最大風速=8.2, 日期時間=2026-07-10-17, 測站=C0M720, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,408 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000005-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,423 - INFO - 保單 0526EBW0000006: 最大風速=15.2, 日期時間=2026-07-10-17, 測站=G2M350, 賠付比例=2, 預估理賠金額=1409.1
+2026-09-10 15:39:40,423 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000006-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,427 - INFO - 保單 0526EBW0000007: 最大風速=10.5, 日期時間=2026-07-10-17, 測站=G2L020, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,427 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000007-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,437 - INFO - 保單 0526EBW0000008: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0M660, 賠付比例=2, 預估理賠金額=1232.0
+2026-09-10 15:39:40,437 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000008-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,447 - INFO - 保單 0526EBW0000009: 最大風速=9.3, 日期時間=2026-07-10-17, 測站=C0M700, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,447 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000009-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,449 - INFO - 保單 0526EBW0000010: 最大風速=9.3, 日期時間=2026-07-10-17, 測站=C0M700, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,449 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000010-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,463 - INFO - 保單 0526EBW0000011: 最大風速=12.2, 日期時間=2026-07-10-15, 測站=C0M740, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,463 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000011-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,472 - INFO - 保單 0526EBW0000012: 最大風速=12.2, 日期時間=2026-07-10-15, 測站=C0M740, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,472 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000012-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,483 - INFO - 保單 0526EBW0000013: 最大風速=16.3, 日期時間=2026-07-10-17, 測站=C2M980, 賠付比例=2, 預估理賠金額=5477.5
+2026-09-10 15:39:40,483 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000013-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,491 - INFO - 保單 0526EBW0000014: 最大風速=13.9, 日期時間=2026-07-10-16, 測站=C2M9D0, 賠付比例=2, 預估理賠金額=13000.4
+2026-09-10 15:39:40,491 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000014-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,504 - INFO - 保單 0526EBW0000015: 最大風速=14.4, 日期時間=2026-07-10-17, 測站=C2M9F0, 賠付比例=2, 預估理賠金額=395.5
+2026-09-10 15:39:40,504 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000015-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,517 - INFO - 保單 0526EBW0000016: 最大風速=11.5, 日期時間=2026-07-10-17, 測站=C0M670, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,517 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000016-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,530 - INFO - 保單 0526EBW0000017: 最大風速=11.8, 日期時間=2026-07-10-16, 測站=C2M9E0, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,530 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000017-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,539 - INFO - 保單 0526EBW0000018: 最大風速=11.5, 日期時間=2026-07-10-17, 測站=C0M670, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,539 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000018-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,553 - INFO - 保單 0526EBW0000019: 最大風速=11.5, 日期時間=2026-07-10-17, 測站=C0M670, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,553 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000019-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,560 - INFO - 保單 0526EBW0000020: 最大風速=11.8, 日期時間=2026-07-10-16, 測站=C2M9E0, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,560 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000020-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,572 - INFO - 保單 0526EBW0000021: 最大風速=9.8, 日期時間=2026-07-10-09, 測站=C2M9C0, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,572 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000021-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,581 - INFO - 保單 0526EBW0000022: 最大風速=6.9, 日期時間=2026-07-10-04, 測站=C2M990, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,581 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000022-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,590 - INFO - 保單 0526EBW0000023: 最大風速=9.3, 日期時間=2026-07-10-17, 測站=C0M700, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,590 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000023-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,602 - INFO - 保單 0526EBW0000024: 最大風速=9.3, 日期時間=2026-07-10-17, 測站=C0M700, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,603 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000024-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,612 - INFO - 保單 0526EBW0000025: 最大風速=9.3, 日期時間=2026-07-10-17, 測站=C0M700, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,612 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000025-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,621 - INFO - 保單 0526EBW0000026: 最大風速=8.2, 日期時間=2026-07-10-17, 測站=C0M720, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,621 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000026-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,632 - INFO - 保單 0526EBW0000027: 最大風速=10.5, 日期時間=2026-07-10-17, 測站=G2L020, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,632 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000027-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,641 - INFO - 保單 0526EBW0000028: 最大風速=9.8, 日期時間=2026-07-10-09, 測站=C2M9C0, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,641 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000028-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,652 - INFO - 保單 0526EBW0000029: 最大風速=9.8, 日期時間=2026-07-10-09, 測站=C2M9C0, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,652 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000029-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,662 - INFO - 保單 0526EBW0000030: 最大風速=8.2, 日期時間=2026-07-10-17, 測站=C0M720, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,662 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000030-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,672 - INFO - 保單 0526EBW0000031: 最大風速=9.3, 日期時間=2026-07-10-17, 測站=C0M700, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,672 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000031-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,680 - INFO - 保單 0526EBW0000032: 最大風速=9.8, 日期時間=2026-07-10-09, 測站=C2M9C0, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,680 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000032-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,685 - INFO - 保單 0526EBW0000033: 最大風速=10.1, 日期時間=2026-07-10-16, 測站=C0M770, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,685 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000033-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,702 - INFO - 保單 0526EBW0000034: 最大風速=11.9, 日期時間=2026-07-10-17, 測站=C0M640, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,702 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000034-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,704 - INFO - 保單 0526EBW0000035: 最大風速=11.9, 日期時間=2026-07-10-17, 測站=C0M640, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,704 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000035-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,714 - INFO - 保單 0526EBW0000036: 最大風速=11.9, 日期時間=2026-07-10-17, 測站=C0M640, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,714 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000036-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,725 - INFO - 保單 0526EBW0000037: 最大風速=11.9, 日期時間=2026-07-10-17, 測站=C0M640, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,725 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000037-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,738 - INFO - 保單 0526EBW0000038: 最大風速=6.7, 日期時間=2026-07-10-17, 測站=C2M9G0, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,738 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000038-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,749 - INFO - 保單 0526EBW0000039: 最大風速=9.7, 日期時間=2026-07-10-17, 測站=C0X300, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,749 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000039-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,758 - INFO - 保單 0526EBW0000040: 最大風速=11.9, 日期時間=2026-07-10-17, 測站=C0M640, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,758 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000040-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,772 - INFO - 保單 0526EBW0000041: 最大風速=6.7, 日期時間=2026-07-10-17, 測站=C2M9G0, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,774 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000041-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,785 - INFO - 保單 0526EBW0000042: 最大風速=6.7, 日期時間=2026-07-10-17, 測站=C2M9G0, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,785 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000042-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,788 - INFO - 保單 0526EBW0000043: 最大風速=6.7, 日期時間=2026-07-10-17, 測站=C2M9G0, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,788 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000043-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,796 - INFO - 保單 0526EBW0000044: 最大風速=8.2, 日期時間=2026-07-10-17, 測站=C0M720, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,796 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000044-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,816 - INFO - 保單 0526EBW0000045: 最大風速=11.9, 日期時間=2026-07-10-17, 測站=C0M640, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,817 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000045-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,827 - INFO - 保單 0526EBW0000046: 最大風速=8.2, 日期時間=2026-07-10-17, 測站=C0M720, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,827 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000046-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,837 - INFO - 保單 0526EBW0000047: 最大風速=8.2, 日期時間=2026-07-10-17, 測站=C0M720, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,837 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000047-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,847 - INFO - 保單 0526EBW0000048: 最大風速=9.7, 日期時間=2026-07-10-17, 測站=C0X300, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,847 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000048-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,858 - INFO - 保單 0526EBW0000049: 最大風速=6.7, 日期時間=2026-07-10-17, 測站=C2M9G0, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,858 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000049-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,867 - INFO - 保單 0526EBW0000050: 最大風速=6.7, 日期時間=2026-07-10-17, 測站=C2M9G0, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,867 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000050-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,879 - INFO - 保單 0526EBW0000051: 最大風速=11.9, 日期時間=2026-07-10-17, 測站=C0M640, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,879 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000051-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,888 - INFO - 保單 0526EBW0000052: 最大風速=6.7, 日期時間=2026-07-10-17, 測站=C2M9G0, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,893 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000052-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,903 - INFO - 保單 0526EBW0000053: 最大風速=9.7, 日期時間=2026-07-10-17, 測站=C0X300, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,903 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000053-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,915 - INFO - 保單 0526EBW0000054: 最大風速=11.9, 日期時間=2026-07-10-17, 測站=C0M640, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,915 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000054-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,925 - INFO - 保單 0526EBW0000055: 最大風速=11.0, 日期時間=2026-07-10-17, 測站=C0M730, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,929 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000055-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,940 - INFO - 保單 0526EBW0000056: 最大風速=11.9, 日期時間=2026-07-10-17, 測站=C0M640, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,941 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000056-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,953 - INFO - 保單 0526EBW0000057: 最大風速=11.9, 日期時間=2026-07-10-17, 測站=C0M640, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,953 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000057-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,960 - INFO - 保單 0526EBW0000058: 最大風速=11.9, 日期時間=2026-07-10-17, 測站=C0M640, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,960 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000058-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,973 - INFO - 保單 0526EBW0000059: 最大風速=11.9, 日期時間=2026-07-10-17, 測站=C0M640, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,973 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000059-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,982 - INFO - 保單 0526EBW0000060: 最大風速=11.9, 日期時間=2026-07-10-17, 測站=C0M640, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,982 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000060-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:40,999 - INFO - 保單 0526EBW0000061: 最大風速=11.9, 日期時間=2026-07-10-17, 測站=C0M640, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:40,999 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000061-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,026 - INFO - 保單 0526EBW0000062: 最大風速=11.9, 日期時間=2026-07-10-17, 測站=C0M640, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,026 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000062-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,037 - INFO - 保單 0526EBW0000063: 最大風速=11.9, 日期時間=2026-07-10-17, 測站=C0M640, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,037 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000063-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,043 - INFO - 保單 0526EBW0000064: 最大風速=11.9, 日期時間=2026-07-10-17, 測站=C0M640, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,043 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000064-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,053 - INFO - 保單 0526EBW0000065: 最大風速=11.9, 日期時間=2026-07-10-17, 測站=C0M640, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,053 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000065-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,064 - INFO - 保單 0526EBW0000066: 最大風速=11.9, 日期時間=2026-07-10-17, 測站=C0M640, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,064 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000066-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,069 - INFO - 保單 0526EBW0000067: 最大風速=11.9, 日期時間=2026-07-10-17, 測站=C0M640, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,069 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000067-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,074 - INFO - 保單 0526EBW0000068: 最大風速=11.9, 日期時間=2026-07-10-17, 測站=C0M640, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,074 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000068-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,074 - INFO - 保單 0526EBW0000069: 最大風速=6.7, 日期時間=2026-07-10-17, 測站=C2M9G0, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,074 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000069-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,086 - INFO - 保單 0526EBW0000070: 最大風速=8.9, 日期時間=2026-07-10-17, 測站=C2M910, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,086 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000070-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,096 - INFO - 保單 0526EBW0000071: 最大風速=11.9, 日期時間=2026-07-10-17, 測站=C0M640, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,096 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0526EBW0000071-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,105 - INFO - 保單 0726EBW0000001: 最大風速=10.0, 日期時間=2026-07-10-17, 測站=72V140, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,105 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0726EBW0000001-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,105 - INFO - 保單 0726EBW0000002: 最大風速=15.0, 日期時間=2026-07-10-17, 測站=C0R540, 賠付比例=2, 預估理賠金額=93137.0
+2026-09-10 15:39:41,105 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0726EBW0000002-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,115 - INFO - 保單 0726EBW0000003: 最大風速=8.3, 日期時間=2026-07-10-16, 測站=72Q010, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,115 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0726EBW0000003-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,125 - INFO - 保單 0726EBW0000004: 最大風速=8.3, 日期時間=2026-07-10-16, 測站=72Q010, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,125 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0726EBW0000004-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,136 - INFO - 保單 0726EBW0000005: 最大風速=8.3, 日期時間=2026-07-10-16, 測站=72Q010, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,137 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0726EBW0000005-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,143 - INFO - 保單 0726EBW0000006: 最大風速=9.3, 日期時間=2026-07-10-17, 測站=C2V310, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,146 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0726EBW0000006-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,157 - INFO - 保單 0726EBW0000007: 最大風速=9.3, 日期時間=2026-07-10-17, 測站=C2V310, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,157 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0726EBW0000007-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,168 - INFO - 保單 0726EBW0000008: 最大風速=9.3, 日期時間=2026-07-10-17, 測站=C2V310, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,168 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0726EBW0000008-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,180 - INFO - 保單 0726EBW0000009: 最大風速=9.3, 日期時間=2026-07-10-17, 測站=C2V310, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,180 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0726EBW0000009-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,191 - INFO - 保單 0726EBW0000010: 最大風速=9.3, 日期時間=2026-07-10-17, 測站=C2V310, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,191 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0726EBW0000010-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,199 - INFO - 保單 0726EBW0000011: 最大風速=9.3, 日期時間=2026-07-10-17, 測站=C2V310, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,199 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0726EBW0000011-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,207 - INFO - 保單 0726EBW0000012: 最大風速=9.3, 日期時間=2026-07-10-17, 測站=C2V310, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,207 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0726EBW0000012-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,218 - INFO - 保單 0726EBW0000013: 最大風速=15.0, 日期時間=2026-07-10-17, 測站=C0R540, 賠付比例=2, 預估理賠金額=46815.5
+2026-09-10 15:39:41,225 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0726EBW0000013-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,238 - INFO - 保單 0726EBW0000014: 最大風速=10.1, 日期時間=2026-07-10-16, 測站=C0R160, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,238 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0726EBW0000014-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,254 - INFO - 保單 0726EBW0000015: 最大風速=10.1, 日期時間=2026-07-10-16, 測站=C0R570, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,254 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0726EBW0000015-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,259 - INFO - 保單 0726EBW0000016: 最大風速=10.1, 日期時間=2026-07-10-16, 測站=C0R570, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,259 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0726EBW0000016-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,278 - INFO - 保單 0726EBW0000017: 最大風速=8.9, 日期時間=2026-07-10-16, 測站=C0R480, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,278 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0726EBW0000017-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,289 - INFO - 保單 0726EBW0000018: 最大風速=8.9, 日期時間=2026-07-10-16, 測站=C0R480, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,289 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0726EBW0000018-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,301 - INFO - 保單 0726EBW0000019: 最大風速=8.9, 日期時間=2026-07-10-16, 測站=C0R480, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,301 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0726EBW0000019-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,313 - INFO - 保單 0726EBW0000020: 最大風速=8.9, 日期時間=2026-07-10-16, 測站=C0R480, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,313 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0726EBW0000020-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,325 - INFO - 保單 0726EBW0000021: 最大風速=10.1, 日期時間=2026-07-10-16, 測站=C0R570, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,325 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0726EBW0000021-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,330 - INFO - 保單 0726EBW0000022: 最大風速=9.3, 日期時間=2026-07-10-17, 測站=C2V310, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,330 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0726EBW0000022-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,341 - INFO - 保單 0726EBW0000023: 最大風速=9.3, 日期時間=2026-07-10-17, 測站=C2V310, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,341 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0726EBW0000023-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,360 - INFO - 保單 0726EBW0000024: 最大風速=9.3, 日期時間=2026-07-10-17, 測站=C2V310, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,360 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0726EBW0000024-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,372 - INFO - 保單 0726EBW0000025: 最大風速=9.3, 日期時間=2026-07-10-17, 測站=C2V310, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,372 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0726EBW0000025-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,380 - INFO - 保單 0726EBW0000026: 最大風速=9.3, 日期時間=2026-07-10-17, 測站=C2V310, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,380 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0726EBW0000026-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,390 - INFO - 保單 0726EBW0000027: 最大風速=9.3, 日期時間=2026-07-10-17, 測站=C2V310, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,390 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0726EBW0000027-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,409 - INFO - 保單 0726EBW0000028: 最大風速=9.3, 日期時間=2026-07-10-17, 測站=C2V310, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,409 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0726EBW0000028-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,420 - INFO - 保單 0726EBW0000029: 最大風速=9.3, 日期時間=2026-07-10-17, 測站=C2V310, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,420 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0726EBW0000029-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,432 - INFO - 保單 0726EBW0000030: 最大風速=9.3, 日期時間=2026-07-10-17, 測站=C2V310, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,432 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0726EBW0000030-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,442 - INFO - 保單 0726EBW0000031: 最大風速=9.3, 日期時間=2026-07-10-17, 測站=C2V310, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,442 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0726EBW0000031-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,453 - INFO - 保單 0826EBW0000001: 最大風速=18.7, 日期時間=2026-07-10-13, 測站=72T250, 賠付比例=5, 預估理賠金額=4234.0
+2026-09-10 15:39:41,453 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\0826EBW0000001-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,468 - INFO - 保單 1226EBW0000001: 最大風速=10.0, 日期時間=2026-07-10-17, 測站=72V140, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,470 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000001-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,474 - INFO - 保單 1226EBW0000002: 最大風速=10.0, 日期時間=2026-07-10-17, 測站=72V140, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,474 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000002-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,491 - INFO - 保單 1226EBW0000003: 最大風速=7.6, 日期時間=2026-07-10-15, 測站=C2V570, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,491 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000003-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,512 - INFO - 保單 1226EBW0000004: 最大風速=7.8, 日期時間=2026-07-10-16, 測站=C0V740, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,512 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000004-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,526 - INFO - 保單 1226EBW0000005: 最大風速=15.0, 日期時間=2026-07-10-17, 測站=C0R540, 賠付比例=2, 預估理賠金額=47037.5
+2026-09-10 15:39:41,526 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000005-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,538 - INFO - 保單 1226EBW0000006: 最大風速=10.3, 日期時間=2026-07-10-16, 測站=C0R560, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,538 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000006-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,548 - INFO - 保單 1226EBW0000007: 最大風速=8.0, 日期時間=2026-07-10-17, 測站=C0R470, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,548 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000007-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,555 - INFO - 保單 1226EBW0000008: 最大風速=8.0, 日期時間=2026-07-10-17, 測站=C0R470, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,555 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000008-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,555 - INFO - 保單 1226EBW0000009: 最大風速=8.0, 日期時間=2026-07-10-17, 測站=C0R470, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,555 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000009-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,570 - INFO - 保單 1226EBW0000010: 最大風速=8.0, 日期時間=2026-07-10-17, 測站=C0R470, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,570 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000010-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,575 - INFO - 保單 1226EBW0000011: 最大風速=8.0, 日期時間=2026-07-10-17, 測站=C0R470, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,575 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000011-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,586 - INFO - 保單 1226EBW0000012: 最大風速=8.0, 日期時間=2026-07-10-17, 測站=C0R470, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,586 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000012-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,586 - INFO - 保單 1226EBW0000013: 最大風速=8.0, 日期時間=2026-07-10-17, 測站=C0R470, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,586 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000013-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,596 - INFO - 保單 1226EBW0000014: 最大風速=9.5, 日期時間=2026-07-10-15, 測站=12Q970, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,596 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000014-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,608 - INFO - 保單 1226EBW0000015: 最大風速=10.1, 日期時間=2026-07-10-16, 測站=C0R570, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,608 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000015-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,620 - INFO - 保單 1226EBW0000016: 最大風速=10.1, 日期時間=2026-07-10-16, 測站=C0R570, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,620 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000016-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,630 - INFO - 保單 1226EBW0000017: 最大風速=10.1, 日期時間=2026-07-10-16, 測站=C0R570, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,631 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000017-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,640 - INFO - 保單 1226EBW0000018: 最大風速=10.1, 日期時間=2026-07-10-16, 測站=C0R570, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,640 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000018-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,649 - INFO - 保單 1226EBW0000019: 最大風速=11.5, 日期時間=2026-07-10-14, 測站=C0R950, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,649 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000019-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,660 - INFO - 保單 1226EBW0000020: 最大風速=10.0, 日期時間=2026-07-10-16, 測站=C2R980, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,660 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000020-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,673 - INFO - 保單 1226EBW0000021: 最大風速=4.8, 日期時間=2026-07-10-17, 測站=C2R170, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,675 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000021-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,688 - INFO - 保單 1226EBW0000022: 最大風速=10.1, 日期時間=2026-07-10-16, 測站=C0R570, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,688 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000022-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,688 - INFO - 保單 1226EBW0000023: 最大風速=10.5, 日期時間=2026-07-10-16, 測站=C0R930, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,688 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000023-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,704 - INFO - 保單 1226EBW0000024: 最大風速=4.8, 日期時間=2026-07-10-17, 測站=C2R170, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,704 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000024-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,713 - INFO - 保單 1226EBW0000025: 最大風速=10.5, 日期時間=2026-07-10-16, 測站=C0R930, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,713 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000025-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,726 - INFO - 保單 1226EBW0000026: 最大風速=10.5, 日期時間=2026-07-10-16, 測站=C0R930, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,726 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000026-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,737 - INFO - 保單 1226EBW0000027: 最大風速=10.5, 日期時間=2026-07-10-16, 測站=C0R930, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,740 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000027-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,747 - INFO - 保單 1226EBW0000028: 最大風速=10.5, 日期時間=2026-07-10-16, 測站=C0R930, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,747 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000028-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,760 - INFO - 保單 1226EBW0000029: 最大風速=10.5, 日期時間=2026-07-10-16, 測站=C0R930, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,760 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000029-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,772 - INFO - 保單 1226EBW0000030: 最大風速=10.1, 日期時間=2026-07-10-16, 測站=C0R160, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,773 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000030-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,784 - INFO - 保單 1226EBW0000031: 最大風速=10.1, 日期時間=2026-07-10-16, 測站=C0R160, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,784 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000031-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,791 - INFO - 保單 1226EBW0000032: 最大風速=4.4, 日期時間=2026-07-10-12, 測站=C0R150, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,791 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000032-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,805 - INFO - 保單 1226EBW0000033: 最大風速=10.1, 日期時間=2026-07-10-16, 測站=C0R160, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,805 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000033-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,815 - INFO - 保單 1226EBW0000034: 最大風速=10.1, 日期時間=2026-07-10-16, 測站=C0R160, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,815 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000034-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,826 - INFO - 保單 1226EBW0000035: 最大風速=9.2, 日期時間=2026-07-10-17, 測站=C0R190, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,826 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000035-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,837 - INFO - 保單 1226EBW0000036: 最大風速=13.0, 日期時間=2026-07-10-17, 測站=C0R960, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,837 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000036-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,852 - INFO - 保單 1226EBW0000037: 最大風速=12.0, 日期時間=2026-07-10-16, 測站=C0R580, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,853 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000037-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,862 - INFO - 保單 1226EBW0000038: 最大風速=6.8, 日期時間=2026-07-10-17, 測站=C0R850, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,862 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000038-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,872 - INFO - 保單 1226EBW0000039: 最大風速=10.0, 日期時間=2026-07-10-16, 測站=C2R980, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,872 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000039-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,882 - INFO - 保單 1226EBW0000040: 最大風速=7.9, 日期時間=2026-07-10-16, 測站=C0R220, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,882 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000040-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,900 - INFO - 保單 1226EBW0000041: 最大風速=7.9, 日期時間=2026-07-10-16, 測站=C0R220, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,900 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000041-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,913 - INFO - 保單 1226EBW0000042: 最大風速=12.0, 日期時間=2026-07-10-16, 測站=C0R580, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,913 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000042-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,926 - INFO - 保單 1226EBW0000043: 最大風速=11.4, 日期時間=2026-07-10-17, 測站=C0R520, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,926 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000043-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,937 - INFO - 保單 1226EBW0000044: 最大風速=11.5, 日期時間=2026-07-10-14, 測站=C0R950, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,937 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000044-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,950 - INFO - 保單 1226EBW0000045: 最大風速=11.5, 日期時間=2026-07-10-14, 測站=C0R950, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,950 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000045-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,965 - INFO - 保單 1226EBW0000046: 最大風速=11.5, 日期時間=2026-07-10-14, 測站=C0R950, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,965 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000046-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,976 - INFO - 保單 1226EBW0000047: 最大風速=10.0, 日期時間=2026-07-10-16, 測站=C2R980, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,976 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000047-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:41,986 - INFO - 保單 1226EBW0000048: 最大風速=10.5, 日期時間=2026-07-10-16, 測站=C0R930, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:41,986 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000048-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,005 - INFO - 保單 1226EBW0000049: 最大風速=13.0, 日期時間=2026-07-10-17, 測站=C0R960, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,006 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000049-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,018 - INFO - 保單 1226EBW0000050: 最大風速=7.7, 日期時間=2026-07-10-16, 測站=C2RA10, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,018 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000050-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,034 - INFO - 保單 1226EBW0000051: 最大風速=7.9, 日期時間=2026-07-10-16, 測站=C0R220, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,034 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000051-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,046 - INFO - 保單 1226EBW0000052: 最大風速=4.8, 日期時間=2026-07-10-17, 測站=C2R170, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,046 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000052-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,057 - INFO - 保單 1226EBW0000053: 最大風速=10.0, 日期時間=2026-07-10-16, 測站=C2R980, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,059 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000053-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,070 - INFO - 保單 1226EBW0000054: 最大風速=10.5, 日期時間=2026-07-10-16, 測站=C0R930, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,070 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000054-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,079 - INFO - 保單 1226EBW0000055: 最大風速=7.9, 日期時間=2026-07-10-16, 測站=C0R220, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,079 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000055-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,094 - INFO - 保單 1226EBW0000056: 最大風速=6.8, 日期時間=2026-07-10-17, 測站=C0R850, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,096 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000056-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,108 - INFO - 保單 1226EBW0000057: 最大風速=8.3, 日期時間=2026-07-10-17, 測站=C2R550, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,108 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000057-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,118 - INFO - 保單 1226EBW0000058: 最大風速=6.8, 日期時間=2026-07-10-17, 測站=C0R850, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,118 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000058-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,133 - INFO - 保單 1226EBW0000059: 最大風速=12.0, 日期時間=2026-07-10-16, 測站=C0R580, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,133 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000059-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,141 - INFO - 保單 1226EBW0000060: 最大風速=15.0, 日期時間=2026-07-10-17, 測站=C0R540, 賠付比例=2, 預估理賠金額=61919.5
+2026-09-10 15:39:42,141 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000060-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,153 - INFO - 保單 1226EBW0000061: 最大風速=15.0, 日期時間=2026-07-10-17, 測站=C0R540, 賠付比例=2, 預估理賠金額=50314.5
+2026-09-10 15:39:42,153 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000061-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,168 - INFO - 保單 1226EBW0000062: 最大風速=15.0, 日期時間=2026-07-10-17, 測站=C0R540, 賠付比例=2, 預估理賠金額=50328.5
+2026-09-10 15:39:42,168 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000062-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,176 - INFO - 保單 1226EBW0000063: 最大風速=11.5, 日期時間=2026-07-10-14, 測站=C0R950, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,176 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000063-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,182 - INFO - 保單 1226EBW0000064: 最大風速=13.0, 日期時間=2026-07-10-17, 測站=C0R960, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,182 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000064-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,197 - INFO - 保單 1226EBW0000065: 最大風速=6.5, 日期時間=2026-07-10-16, 測站=C2R970, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,197 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000065-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,210 - INFO - 保單 1226EBW0000066: 最大風速=6.8, 日期時間=2026-07-10-17, 測站=C0R850, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,210 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000066-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,223 - INFO - 保單 1226EBW0000067: 最大風速=13.0, 日期時間=2026-07-10-17, 測站=C0R960, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,223 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000067-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,235 - INFO - 保單 1226EBW0000068: 最大風速=10.0, 日期時間=2026-07-10-16, 測站=C2R980, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,235 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000068-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,244 - INFO - 保單 1226EBW0000069: 最大風速=7.7, 日期時間=2026-07-10-16, 測站=C2RA10, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,244 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000069-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,259 - INFO - 保單 1226EBW0000070: 最大風速=13.0, 日期時間=2026-07-10-17, 測站=C0R960, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,261 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000070-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,272 - INFO - 保單 1226EBW0000072: 最大風速=10.3, 日期時間=2026-07-10-16, 測站=C0R560, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,272 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000072-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,285 - INFO - 保單 1226EBW0000073: 最大風速=13.0, 日期時間=2026-07-10-17, 測站=C0R960, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,285 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000073-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,296 - INFO - 保單 1226EBW0000074: 最大風速=13.0, 日期時間=2026-07-10-17, 測站=C0R960, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,298 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000074-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,310 - INFO - 保單 1226EBW0000075: 最大風速=13.0, 日期時間=2026-07-10-17, 測站=C0R960, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,310 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000075-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,322 - INFO - 保單 1226EBW0000076: 最大風速=10.1, 日期時間=2026-07-10-16, 測站=C0R570, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,322 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000076-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,335 - INFO - 保單 1226EBW0000077: 最大風速=6.8, 日期時間=2026-07-10-17, 測站=C0R850, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,335 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000077-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,343 - INFO - 保單 1226EBW0000078: 最大風速=10.5, 日期時間=2026-07-10-16, 測站=C0R930, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,343 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000078-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,354 - INFO - 保單 1226EBW0000079: 最大風速=11.5, 日期時間=2026-07-10-14, 測站=C0R950, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,354 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000079-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,365 - INFO - 保單 1226EBW0000080: 最大風速=10.5, 日期時間=2026-07-10-16, 測站=C0R930, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,365 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000080-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,380 - INFO - 保單 1226EBW0000081: 最大風速=10.5, 日期時間=2026-07-10-16, 測站=C0R930, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,380 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000081-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,394 - INFO - 保單 1226EBW0000082: 最大風速=10.3, 日期時間=2026-07-10-16, 測站=C0R560, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,394 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000082-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,404 - INFO - 保單 1226EBW0000083: 最大風速=10.3, 日期時間=2026-07-10-16, 測站=C0R560, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,404 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000083-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,420 - INFO - 保單 1226EBW0000084: 最大風速=13.0, 日期時間=2026-07-10-17, 測站=C0R960, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,420 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000084-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,427 - INFO - 保單 1226EBW0000085: 最大風速=13.0, 日期時間=2026-07-10-17, 測站=C0R960, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,427 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000085-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,445 - INFO - 保單 1226EBW0000086: 最大風速=13.0, 日期時間=2026-07-10-17, 測站=C0R960, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,445 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000086-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,456 - INFO - 保單 1226EBW0000087: 最大風速=13.0, 日期時間=2026-07-10-17, 測站=C0R960, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,456 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000087-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,466 - INFO - 保單 1226EBW0000088: 最大風速=13.0, 日期時間=2026-07-10-17, 測站=C0R960, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,466 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000088-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,477 - INFO - 保單 1226EBW0000089: 最大風速=13.0, 日期時間=2026-07-10-17, 測站=C0R960, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,477 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000089-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,487 - INFO - 保單 1226EBW0000090: 最大風速=13.0, 日期時間=2026-07-10-17, 測站=C0R960, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,487 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000090-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,500 - INFO - 保單 1226EBW0000091: 最大風速=10.5, 日期時間=2026-07-10-16, 測站=C0R930, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,500 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1226EBW0000091-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,521 - INFO - 保單 1326EBW0000001: 最大風速=8.0, 日期時間=2026-07-10-17, 測站=C0R470, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,521 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000001-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,531 - INFO - 保單 1326EBW0000002: 最大風速=8.0, 日期時間=2026-07-10-17, 測站=C0R470, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,531 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000002-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,544 - INFO - 保單 1326EBW0000003: 最大風速=5.4, 日期時間=2026-07-10-15, 測站=E2P980, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,546 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000003-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,557 - INFO - 保單 1326EBW0000004: 最大風速=7.6, 日期時間=2026-07-10-15, 測站=C2V570, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,557 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000004-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,571 - INFO - 保單 1326EBW0000005: 最大風速=7.0, 日期時間=2026-07-10-14, 測站=C2V260, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,571 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000005-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,581 - INFO - 保單 1326EBW0000006: 最大風速=7.0, 日期時間=2026-07-10-14, 測站=C2V260, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,581 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000006-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,587 - INFO - 保單 1326EBW0000007: 最大風速=7.0, 日期時間=2026-07-10-14, 測站=C2V260, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,587 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000007-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,597 - INFO - 保單 1326EBW0000008: 最大風速=7.0, 日期時間=2026-07-10-14, 測站=C2V260, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,597 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000008-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,613 - INFO - 保單 1326EBW0000009: 最大風速=7.6, 日期時間=2026-07-10-15, 測站=C2V570, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,613 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000009-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,627 - INFO - 保單 1326EBW0000010: 最大風速=10.0, 日期時間=2026-07-10-17, 測站=72V140, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,627 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000010-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,638 - INFO - 保單 1326EBW0000011: 最大風速=7.6, 日期時間=2026-07-10-15, 測站=C2V570, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,638 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000011-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,654 - INFO - 保單 1326EBW0000012: 最大風速=7.6, 日期時間=2026-07-10-15, 測站=C2V570, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,654 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000012-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,668 - INFO - 保單 1326EBW0000013: 最大風速=10.0, 日期時間=2026-07-10-17, 測站=72V140, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,668 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000013-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,679 - INFO - 保單 1326EBW0000014: 最大風速=7.6, 日期時間=2026-07-10-15, 測站=C2V570, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,679 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000014-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,689 - INFO - 保單 1326EBW0000015: 最大風速=9.3, 日期時間=2026-07-10-17, 測站=C2V310, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,689 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000015-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,703 - INFO - 保單 1326EBW0000016: 最大風速=9.3, 日期時間=2026-07-10-17, 測站=C2V310, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,703 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000016-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,709 - INFO - 保單 1326EBW0000017: 最大風速=7.6, 日期時間=2026-07-10-15, 測站=C2V570, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,719 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000017-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,731 - INFO - 保單 1326EBW0000018: 最大風速=9.3, 日期時間=2026-07-10-17, 測站=C2V310, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,731 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000018-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,739 - INFO - 保單 1326EBW0000019: 最大風速=9.3, 日期時間=2026-07-10-17, 測站=C2V310, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,739 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000019-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,753 - INFO - 保單 1326EBW0000020: 最大風速=7.6, 日期時間=2026-07-10-15, 測站=C2V570, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,757 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000020-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,760 - INFO - 保單 1326EBW0000021: 最大風速=7.0, 日期時間=2026-07-10-14, 測站=C2V260, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,760 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000021-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,780 - INFO - 保單 1326EBW0000022: 最大風速=7.6, 日期時間=2026-07-10-15, 測站=C2V570, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,780 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000022-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,791 - INFO - 保單 1326EBW0000023: 最大風速=7.6, 日期時間=2026-07-10-15, 測站=C2V570, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,791 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000023-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,801 - INFO - 保單 1326EBW0000024: 最大風速=6.0, 日期時間=2026-07-10-14, 測站=C0V370, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,801 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000024-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,818 - INFO - 保單 1326EBW0000025: 最大風速=6.0, 日期時間=2026-07-10-14, 測站=C0V370, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,818 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000025-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,828 - INFO - 保單 1326EBW0000026: 最大風速=9.1, 日期時間=2026-07-10-15, 測站=C0V440, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,830 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000026-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,834 - INFO - 保單 1326EBW0000027: 最大風速=7.6, 日期時間=2026-07-10-15, 測站=C2V570, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,834 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000027-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,853 - INFO - 保單 1326EBW0000028: 最大風速=10.0, 日期時間=2026-07-10-17, 測站=72V140, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,853 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000028-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,869 - INFO - 保單 1326EBW0000029: 最大風速=7.6, 日期時間=2026-07-10-15, 測站=C2V570, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,873 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000029-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,885 - INFO - 保單 1326EBW0000030: 最大風速=7.6, 日期時間=2026-07-10-15, 測站=C2V570, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,885 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000030-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,894 - INFO - 保單 1326EBW0000031: 最大風速=8.8, 日期時間=2026-07-10-15, 測站=C0V770, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,894 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000031-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,903 - INFO - 保單 1326EBW0000032: 最大風速=7.6, 日期時間=2026-07-10-15, 測站=C2V570, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,903 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000032-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,914 - INFO - 保單 1326EBW0000033: 最大風速=7.6, 日期時間=2026-07-10-15, 測站=C2V570, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,924 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000033-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,934 - INFO - 保單 1326EBW0000034: 最大風速=10.0, 日期時間=2026-07-10-17, 測站=72V140, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,934 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000034-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,944 - INFO - 保單 1326EBW0000035: 最大風速=7.6, 日期時間=2026-07-10-15, 測站=C2V570, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,944 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000035-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,958 - INFO - 保單 1326EBW0000036: 最大風速=7.6, 日期時間=2026-07-10-15, 測站=C2V570, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,958 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000036-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,975 - INFO - 保單 1326EBW0000037: 最大風速=7.6, 日期時間=2026-07-10-15, 測站=C2V570, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,975 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000037-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,986 - INFO - 保單 1326EBW0000038: 最大風速=9.3, 日期時間=2026-07-10-17, 測站=C2V310, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,986 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000038-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:42,996 - INFO - 保單 1326EBW0000039: 最大風速=9.3, 日期時間=2026-07-10-17, 測站=C2V310, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:42,996 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000039-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,009 - INFO - 保單 1326EBW0000040: 最大風速=9.3, 日期時間=2026-07-10-17, 測站=C2V310, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,009 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000040-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,026 - INFO - 保單 1326EBW0000041: 最大風速=10.0, 日期時間=2026-07-10-17, 測站=72V140, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,026 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000041-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,039 - INFO - 保單 1326EBW0000042: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,039 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000042-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,057 - INFO - 保單 1326EBW0000043: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,057 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000043-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,068 - INFO - 保單 1326EBW0000044: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,068 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000044-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,078 - INFO - 保單 1326EBW0000045: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,078 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000045-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,089 - INFO - 保單 1326EBW0000046: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,089 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000046-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,108 - INFO - 保單 1326EBW0000047: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,108 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000047-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,120 - INFO - 保單 1326EBW0000048: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,120 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000048-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,130 - INFO - 保單 1326EBW0000049: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,130 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000049-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,144 - INFO - 保單 1326EBW0000050: 最大風速=7.0, 日期時間=2026-07-10-14, 測站=C2V260, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,144 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000050-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,155 - INFO - 保單 1326EBW0000051: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,155 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000051-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,170 - INFO - 保單 1326EBW0000052: 最大風速=9.4, 日期時間=2026-07-10-15, 測站=C2V580, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,170 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000052-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,182 - INFO - 保單 1326EBW0000053: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,182 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000053-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,190 - INFO - 保單 1326EBW0000054: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,190 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000054-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,203 - INFO - 保單 1326EBW0000055: 最大風速=7.0, 日期時間=2026-07-10-14, 測站=C2V260, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,203 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000055-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,212 - INFO - 保單 1326EBW0000056: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,212 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000056-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,221 - INFO - 保單 1326EBW0000057: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,221 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000057-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,232 - INFO - 保單 1326EBW0000058: 最大風速=7.0, 日期時間=2026-07-10-14, 測站=C2V260, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,232 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000058-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,249 - INFO - 保單 1326EBW0000059: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,249 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000059-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,257 - INFO - 保單 1326EBW0000060: 最大風速=9.4, 日期時間=2026-07-10-15, 測站=C2V580, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,257 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000060-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,273 - INFO - 保單 1326EBW0000061: 最大風速=9.4, 日期時間=2026-07-10-15, 測站=C2V580, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,273 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000061-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,285 - INFO - 保單 1326EBW0000062: 最大風速=7.0, 日期時間=2026-07-10-14, 測站=C2V260, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,285 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000062-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,297 - INFO - 保單 1326EBW0000063: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,297 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000063-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,304 - INFO - 保單 1326EBW0000064: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,304 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000064-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,315 - INFO - 保單 1326EBW0000065: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,315 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000065-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,328 - INFO - 保單 1326EBW0000066: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,328 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000066-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,345 - INFO - 保單 1326EBW0000067: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,345 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000067-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,355 - INFO - 保單 1326EBW0000068: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,355 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000068-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,366 - INFO - 保單 1326EBW0000069: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,366 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000069-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,381 - INFO - 保單 1326EBW0000070: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,381 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000070-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,392 - INFO - 保單 1326EBW0000071: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,392 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000071-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,397 - INFO - 保單 1326EBW0000072: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,397 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000072-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,419 - INFO - 保單 1326EBW0000073: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,419 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000073-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,429 - INFO - 保單 1326EBW0000074: 最大風速=7.0, 日期時間=2026-07-10-14, 測站=C2V260, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,429 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000074-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,442 - INFO - 保單 1326EBW0000075: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,442 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000075-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,453 - INFO - 保單 1326EBW0000076: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,453 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000076-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,467 - INFO - 保單 1326EBW0000077: 最大風速=7.0, 日期時間=2026-07-10-14, 測站=C2V260, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,467 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000077-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,478 - INFO - 保單 1326EBW0000078: 最大風速=10.0, 日期時間=2026-07-10-17, 測站=72V140, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,478 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000078-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,488 - INFO - 保單 1326EBW0000079: 最大風速=10.0, 日期時間=2026-07-10-17, 測站=72V140, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,488 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000079-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,503 - INFO - 保單 1326EBW0000080: 最大風速=10.0, 日期時間=2026-07-10-17, 測站=72V140, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,503 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000080-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,519 - INFO - 保單 1326EBW0000081: 最大風速=7.8, 日期時間=2026-07-10-16, 測站=C0V740, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,519 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000081-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,529 - INFO - 保單 1326EBW0000082: 最大風速=9.3, 日期時間=2026-07-10-17, 測站=C2V310, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,529 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000082-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,540 - INFO - 保單 1326EBW0000083: 最大風速=7.8, 日期時間=2026-07-10-16, 測站=C0V740, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,540 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000083-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,551 - INFO - 保單 1326EBW0000084: 最大風速=10.0, 日期時間=2026-07-10-17, 測站=72V140, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,551 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000084-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,565 - INFO - 保單 1326EBW0000085: 最大風速=10.0, 日期時間=2026-07-10-17, 測站=72V140, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,570 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000085-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,580 - INFO - 保單 1326EBW0000086: 最大風速=10.0, 日期時間=2026-07-10-17, 測站=72V140, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,580 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000086-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,593 - INFO - 保單 1326EBW0000087: 最大風速=10.0, 日期時間=2026-07-10-17, 測站=72V140, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,593 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000087-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,603 - INFO - 保單 1326EBW0000088: 最大風速=7.8, 日期時間=2026-07-10-16, 測站=C0V740, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,604 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000088-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,615 - INFO - 保單 1326EBW0000089: 最大風速=10.6, 日期時間=2026-07-10-16, 測站=C0R590, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,615 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000089-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,625 - INFO - 保單 1326EBW0000090: 最大風速=10.6, 日期時間=2026-07-10-16, 測站=C0R590, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,626 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000090-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,634 - INFO - 保單 1326EBW0000091: 最大風速=10.0, 日期時間=2026-07-10-17, 測站=72V140, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,635 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000091-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,641 - INFO - 保單 1326EBW0000092: 最大風速=10.0, 日期時間=2026-07-10-17, 測站=72V140, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,641 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000092-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,648 - INFO - 保單 1326EBW0000093: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,648 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000093-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,660 - INFO - 保單 1326EBW0000094: 最大風速=9.4, 日期時間=2026-07-10-15, 測站=C2V580, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,660 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000094-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,672 - INFO - 保單 1326EBW0000095: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,672 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000095-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,682 - INFO - 保單 1326EBW0000096: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,683 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000096-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,691 - INFO - 保單 1326EBW0000097: 最大風速=9.4, 日期時間=2026-07-10-15, 測站=C2V580, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,692 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000097-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,703 - INFO - 保單 1326EBW0000098: 最大風速=9.4, 日期時間=2026-07-10-15, 測站=C2V580, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,704 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000098-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,712 - INFO - 保單 1326EBW0000099: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,712 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000099-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,712 - INFO - 保單 1326EBW0000100: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,712 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000100-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,722 - INFO - 保單 1326EBW0000101: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,722 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000101-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,733 - INFO - 保單 1326EBW0000102: 最大風速=9.4, 日期時間=2026-07-10-15, 測站=C2V580, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,733 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000102-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,733 - INFO - 保單 1326EBW0000103: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,733 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000103-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,743 - INFO - 保單 1326EBW0000104: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,743 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000104-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,753 - INFO - 保單 1326EBW0000105: 最大風速=7.0, 日期時間=2026-07-10-14, 測站=C2V260, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,753 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000105-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,753 - INFO - 保單 1326EBW0000106: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,753 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000106-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,765 - INFO - 保單 1326EBW0000107: 最大風速=9.4, 日期時間=2026-07-10-15, 測站=C2V580, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,765 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000107-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,774 - INFO - 保單 1326EBW0000108: 最大風速=7.0, 日期時間=2026-07-10-14, 測站=C2V260, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,774 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000108-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,774 - INFO - 保單 1326EBW0000109: 最大風速=7.0, 日期時間=2026-07-10-14, 測站=C2V260, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,774 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000109-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,784 - INFO - 保單 1326EBW0000110: 最大風速=10.0, 日期時間=2026-07-10-17, 測站=72V140, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,784 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000110-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,784 - INFO - 保單 1326EBW0000111: 最大風速=10.0, 日期時間=2026-07-10-17, 測站=72V140, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,784 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000111-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,806 - INFO - 保單 1326EBW0000112: 最大風速=7.8, 日期時間=2026-07-10-16, 測站=C0V740, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,806 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000112-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,816 - INFO - 保單 1326EBW0000113: 最大風速=10.0, 日期時間=2026-07-10-17, 測站=72V140, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,816 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000113-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,822 - INFO - 保單 1326EBW0000114: 最大風速=7.8, 日期時間=2026-07-10-16, 測站=C0V740, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,825 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000114-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,834 - INFO - 保單 1326EBW0000115: 最大風速=9.4, 日期時間=2026-07-10-15, 測站=C2V580, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,834 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000115-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,841 - INFO - 保單 1326EBW0000116: 最大風速=9.4, 日期時間=2026-07-10-15, 測站=C2V580, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,841 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000116-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,847 - INFO - 保單 1326EBW0000117: 最大風速=9.4, 日期時間=2026-07-10-15, 測站=C2V580, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,847 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000117-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,863 - INFO - 保單 1326EBW0000118: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,863 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000118-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,873 - INFO - 保單 1326EBW0000119: 最大風速=9.4, 日期時間=2026-07-10-15, 測站=C2V580, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,873 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000119-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,882 - INFO - 保單 1326EBW0000120: 最大風速=9.4, 日期時間=2026-07-10-15, 測站=C2V580, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,882 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000120-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,890 - INFO - 保單 1326EBW0000121: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,890 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000121-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,901 - INFO - 保單 1326EBW0000122: 最大風速=9.4, 日期時間=2026-07-10-15, 測站=C2V580, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,901 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000122-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,908 - INFO - 保單 1326EBW0000123: 最大風速=9.4, 日期時間=2026-07-10-15, 測站=C2V580, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,908 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000123-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,917 - INFO - 保單 1326EBW0000124: 最大風速=9.4, 日期時間=2026-07-10-15, 測站=C2V580, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,918 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000124-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,925 - INFO - 保單 1326EBW0000125: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,925 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000125-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,936 - INFO - 保單 1326EBW0000126: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,936 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000126-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,948 - INFO - 保單 1326EBW0000127: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,948 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000127-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,958 - INFO - 保單 1326EBW0000128: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,958 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000128-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,971 - INFO - 保單 1326EBW0000129: 最大風速=6.7, 日期時間=2026-07-10-13, 測站=C2V920, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,971 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000129-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,975 - INFO - 保單 1326EBW0000130: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,975 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000130-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:43,986 - INFO - 保單 1326EBW0000131: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:43,986 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000131-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,003 - INFO - 保單 1326EBW0000132: 最大風速=9.4, 日期時間=2026-07-10-15, 測站=C2V580, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,004 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000132-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,013 - INFO - 保單 1326EBW0000133: 最大風速=9.4, 日期時間=2026-07-10-15, 測站=C2V580, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,015 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000133-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,025 - INFO - 保單 1326EBW0000134: 最大風速=7.0, 日期時間=2026-07-10-14, 測站=C2V260, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,025 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000134-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,036 - INFO - 保單 1326EBW0000135: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,036 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000135-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,043 - INFO - 保單 1326EBW0000136: 最大風速=7.0, 日期時間=2026-07-10-14, 測站=C2V260, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,043 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000136-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,055 - INFO - 保單 1326EBW0000137: 最大風速=9.4, 日期時間=2026-07-10-15, 測站=C2V580, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,055 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000137-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,062 - INFO - 保單 1326EBW0000138: 最大風速=9.4, 日期時間=2026-07-10-15, 測站=C2V580, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,062 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000138-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,072 - INFO - 保單 1326EBW0000139: 最大風速=9.4, 日期時間=2026-07-10-15, 測站=C2V580, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,072 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000139-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,084 - INFO - 保單 1326EBW0000140: 最大風速=5.2, 日期時間=2026-07-10-16, 測站=C0V360, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,084 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1326EBW0000140-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,092 - INFO - 保單 1526EBW0000001: 最大風速=7.1, 日期時間=2026-07-10-16, 測站=C0K560, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,092 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000001-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,104 - INFO - 保單 1526EBW0000002: 最大風速=12.6, 日期時間=2026-07-10-16, 測站=467290, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,104 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000002-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,113 - INFO - 保單 1526EBW0000003: 最大風速=12.6, 日期時間=2026-07-10-16, 測站=467290, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,113 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000003-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,113 - INFO - 保單 1526EBW0000004: 最大風速=12.6, 日期時間=2026-07-10-16, 測站=467290, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,113 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000004-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,130 - INFO - 保單 1526EBW0000005: 最大風速=10.0, 日期時間=2026-07-10-17, 測站=A2K570, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,130 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000005-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,137 - INFO - 保單 1526EBW0000006: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=605.0
+2026-09-10 15:39:44,137 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000006-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,148 - INFO - 保單 1526EBW0000007: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=595.5
+2026-09-10 15:39:44,148 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000007-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,155 - INFO - 保單 1526EBW0000008: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=562.5
+2026-09-10 15:39:44,155 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000008-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,168 - INFO - 保單 1526EBW0000009: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=481.0
+2026-09-10 15:39:44,168 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000009-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,175 - INFO - 保單 1526EBW0000010: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=881.5
+2026-09-10 15:39:44,175 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000010-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,186 - INFO - 保單 1526EBW0000011: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=1183.0
+2026-09-10 15:39:44,186 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000011-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,196 - INFO - 保單 1526EBW0000012: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=966.0
+2026-09-10 15:39:44,196 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000012-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,196 - INFO - 保單 1526EBW0000013: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=461.0
+2026-09-10 15:39:44,206 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000013-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,213 - INFO - 保單 1526EBW0000014: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=508.5
+2026-09-10 15:39:44,213 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000014-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,217 - INFO - 保單 1526EBW0000015: 最大風速=14.6, 日期時間=2026-07-10-17, 測站=A2K630, 賠付比例=2, 預估理賠金額=858.0
+2026-09-10 15:39:44,223 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000015-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,237 - INFO - 保單 1526EBW0000016: 最大風速=15.9, 日期時間=2026-07-10-16, 測站=C2K620, 賠付比例=2, 預估理賠金額=1381.0
+2026-09-10 15:39:44,237 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000016-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,248 - INFO - 保單 1526EBW0000017: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=823.5
+2026-09-10 15:39:44,248 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000017-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,258 - INFO - 保單 1526EBW0000018: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=1347.5
+2026-09-10 15:39:44,258 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000018-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,262 - INFO - 保單 1526EBW0000019: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=912.5
+2026-09-10 15:39:44,262 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000019-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,275 - INFO - 保單 1526EBW0000020: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=1523.0
+2026-09-10 15:39:44,275 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000020-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,285 - INFO - 保單 1526EBW0000021: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=591.0
+2026-09-10 15:39:44,285 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000021-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,295 - INFO - 保單 1526EBW0000022: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,295 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000022-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,299 - INFO - 保單 1526EBW0000023: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,299 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000023-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,308 - INFO - 保單 1526EBW0000024: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=1313.5
+2026-09-10 15:39:44,308 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000024-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,319 - INFO - 保單 1526EBW0000025: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,319 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000025-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,330 - INFO - 保單 1526EBW0000026: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=667.0
+2026-09-10 15:39:44,330 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000026-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,340 - INFO - 保單 1526EBW0000027: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,340 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000027-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,349 - INFO - 保單 1526EBW0000028: 最大風速=14.6, 日期時間=2026-07-10-17, 測站=A2K630, 賠付比例=2, 預估理賠金額=1425.0
+2026-09-10 15:39:44,349 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000028-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,351 - INFO - 保單 1526EBW0000029: 最大風速=14.6, 日期時間=2026-07-10-17, 測站=A2K630, 賠付比例=2, 預估理賠金額=1100.0
+2026-09-10 15:39:44,359 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000029-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,367 - INFO - 保單 1526EBW0000030: 最大風速=14.6, 日期時間=2026-07-10-17, 測站=A2K630, 賠付比例=2, 預估理賠金額=1648.5
+2026-09-10 15:39:44,367 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000030-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,376 - INFO - 保單 1526EBW0000031: 最大風速=14.6, 日期時間=2026-07-10-17, 測站=A2K630, 賠付比例=2, 預估理賠金額=1098.0
+2026-09-10 15:39:44,376 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000031-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,388 - INFO - 保單 1526EBW0000032: 最大風速=14.6, 日期時間=2026-07-10-17, 測站=A2K630, 賠付比例=2, 預估理賠金額=1180.0
+2026-09-10 15:39:44,388 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000032-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,390 - INFO - 保單 1526EBW0000033: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,390 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000033-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,400 - INFO - 保單 1526EBW0000034: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=905.0
+2026-09-10 15:39:44,400 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000034-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,410 - INFO - 保單 1526EBW0000035: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=1201.5
+2026-09-10 15:39:44,410 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000035-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,421 - INFO - 保單 1526EBW0000036: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,421 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000036-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,434 - INFO - 保單 1526EBW0000037: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,434 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000037-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,444 - INFO - 保單 1526EBW0000038: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,444 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000038-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,451 - INFO - 保單 1526EBW0000039: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,451 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000039-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,462 - INFO - 保單 1526EBW0000040: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,462 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000040-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,472 - INFO - 保單 1526EBW0000041: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,472 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000041-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,485 - INFO - 保單 1526EBW0000042: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,486 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000042-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,494 - INFO - 保單 1526EBW0000043: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=1704.0
+2026-09-10 15:39:44,494 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000043-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,506 - INFO - 保單 1526EBW0000044: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=876.0
+2026-09-10 15:39:44,507 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000044-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,518 - INFO - 保單 1526EBW0000045: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=1921.0
+2026-09-10 15:39:44,518 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000045-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,530 - INFO - 保單 1526EBW0000046: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=586.0
+2026-09-10 15:39:44,530 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000046-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,541 - INFO - 保單 1526EBW0000047: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=1364.5
+2026-09-10 15:39:44,541 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000047-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,545 - INFO - 保單 1526EBW0000048: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=1496.5
+2026-09-10 15:39:44,551 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000048-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,562 - INFO - 保單 1526EBW0000049: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=794.0
+2026-09-10 15:39:44,562 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000049-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,569 - INFO - 保單 1526EBW0000050: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=561.5
+2026-09-10 15:39:44,569 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000050-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,574 - INFO - 保單 1526EBW0000051: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=793.0
+2026-09-10 15:39:44,574 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000051-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,585 - INFO - 保單 1526EBW0000052: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,585 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000052-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,594 - INFO - 保單 1526EBW0000053: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,594 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000053-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,605 - INFO - 保單 1526EBW0000054: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,605 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000054-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,615 - INFO - 保單 1526EBW0000055: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,615 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000055-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,625 - INFO - 保單 1526EBW0000056: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,625 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000056-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,634 - INFO - 保單 1526EBW0000057: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,635 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000057-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,642 - INFO - 保單 1526EBW0000058: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=653.0
+2026-09-10 15:39:44,642 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000058-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,646 - INFO - 保單 1526EBW0000059: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=1417.5
+2026-09-10 15:39:44,646 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000059-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,657 - INFO - 保單 1526EBW0000060: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=691.0
+2026-09-10 15:39:44,657 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000060-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,670 - INFO - 保單 1526EBW0000061: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=922.0
+2026-09-10 15:39:44,670 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000061-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,677 - INFO - 保單 1526EBW0000062: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=550.5
+2026-09-10 15:39:44,677 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000062-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,691 - INFO - 保單 1526EBW0000063: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=805.5
+2026-09-10 15:39:44,691 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000063-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,704 - INFO - 保單 1526EBW0000064: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=457.0
+2026-09-10 15:39:44,704 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000064-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,713 - INFO - 保單 1526EBW0000065: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=1151.0
+2026-09-10 15:39:44,713 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000065-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,719 - INFO - 保單 1526EBW0000066: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=1441.0
+2026-09-10 15:39:44,719 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000066-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,730 - INFO - 保單 1526EBW0000067: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,730 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000067-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,743 - INFO - 保單 1526EBW0000068: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=775.0
+2026-09-10 15:39:44,743 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000068-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,752 - INFO - 保單 1526EBW0000069: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,752 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000069-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,759 - INFO - 保單 1526EBW0000070: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,759 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000070-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,773 - INFO - 保單 1526EBW0000071: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,773 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000071-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,780 - INFO - 保單 1526EBW0000072: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,780 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000072-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,791 - INFO - 保單 1526EBW0000073: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,791 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000073-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,802 - INFO - 保單 1526EBW0000074: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,802 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000074-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,810 - INFO - 保單 1526EBW0000075: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,810 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000075-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,822 - INFO - 保單 1526EBW0000076: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,822 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000076-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,830 - INFO - 保單 1526EBW0000077: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,830 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000077-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,841 - INFO - 保單 1526EBW0000078: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,843 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000078-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,853 - INFO - 保單 1526EBW0000079: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,853 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000079-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,861 - INFO - 保單 1526EBW0000080: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,861 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000080-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,875 - INFO - 保單 1526EBW0000081: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,875 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000081-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,883 - INFO - 保單 1526EBW0000082: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,883 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000082-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,891 - INFO - 保單 1526EBW0000083: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,891 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000083-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,903 - INFO - 保單 1526EBW0000084: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,903 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000084-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,919 - INFO - 保單 1526EBW0000085: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,919 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000085-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,930 - INFO - 保單 1526EBW0000086: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,930 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000086-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,943 - INFO - 保單 1526EBW0000087: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,943 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000087-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,954 - INFO - 保單 1526EBW0000088: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,954 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000088-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,965 - INFO - 保單 1526EBW0000089: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,965 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000089-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,974 - INFO - 保單 1526EBW0000090: 最大風速=14.6, 日期時間=2026-07-10-17, 測站=A2K630, 賠付比例=2, 預估理賠金額=1203.5
+2026-09-10 15:39:44,974 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000090-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:44,986 - INFO - 保單 1526EBW0000091: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:44,986 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000091-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,007 - INFO - 保單 1526EBW0000092: 最大風速=14.6, 日期時間=2026-07-10-17, 測站=A2K630, 賠付比例=2, 預估理賠金額=1998.0
+2026-09-10 15:39:45,009 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000092-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,020 - INFO - 保單 1526EBW0000093: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,020 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000093-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,031 - INFO - 保單 1526EBW0000094: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,031 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000094-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,036 - INFO - 保單 1526EBW0000095: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=883.5
+2026-09-10 15:39:45,044 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000095-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,056 - INFO - 保單 1526EBW0000096: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,056 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000096-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,066 - INFO - 保單 1526EBW0000097: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=541.0
+2026-09-10 15:39:45,066 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000097-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,076 - INFO - 保單 1526EBW0000098: 最大風速=17.0, 日期時間=2026-07-10-17, 測站=C0K460, 賠付比例=2, 預估理賠金額=2904.5
+2026-09-10 15:39:45,076 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000098-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,087 - INFO - 保單 1526EBW0000099: 最大風速=15.9, 日期時間=2026-07-10-16, 測站=C2K620, 賠付比例=2, 預估理賠金額=1198.0
+2026-09-10 15:39:45,087 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000099-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,098 - INFO - 保單 1526EBW0000100: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,098 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000100-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,108 - INFO - 保單 1526EBW0000101: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=1196.0
+2026-09-10 15:39:45,108 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000101-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,118 - INFO - 保單 1526EBW0000102: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,118 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000102-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,134 - INFO - 保單 1526EBW0000103: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,134 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000103-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,147 - INFO - 保單 1526EBW0000104: 最大風速=7.1, 日期時間=2026-07-10-16, 測站=C0K560, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,147 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000104-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,157 - INFO - 保單 1526EBW0000105: 最大風速=13.7, 日期時間=2026-07-10-16, 測站=C0K400, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,161 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000105-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,170 - INFO - 保單 1526EBW0000106: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=1286.5
+2026-09-10 15:39:45,170 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000106-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,178 - INFO - 保單 1526EBW0000107: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=2114.0
+2026-09-10 15:39:45,178 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000107-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,189 - INFO - 保單 1526EBW0000108: 最大風速=13.7, 日期時間=2026-07-10-16, 測站=C0K400, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,189 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000108-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,203 - INFO - 保單 1526EBW0000109: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=21375.0
+2026-09-10 15:39:45,203 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000109-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,208 - INFO - 保單 1526EBW0000110: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=253.0
+2026-09-10 15:39:45,208 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000110-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,222 - INFO - 保單 1526EBW0000111: 最大風速=15.4, 日期時間=2026-07-10-17, 測站=C0K390, 賠付比例=2, 預估理賠金額=2404.5
+2026-09-10 15:39:45,222 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000111-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,239 - INFO - 保單 1526EBW0000112: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,239 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000112-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,250 - INFO - 保單 1526EBW0000113: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,250 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000113-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,265 - INFO - 保單 1526EBW0000114: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,265 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000114-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,280 - INFO - 保單 1526EBW0000115: 最大風速=14.6, 日期時間=2026-07-10-17, 測站=A2K630, 賠付比例=2, 預估理賠金額=1853.0
+2026-09-10 15:39:45,280 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000115-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,290 - INFO - 保單 1526EBW0000116: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,290 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000116-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,290 - INFO - 保單 1526EBW0000117: 最大風速=14.6, 日期時間=2026-07-10-17, 測站=A2K630, 賠付比例=2, 預估理賠金額=341.6
+2026-09-10 15:39:45,298 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000117-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,305 - INFO - 保單 1526EBW0000118: 最大風速=14.6, 日期時間=2026-07-10-17, 測站=A2K630, 賠付比例=2, 預估理賠金額=718.2
+2026-09-10 15:39:45,305 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000118-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,310 - INFO - 保單 1526EBW0000119: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,310 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000119-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,332 - INFO - 保單 1526EBW0000120: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,332 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000120-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,341 - INFO - 保單 1526EBW0000121: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,341 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000121-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,353 - INFO - 保單 1526EBW0000122: 最大風速=13.0, 日期時間=2026-07-10-16, 測站=C0K330, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,353 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000122-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,369 - INFO - 保單 1526EBW0000123: 最大風速=16.1, 日期時間=2026-07-10-17, 測站=C0K480, 賠付比例=2, 預估理賠金額=1243.2
+2026-09-10 15:39:45,369 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000123-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,383 - INFO - 保單 1526EBW0000124: 最大風速=14.6, 日期時間=2026-07-10-17, 測站=A2K630, 賠付比例=2, 預估理賠金額=2280.0
+2026-09-10 15:39:45,384 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1526EBW0000124-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,392 - INFO - 保單 1626EBW0000001: 最大風速=8.8, 日期時間=2026-07-10-17, 測站=C0X180, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,392 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1626EBW0000001-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,407 - INFO - 保單 1626EBW0000002: 最大風速=9.7, 日期時間=2026-07-10-17, 測站=C0X300, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,407 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1626EBW0000002-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,416 - INFO - 保單 1626EBW0000003: 最大風速=9.7, 日期時間=2026-07-10-17, 測站=C0X300, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,416 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1626EBW0000003-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,434 - INFO - 保單 1626EBW0000004: 最大風速=11.5, 日期時間=2026-07-10-16, 測站=C0X210, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,434 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1626EBW0000004-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,444 - INFO - 保單 1626EBW0000005: 最大風速=11.5, 日期時間=2026-07-10-16, 測站=C0X210, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,444 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1626EBW0000005-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,455 - INFO - 保單 1626EBW0000006: 最大風速=8.0, 日期時間=2026-07-10-17, 測站=C0O830, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,457 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1626EBW0000006-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,465 - INFO - 保單 1726EBW0000001: 最大風速=10.1, 日期時間=2026-07-10-16, 測站=C2H9H0, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,465 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1726EBW0000001-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,487 - INFO - 保單 1726EBW0000002: 最大風速=12.1, 日期時間=2026-07-10-16, 測站=C0I460, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,487 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1726EBW0000002-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,498 - INFO - 保單 1726EBW0000003: 最大風速=12.4, 日期時間=2026-07-10-17, 測站=C0H960, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,498 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1726EBW0000003-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,513 - INFO - 保單 1726EBW0000004: 最大風速=12.1, 日期時間=2026-07-10-16, 測站=C0I460, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,513 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1726EBW0000004-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,523 - INFO - 保單 1726EBW0000005: 最大風速=12.4, 日期時間=2026-07-10-17, 測站=C0H960, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,523 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1726EBW0000005-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,537 - INFO - 保單 1726EBW0000006: 最大風速=12.4, 日期時間=2026-07-10-17, 測站=C0H960, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,537 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1726EBW0000006-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,547 - INFO - 保單 1726EBW0000007: 最大風速=12.1, 日期時間=2026-07-10-16, 測站=C0I460, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,547 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1726EBW0000007-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,557 - INFO - 保單 1726EBW0000008: 最大風速=5.0, 日期時間=2026-07-10-16, 測站=C2H950, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,557 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1726EBW0000008-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,568 - INFO - 保單 1726EBW0000009: 最大風速=5.0, 日期時間=2026-07-10-08, 測站=C0I380, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,568 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1726EBW0000009-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,584 - INFO - 保單 1726EBW0000010: 最大風速=5.3, 日期時間=2026-07-10-15, 測站=C2H9S0, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,584 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1726EBW0000010-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,605 - INFO - 保單 1726EBW0000011: 最大風速=3.9, 日期時間=2026-07-10-12, 測站=C2I210, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,605 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1726EBW0000011-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,608 - INFO - 保單 1726EBW0000012: 最大風速=3.9, 日期時間=2026-07-10-12, 測站=C2I210, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,618 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1726EBW0000012-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,629 - INFO - 保單 1726EBW0000013: 最大風速=5.0, 日期時間=2026-07-10-16, 測站=C2H950, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,629 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1726EBW0000013-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,640 - INFO - 保單 1726EBW0000014: 最大風速=5.0, 日期時間=2026-07-10-16, 測站=C2H950, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,640 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1726EBW0000014-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,651 - INFO - 保單 1726EBW0000015: 最大風速=12.1, 日期時間=2026-07-10-16, 測站=C0I460, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,651 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1726EBW0000015-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,661 - INFO - 保單 1726EBW0000016: 最大風速=3.9, 日期時間=2026-07-10-12, 測站=C2I210, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,662 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1726EBW0000016-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,673 - INFO - 保單 1726EBW0000017: 最大風速=3.9, 日期時間=2026-07-10-12, 測站=C2I210, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,674 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1726EBW0000017-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,687 - INFO - 保單 1726EBW0000018: 最大風速=3.9, 日期時間=2026-07-10-12, 測站=C2I210, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,687 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1726EBW0000018-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,697 - INFO - 保單 1726EBW0000019: 最大風速=3.9, 日期時間=2026-07-10-12, 測站=C2I210, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,699 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1726EBW0000019-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,699 - INFO - 保單 1726EBW0000020: 最大風速=3.9, 日期時間=2026-07-10-12, 測站=C2I210, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,699 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1726EBW0000020-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,709 - INFO - 保單 1726EBW0000021: 最大風速=3.9, 日期時間=2026-07-10-12, 測站=C2I210, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,709 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1726EBW0000021-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,720 - INFO - 保單 1726EBW0000022: 最大風速=5.0, 日期時間=2026-07-10-08, 測站=C0I380, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,720 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1726EBW0000022-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,735 - INFO - 保單 1726EBW0000023: 最大風速=5.0, 日期時間=2026-07-10-08, 測站=C0I380, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,739 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1726EBW0000023-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,744 - INFO - 保單 1726EBW0000024: 最大風速=5.0, 日期時間=2026-07-10-08, 測站=C0I380, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,744 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1726EBW0000024-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,751 - INFO - 保單 1826EBW0000001: 最大風速=14.2, 日期時間=2026-07-10-14, 測站=C0F0B0, 賠付比例=2, 預估理賠金額=1440.0
+2026-09-10 15:39:45,751 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\1826EBW0000001-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,761 - INFO - 保單 3026EBW0000001: 最大風速=9.5, 日期時間=2026-07-10-10, 測站=C0S740, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,761 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\3026EBW0000001-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,774 - INFO - 保單 3026EBW0000002: 最大風速=10.2, 日期時間=2026-07-10-10, 測站=82S580, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,774 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\3026EBW0000002-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,784 - INFO - 保單 3026EBW0000003: 最大風速=8.6, 日期時間=2026-07-10-10, 測站=C2SA40, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,784 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\3026EBW0000003-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,791 - INFO - 保單 3026EBW0000004: 最大風速=10.8, 日期時間=2026-07-10-10, 測站=C0S710, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,791 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\3026EBW0000004-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,801 - INFO - 保單 3026EBW0000005: 最大風速=10.2, 日期時間=2026-07-10-10, 測站=82S580, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,801 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\3026EBW0000005-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,801 - INFO - 保單 3026EBW0000006: 最大風速=10.2, 日期時間=2026-07-10-10, 測站=82S580, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,801 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\3026EBW0000006-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,811 - INFO - 保單 3026EBW0000007: 最大風速=7.2, 日期時間=2026-07-10-13, 測站=C0SB10, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,811 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\3026EBW0000007-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,821 - INFO - 保單 3026EBW0000008: 最大風速=6.6, 日期時間=2026-07-10-05, 測站=C0SA10, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,821 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\3026EBW0000008-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,821 - INFO - 保單 3026EBW0000009: 最大風速=6.6, 日期時間=2026-07-10-05, 測站=C0SA10, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,821 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\3026EBW0000009-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,831 - INFO - 保單 3026EBW0000010: 最大風速=4.4, 日期時間=2026-07-10-13, 測站=C0SA60, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,831 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\3026EBW0000010-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,844 - INFO - 保單 3026EBW0000011: 最大風速=6.6, 日期時間=2026-07-10-05, 測站=C0SA10, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,844 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\3026EBW0000011-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,861 - INFO - 保單 3026EBW0000012: 最大風速=7.2, 日期時間=2026-07-10-02, 測站=467660, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,863 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\3026EBW0000012-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,873 - INFO - 保單 3026EBW0000013: 最大風速=6.6, 日期時間=2026-07-10-05, 測站=C0SA10, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,873 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\3026EBW0000013-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,884 - INFO - 保單 3026EBW0000014: 最大風速=9.5, 日期時間=2026-07-10-16, 測站=C2S9A0, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,884 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\3026EBW0000014-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,893 - INFO - 保單 3026EBW0000015: 最大風速=9.5, 日期時間=2026-07-10-16, 測站=C2S9A0, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,893 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\3026EBW0000015-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,907 - INFO - 保單 3026EBW0000016: 最大風速=11.8, 日期時間=2026-07-10-14, 測站=C0SD20, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,907 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\3026EBW0000016-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,914 - INFO - 保單 3026EBW0000017: 最大風速=11.8, 日期時間=2026-07-10-14, 測站=C0SD20, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,924 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\3026EBW0000017-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,935 - INFO - 保單 3026EBW0000018: 最大風速=9.5, 日期時間=2026-07-10-12, 測站=C2SD60, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,935 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\3026EBW0000018-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,949 - INFO - 保單 3026EBW0000019: 最大風速=8.4, 日期時間=2026-07-10-10, 測站=72S200, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,950 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\3026EBW0000019-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,959 - INFO - 保單 3026EBW0000020: 最大風速=4.4, 日期時間=2026-07-10-13, 測站=C0SA60, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,959 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\3026EBW0000020-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,967 - INFO - 保單 3026EBW0000021: 最大風速=11.8, 日期時間=2026-07-10-14, 測站=C0SD20, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,973 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\3026EBW0000021-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:45,986 - INFO - 保單 3026EBW0000022: 最大風速=11.8, 日期時間=2026-07-10-14, 測站=C0SD20, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:45,986 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\3026EBW0000022-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:46,002 - INFO - 保單 3026EBW0000023: 最大風速=8.4, 日期時間=2026-07-10-10, 測站=72S200, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:46,002 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\3026EBW0000023-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:46,013 - INFO - 保單 3026EBW0000024: 最大風速=9.5, 日期時間=2026-07-10-12, 測站=C2SD60, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:46,013 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\3026EBW0000024-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:46,028 - INFO - 保單 3026EBW0000025: 最大風速=9.5, 日期時間=2026-07-10-16, 測站=C2S9A0, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:46,028 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\3026EBW0000025-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:46,036 - INFO - 保單 3026EBW0000026: 最大風速=4.4, 日期時間=2026-07-10-13, 測站=C0SA60, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:46,036 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\3026EBW0000026-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:46,051 - INFO - 保單 3026EBW0000027: 最大風速=8.2, 日期時間=2026-07-10-10, 測站=72S590, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:46,051 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\3026EBW0000027-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:46,068 - INFO - 保單 3026EBW0000028: 最大風速=4.4, 日期時間=2026-07-10-13, 測站=C0SA60, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:46,068 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\3026EBW0000028-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:46,077 - INFO - 保單 3026EBW0000029: 最大風速=25.8, 日期時間=2026-07-10-09, 測站=C2S9B0, 賠付比例=20, 預估理賠金額=133200.0
+2026-09-10 15:39:46,077 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\3026EBW0000029-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:46,088 - INFO - 保單 3026EBW0000030: 最大風速=9.5, 日期時間=2026-07-10-16, 測站=C2S9A0, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:46,088 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\3026EBW0000030-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:46,101 - INFO - 保單 3026EBW0000031: 最大風速=8.2, 日期時間=2026-07-10-10, 測站=72S590, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:46,101 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\3026EBW0000031-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:46,108 - INFO - 保單 3026EBW0000032: 最大風速=6.6, 日期時間=2026-07-10-05, 測站=C0SA10, 賠付比例=0, 預估理賠金額=0.0
+2026-09-10 15:39:46,108 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\3026EBW0000032-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:46,134 - INFO - 保單 nan: 最大風速=None, 日期時間=, 測站=, 賠付比例=0, 預估理賠金額=0
+2026-09-10 15:39:46,134 - INFO - WSGust LOG: C:\Python\P0019-WSGust2.0\LOG\nan-WSGust-2026-09-10-15-39.txt
+2026-09-10 15:39:47,446 - INFO - 已清空保單 Excel 第 2 列以下的 I 至 O 欄舊資料
+2026-09-10 15:39:48,486 - INFO - 已更新保單觀測站檔案: C:\Python\P0019-WSGust2.0\香蕉參數險_保單觀測站資訊.xlsx

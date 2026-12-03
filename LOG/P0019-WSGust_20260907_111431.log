@@ -1,0 +1,858 @@
+2026-09-07 11:14:31,661 - INFO - 開始檢查 CODIS 資料完整性: 測站數=12, 開始時間=2026-07-10-01, 結束時間=2026-07-11-24
+2026-09-07 11:14:31,661 - INFO - CODIS 資料完整性檢查完成，所有保單測站資料齊全
+2026-09-07 11:14:31,703 - INFO - ==================================================
+2026-09-07 11:14:31,703 - INFO - 執行開始 - P0019-WSGust
+2026-09-07 11:14:31,703 - INFO - ==================================================
+2026-09-07 11:14:31,703 - INFO - 正在讀取config文件: C:\Python\P0019-WSGust\config-codis.ini
+2026-09-07 11:14:31,709 - INFO - 輸入目錄: C:\Python\P0019-WSGust\CODIS
+2026-09-07 11:14:31,709 - INFO - 輸出目錄: C:\Python\P0019-WSGust\OUTPUT
+2026-09-07 11:14:31,709 - INFO - 輸出檔案: merged_WSGust.xlsx
+2026-09-07 11:14:31,709 - INFO - 保單觀測站檔案: C:\Python\P0019-WSGust\香蕉參數險_保單觀測站資訊.xlsx
+2026-09-07 11:14:31,711 - INFO - 允許測站代號數: 12
+2026-09-07 11:14:31,711 - INFO - Log目錄: c:\Python\P0019-WSGust\LOG
+2026-09-07 11:14:31,711 - INFO - 已移除前次風速合併檔案: C:\Python\P0019-WSGust\OUTPUT\merged_WSGust.xlsx
+2026-09-07 11:14:31,723 - INFO - Skip CSV not listed in policy stations: 12J990-2026-05-11.csv
+2026-09-07 11:14:31,723 - INFO - Skip CSV not listed in policy stations: 12Q970-2026-05-11.csv
+2026-09-07 11:14:31,723 - INFO - Skip CSV not listed in policy stations: 12Q970-2026-07-09.csv
+2026-09-07 11:14:31,725 - INFO - Skip CSV not listed in policy stations: 12Q970-2026-07-10.csv
+2026-09-07 11:14:31,725 - INFO - Skip CSV not listed in policy stations: 12Q970-2026-07-11.csv
+2026-09-07 11:14:31,725 - INFO - Skip CSV not listed in policy stations: 12Q980-2026-05-11.csv
+2026-09-07 11:14:31,725 - INFO - Skip CSV not listed in policy stations: 42HA10-2026-05-11.csv
+2026-09-07 11:14:31,725 - INFO - Skip CSV not listed in policy stations: 466930-2026-05-11.csv
+2026-09-07 11:14:31,725 - INFO - Skip CSV not listed in policy stations: 466940-2026-05-11.csv
+2026-09-07 11:14:31,725 - INFO - Skip CSV not listed in policy stations: 466950-2026-05-11.csv
+2026-09-07 11:14:31,725 - INFO - Skip CSV not listed in policy stations: 466990-2026-05-11.csv
+2026-09-07 11:14:31,725 - INFO - Skip CSV not listed in policy stations: 467050-2026-05-11.csv
+2026-09-07 11:14:31,725 - INFO - Skip CSV not listed in policy stations: 467080-2026-05-11.csv
+2026-09-07 11:14:31,725 - INFO - Skip CSV not listed in policy stations: 467110-2026-05-11.csv
+2026-09-07 11:14:31,725 - INFO - Skip CSV not listed in policy stations: 467270-2026-05-11.csv
+2026-09-07 11:14:31,725 - INFO - Skip CSV not listed in policy stations: 467280-2026-05-11.csv
+2026-09-07 11:14:31,725 - INFO - Skip CSV not listed in policy stations: 467290-2026-05-11.csv
+2026-09-07 11:14:31,725 - INFO - Skip CSV not listed in policy stations: 467290-2026-07-09.csv
+2026-09-07 11:14:31,725 - INFO - Skip CSV not listed in policy stations: 467290-2026-07-10.csv
+2026-09-07 11:14:31,725 - INFO - Skip CSV not listed in policy stations: 467290-2026-07-11.csv
+2026-09-07 11:14:31,733 - INFO - Skip CSV not listed in policy stations: 467300-2026-05-11.csv
+2026-09-07 11:14:31,734 - INFO - Skip CSV not listed in policy stations: 467350-2026-05-10.csv
+2026-09-07 11:14:31,734 - INFO - Skip CSV not listed in policy stations: 467350-2026-05-11.csv
+2026-09-07 11:14:31,734 - INFO - Skip CSV not listed in policy stations: 467410-2026-05-10.csv
+2026-09-07 11:14:31,734 - INFO - Skip CSV not listed in policy stations: 467410-2026-05-11.csv
+2026-09-07 11:14:31,734 - INFO - Skip CSV not listed in policy stations: 467420-2026-05-10.csv
+2026-09-07 11:14:31,734 - INFO - Skip CSV not listed in policy stations: 467420-2026-05-11.csv
+2026-09-07 11:14:31,734 - INFO - Skip CSV not listed in policy stations: 467441-2026-05-10.csv
+2026-09-07 11:14:31,734 - INFO - Skip CSV not listed in policy stations: 467441-2026-05-11.csv
+2026-09-07 11:14:31,734 - INFO - Skip CSV not listed in policy stations: 467441-2026-07-09.csv
+2026-09-07 11:14:31,734 - INFO - Skip CSV not listed in policy stations: 467441-2026-07-10.csv
+2026-09-07 11:14:31,734 - INFO - Skip CSV not listed in policy stations: 467441-2026-07-11.csv
+2026-09-07 11:14:31,734 - INFO - Skip CSV not listed in policy stations: 467480-2026-05-10.csv
+2026-09-07 11:14:31,734 - INFO - Skip CSV not listed in policy stations: 467480-2026-05-11.csv
+2026-09-07 11:14:31,734 - INFO - Skip CSV not listed in policy stations: 467490-2026-05-10.csv
+2026-09-07 11:14:31,734 - INFO - Skip CSV not listed in policy stations: 467490-2026-05-11.csv
+2026-09-07 11:14:31,734 - INFO - Skip CSV not listed in policy stations: 467530-2026-05-10.csv
+2026-09-07 11:14:31,734 - INFO - Skip CSV not listed in policy stations: 467530-2026-05-11.csv
+2026-09-07 11:14:31,734 - INFO - Skip CSV not listed in policy stations: 467540-2026-05-10.csv
+2026-09-07 11:14:31,734 - INFO - Skip CSV not listed in policy stations: 467540-2026-05-11.csv
+2026-09-07 11:14:31,734 - INFO - Skip CSV not listed in policy stations: 467550-2026-05-10.csv
+2026-09-07 11:14:31,743 - INFO - Skip CSV not listed in policy stations: 467571-2026-05-10.csv
+2026-09-07 11:14:31,743 - INFO - Skip CSV not listed in policy stations: 467571-2026-05-11.csv
+2026-09-07 11:14:31,743 - INFO - Skip CSV not listed in policy stations: 467590-2026-05-10.csv
+2026-09-07 11:14:31,743 - INFO - Skip CSV not listed in policy stations: 467590-2026-05-11.csv
+2026-09-07 11:14:31,743 - INFO - Skip CSV not listed in policy stations: 467610-2026-05-10.csv
+2026-09-07 11:14:31,743 - INFO - Skip CSV not listed in policy stations: 467610-2026-05-11.csv
+2026-09-07 11:14:31,743 - INFO - Skip CSV not listed in policy stations: 467620-2026-05-10.csv
+2026-09-07 11:14:31,743 - INFO - Skip CSV not listed in policy stations: 467620-2026-05-11.csv
+2026-09-07 11:14:31,743 - INFO - Skip CSV not listed in policy stations: 467650-2026-05-10.csv
+2026-09-07 11:14:31,743 - INFO - Skip CSV not listed in policy stations: 467650-2026-05-11.csv
+2026-09-07 11:14:31,743 - INFO - Skip CSV not listed in policy stations: 467660-2026-05-11.csv
+2026-09-07 11:14:31,743 - INFO - Skip CSV not listed in policy stations: 467660-2026-07-09.csv
+2026-09-07 11:14:31,743 - INFO - Skip CSV not listed in policy stations: 467660-2026-07-10.csv
+2026-09-07 11:14:31,743 - INFO - Skip CSV not listed in policy stations: 467660-2026-07-11.csv
+2026-09-07 11:14:31,743 - INFO - Skip CSV not listed in policy stations: 467790-2026-05-11.csv
+2026-09-07 11:14:31,743 - INFO - Skip CSV not listed in policy stations: 467990-2026-05-11.csv
+2026-09-07 11:14:31,743 - INFO - Skip CSV not listed in policy stations: 72AI40-2026-05-11.csv
+2026-09-07 11:14:31,743 - INFO - Skip CSV not listed in policy stations: 72C440-2026-05-11.csv
+2026-09-07 11:14:31,753 - INFO - Skip CSV not listed in policy stations: 72D080-2026-05-11.csv
+2026-09-07 11:14:31,753 - INFO - Skip CSV not listed in policy stations: 72D680-2026-05-11.csv
+2026-09-07 11:14:31,753 - INFO - Skip CSV not listed in policy stations: 72G600-2026-05-11.csv
+2026-09-07 11:14:31,753 - INFO - Skip CSV not listed in policy stations: 72HA00-2026-05-11.csv
+2026-09-07 11:14:31,753 - INFO - Skip CSV not listed in policy stations: 72K220-2026-05-11.csv
+2026-09-07 11:14:31,753 - INFO - Skip CSV not listed in policy stations: 72K220-2026-07-09.csv
+2026-09-07 11:14:31,753 - INFO - Skip CSV not listed in policy stations: 72K220-2026-07-10.csv
+2026-09-07 11:14:31,753 - INFO - Skip CSV not listed in policy stations: 72K220-2026-07-11.csv
+2026-09-07 11:14:31,753 - INFO - Skip CSV not listed in policy stations: 72M360-2026-05-11.csv
+2026-09-07 11:14:31,753 - INFO - Skip CSV not listed in policy stations: 72M700-2026-05-11.csv
+2026-09-07 11:14:31,753 - INFO - Skip CSV not listed in policy stations: 72N100-2026-05-11.csv
+2026-09-07 11:14:31,753 - INFO - Skip CSV not listed in policy stations: 72N100-2026-07-09.csv
+2026-09-07 11:14:31,753 - INFO - Skip CSV not listed in policy stations: 72N100-2026-07-10.csv
+2026-09-07 11:14:31,753 - INFO - Skip CSV not listed in policy stations: 72N100-2026-07-11.csv
+2026-09-07 11:14:31,753 - INFO - Skip CSV not listed in policy stations: 72N240-2026-05-11.csv
+2026-09-07 11:14:31,753 - INFO - Skip CSV not listed in policy stations: 72Q010-2026-05-11.csv
+2026-09-07 11:14:31,753 - INFO - Skip CSV not listed in policy stations: 72Q010-2026-07-09.csv
+2026-09-07 11:14:31,753 - INFO - Skip CSV not listed in policy stations: 72Q010-2026-07-10.csv
+2026-09-07 11:14:31,753 - INFO - Skip CSV not listed in policy stations: 72Q010-2026-07-11.csv
+2026-09-07 11:14:31,753 - INFO - Skip CSV not listed in policy stations: 72S200-2026-05-11.csv
+2026-09-07 11:14:31,753 - INFO - Skip CSV not listed in policy stations: 72S200-2026-07-09.csv
+2026-09-07 11:14:31,753 - INFO - Skip CSV not listed in policy stations: 72S200-2026-07-10.csv
+2026-09-07 11:14:31,753 - INFO - Skip CSV not listed in policy stations: 72S200-2026-07-11.csv
+2026-09-07 11:14:31,764 - INFO - Skip CSV not listed in policy stations: 72S590-2026-05-11.csv
+2026-09-07 11:14:31,764 - INFO - Skip CSV not listed in policy stations: 72S590-2026-07-09.csv
+2026-09-07 11:14:31,764 - INFO - Skip CSV not listed in policy stations: 72S590-2026-07-10.csv
+2026-09-07 11:14:31,764 - INFO - Skip CSV not listed in policy stations: 72S590-2026-07-11.csv
+2026-09-07 11:14:31,767 - INFO - Skip CSV not listed in policy stations: 72T250-2026-05-11.csv
+2026-09-07 11:14:31,767 - INFO - Skip CSV not listed in policy stations: 72T250-2026-07-09.csv
+2026-09-07 11:14:31,767 - INFO - Skip CSV not listed in policy stations: 72T250-2026-07-10.csv
+2026-09-07 11:14:31,767 - INFO - Skip CSV not listed in policy stations: 72T250-2026-07-11.csv
+2026-09-07 11:14:31,767 - INFO - Skip CSV not listed in policy stations: 72U480-2026-05-11.csv
+2026-09-07 11:14:31,767 - INFO - Skip CSV not listed in policy stations: 72V140-2026-05-11.csv
+2026-09-07 11:14:31,767 - INFO - Skip CSV not listed in policy stations: 72V140-2026-07-09.csv
+2026-09-07 11:14:31,767 - INFO - Skip CSV not listed in policy stations: 72V140-2026-07-10.csv
+2026-09-07 11:14:31,767 - INFO - Skip CSV not listed in policy stations: 72V140-2026-07-11.csv
+2026-09-07 11:14:31,767 - INFO - Skip CSV not listed in policy stations: 82A750-2026-05-11.csv
+2026-09-07 11:14:31,767 - INFO - Skip CSV not listed in policy stations: 82C160-2026-05-11.csv
+2026-09-07 11:14:31,767 - INFO - Skip CSV not listed in policy stations: 82H320-2026-05-11.csv
+2026-09-07 11:14:31,767 - INFO - Skip CSV not listed in policy stations: 82H840-2026-05-11.csv
+2026-09-07 11:14:31,767 - INFO - Skip CSV not listed in policy stations: 82S580-2026-07-09.csv
+2026-09-07 11:14:31,767 - INFO - Skip CSV not listed in policy stations: 82S580-2026-07-10.csv
+2026-09-07 11:14:31,774 - INFO - Skip CSV not listed in policy stations: 82S580-2026-07-11.csv
+2026-09-07 11:14:31,774 - INFO - Skip CSV not listed in policy stations: A2C560-2026-05-11.csv
+2026-09-07 11:14:31,774 - INFO - Skip CSV not listed in policy stations: A2K360-2026-05-11.csv
+2026-09-07 11:14:31,774 - INFO - Skip CSV not listed in policy stations: A2K570-2026-05-11.csv
+2026-09-07 11:14:31,774 - INFO - Skip CSV not listed in policy stations: A2K570-2026-07-09.csv
+2026-09-07 11:14:31,774 - INFO - Skip CSV not listed in policy stations: A2K570-2026-07-10.csv
+2026-09-07 11:14:31,774 - INFO - Skip CSV not listed in policy stations: A2K570-2026-07-11.csv
+2026-09-07 11:14:31,774 - INFO - Skip CSV not listed in policy stations: A2K630-2026-05-11.csv
+2026-09-07 11:14:31,774 - INFO - Skip CSV not listed in policy stations: A2K630-2026-07-09.csv
+2026-09-07 11:14:31,774 - INFO - Skip CSV not listed in policy stations: A2K630-2026-07-10.csv
+2026-09-07 11:14:31,774 - INFO - Skip CSV not listed in policy stations: A2K630-2026-07-11.csv
+2026-09-07 11:14:31,774 - INFO - Skip CSV not listed in policy stations: A2N290-2026-05-11.csv
+2026-09-07 11:14:31,774 - INFO - Skip CSV not listed in policy stations: A2N290-2026-07-09.csv
+2026-09-07 11:14:31,774 - INFO - Skip CSV not listed in policy stations: A2N290-2026-07-10.csv
+2026-09-07 11:14:31,774 - INFO - Skip CSV not listed in policy stations: A2N290-2026-07-11.csv
+2026-09-07 11:14:31,774 - INFO - Skip CSV not listed in policy stations: B2E890-2026-05-11.csv
+2026-09-07 11:14:31,774 - INFO - Skip CSV not listed in policy stations: B2N890-2026-05-11.csv
+2026-09-07 11:14:31,774 - INFO - Skip CSV not listed in policy stations: B2Q810-2026-05-11.csv
+2026-09-07 11:14:31,774 - INFO - Skip CSV not listed in policy stations: B2U990-2026-05-11.csv
+2026-09-07 11:14:31,783 - INFO - Skip CSV not listed in policy stations: C0AG80-2026-05-10.csv
+2026-09-07 11:14:31,783 - INFO - Skip CSV not listed in policy stations: C0AH00-2026-05-10.csv
+2026-09-07 11:14:31,784 - INFO - Skip CSV not listed in policy stations: C0AH70-2026-05-10.csv
+2026-09-07 11:14:31,784 - INFO - Skip CSV not listed in policy stations: C0AH80-2026-05-10.csv
+2026-09-07 11:14:31,784 - INFO - Skip CSV not listed in policy stations: C0AH90-2026-05-10.csv
+2026-09-07 11:14:31,784 - INFO - Skip CSV not listed in policy stations: C0AI00-2026-05-10.csv
+2026-09-07 11:14:31,784 - INFO - Skip CSV not listed in policy stations: C0AJ30-2026-05-10.csv
+2026-09-07 11:14:31,784 - INFO - Skip CSV not listed in policy stations: C0C490-2026-05-10.csv
+2026-09-07 11:14:31,784 - INFO - Skip CSV not listed in policy stations: C0C490-2026-05-11.csv
+2026-09-07 11:14:31,784 - INFO - Skip CSV not listed in policy stations: C0C620-2026-05-11.csv
+2026-09-07 11:14:31,784 - INFO - Skip CSV not listed in policy stations: C0C630-2026-05-11.csv
+2026-09-07 11:14:31,784 - INFO - Skip CSV not listed in policy stations: C0C650-2026-05-11.csv
+2026-09-07 11:14:31,784 - INFO - Skip CSV not listed in policy stations: C0C660-2026-05-11.csv
+2026-09-07 11:14:31,784 - INFO - Skip CSV not listed in policy stations: C0C670-2026-05-11.csv
+2026-09-07 11:14:31,784 - INFO - Skip CSV not listed in policy stations: C0C680-2026-05-11.csv
+2026-09-07 11:14:31,784 - INFO - Skip CSV not listed in policy stations: C0C700-2026-05-11.csv
+2026-09-07 11:14:31,784 - INFO - Skip CSV not listed in policy stations: C0C710-2026-05-11.csv
+2026-09-07 11:14:31,784 - INFO - Skip CSV not listed in policy stations: C0C720-2026-05-11.csv
+2026-09-07 11:14:31,784 - INFO - Skip CSV not listed in policy stations: C0C730-2026-05-11.csv
+2026-09-07 11:14:31,784 - INFO - Skip CSV not listed in policy stations: C0C740-2026-05-10.csv
+2026-09-07 11:14:31,784 - INFO - Skip CSV not listed in policy stations: C0C740-2026-05-11.csv
+2026-09-07 11:14:31,784 - INFO - Skip CSV not listed in policy stations: C0C750-2026-05-10.csv
+2026-09-07 11:14:31,784 - INFO - Skip CSV not listed in policy stations: C0C750-2026-05-11.csv
+2026-09-07 11:14:31,794 - INFO - Skip CSV not listed in policy stations: C0C790-2026-05-10.csv
+2026-09-07 11:14:31,795 - INFO - Skip CSV not listed in policy stations: C0C790-2026-05-11.csv
+2026-09-07 11:14:31,796 - INFO - Skip CSV not listed in policy stations: C0C800-2026-05-10.csv
+2026-09-07 11:14:31,796 - INFO - Skip CSV not listed in policy stations: C0C800-2026-05-11.csv
+2026-09-07 11:14:31,796 - INFO - Skip CSV not listed in policy stations: C0D360-2026-05-10.csv
+2026-09-07 11:14:31,798 - INFO - Skip CSV not listed in policy stations: C0D360-2026-05-11.csv
+2026-09-07 11:14:31,798 - INFO - Skip CSV not listed in policy stations: C0D550-2026-05-10.csv
+2026-09-07 11:14:31,798 - INFO - Skip CSV not listed in policy stations: C0D550-2026-05-11.csv
+2026-09-07 11:14:31,800 - INFO - Skip CSV not listed in policy stations: C0D560-2026-05-10.csv
+2026-09-07 11:14:31,800 - INFO - Skip CSV not listed in policy stations: C0D560-2026-05-11.csv
+2026-09-07 11:14:31,800 - INFO - Skip CSV not listed in policy stations: C0D590-2026-05-10.csv
+2026-09-07 11:14:31,800 - INFO - Skip CSV not listed in policy stations: C0D590-2026-05-11.csv
+2026-09-07 11:14:31,803 - INFO - Skip CSV not listed in policy stations: C0D650-2026-05-10.csv
+2026-09-07 11:14:31,803 - INFO - Skip CSV not listed in policy stations: C0D650-2026-05-11.csv
+2026-09-07 11:14:31,803 - INFO - Skip CSV not listed in policy stations: C0D660-2026-05-10.csv
+2026-09-07 11:14:31,803 - INFO - Skip CSV not listed in policy stations: C0D660-2026-05-11.csv
+2026-09-07 11:14:31,805 - INFO - Skip CSV not listed in policy stations: C0D670-2026-05-10.csv
+2026-09-07 11:14:31,805 - INFO - Skip CSV not listed in policy stations: C0D670-2026-05-11.csv
+2026-09-07 11:14:31,805 - INFO - Skip CSV not listed in policy stations: C0D680-2026-05-10.csv
+2026-09-07 11:14:31,805 - INFO - Skip CSV not listed in policy stations: C0D680-2026-05-11.csv
+2026-09-07 11:14:31,805 - INFO - Skip CSV not listed in policy stations: C0D690-2026-05-10.csv
+2026-09-07 11:14:31,805 - INFO - Skip CSV not listed in policy stations: C0D690-2026-05-11.csv
+2026-09-07 11:14:31,805 - INFO - Skip CSV not listed in policy stations: C0D700-2026-05-10.csv
+2026-09-07 11:14:31,805 - INFO - Skip CSV not listed in policy stations: C0D700-2026-05-11.csv
+2026-09-07 11:14:31,805 - INFO - Skip CSV not listed in policy stations: C0D750-2026-05-11.csv
+2026-09-07 11:14:31,810 - INFO - Skip CSV not listed in policy stations: C0D760-2026-05-11.csv
+2026-09-07 11:14:31,810 - INFO - Skip CSV not listed in policy stations: C0E550-2026-05-11.csv
+2026-09-07 11:14:31,812 - INFO - Skip CSV not listed in policy stations: C0E570-2026-05-11.csv
+2026-09-07 11:14:31,818 - INFO - Skip CSV not listed in policy stations: C0E590-2026-05-11.csv
+2026-09-07 11:14:31,818 - INFO - Skip CSV not listed in policy stations: C0E610-2026-05-11.csv
+2026-09-07 11:14:31,819 - INFO - Skip CSV not listed in policy stations: C0E730-2026-05-11.csv
+2026-09-07 11:14:31,819 - INFO - Skip CSV not listed in policy stations: C0E740-2026-05-11.csv
+2026-09-07 11:14:31,821 - INFO - Skip CSV not listed in policy stations: C0E750-2026-05-11.csv
+2026-09-07 11:14:31,821 - INFO - Skip CSV not listed in policy stations: C0E780-2026-05-11.csv
+2026-09-07 11:14:31,821 - INFO - Skip CSV not listed in policy stations: C0E791-2026-05-11.csv
+2026-09-07 11:14:31,823 - INFO - Skip CSV not listed in policy stations: C0E810-2026-05-11.csv
+2026-09-07 11:14:31,823 - INFO - Skip CSV not listed in policy stations: C0E820-2026-05-11.csv
+2026-09-07 11:14:31,826 - INFO - Skip CSV not listed in policy stations: C0E830-2026-05-11.csv
+2026-09-07 11:14:31,827 - INFO - Skip CSV not listed in policy stations: C0E850-2026-05-11.csv
+2026-09-07 11:14:31,832 - INFO - Skip CSV not listed in policy stations: C0E870-2026-05-11.csv
+2026-09-07 11:14:31,832 - INFO - Skip CSV not listed in policy stations: C0E910-2026-05-11.csv
+2026-09-07 11:14:31,834 - INFO - Skip CSV not listed in policy stations: C0E920-2026-05-11.csv
+2026-09-07 11:14:31,834 - INFO - Skip CSV not listed in policy stations: C0E930-2026-05-11.csv
+2026-09-07 11:14:31,835 - INFO - Skip CSV not listed in policy stations: C0E940-2026-05-11.csv
+2026-09-07 11:14:31,837 - INFO - Skip CSV not listed in policy stations: C0E950-2026-05-11.csv
+2026-09-07 11:14:31,837 - INFO - Skip CSV not listed in policy stations: C0E960-2026-05-11.csv
+2026-09-07 11:14:31,837 - INFO - Skip CSV not listed in policy stations: C0F0A0-2026-05-11.csv
+2026-09-07 11:14:31,839 - INFO - Skip CSV not listed in policy stations: C0F0C0-2026-05-11.csv
+2026-09-07 11:14:31,846 - INFO - Skip CSV not listed in policy stations: C0F0D0-2026-05-11.csv
+2026-09-07 11:14:31,856 - INFO - Skip CSV not listed in policy stations: C0F0E0-2026-05-11.csv
+2026-09-07 11:14:31,856 - INFO - Skip CSV not listed in policy stations: C0F970-2026-05-11.csv
+2026-09-07 11:14:31,856 - INFO - Skip CSV not listed in policy stations: C0F9I0-2026-05-11.csv
+2026-09-07 11:14:31,856 - INFO - Skip CSV not listed in policy stations: C0F9K0-2026-05-11.csv
+2026-09-07 11:14:31,866 - INFO - Skip CSV not listed in policy stations: C0F9L0-2026-05-11.csv
+2026-09-07 11:14:31,866 - INFO - Skip CSV not listed in policy stations: C0F9M0-2026-05-11.csv
+2026-09-07 11:14:31,866 - INFO - Skip CSV not listed in policy stations: C0F9M0-2026-07-09.csv
+2026-09-07 11:14:31,866 - INFO - Skip CSV not listed in policy stations: C0F9M0-2026-07-10.csv
+2026-09-07 11:14:31,866 - INFO - Skip CSV not listed in policy stations: C0F9M0-2026-07-11.csv
+2026-09-07 11:14:31,866 - INFO - Skip CSV not listed in policy stations: C0F9O0-2026-05-11.csv
+2026-09-07 11:14:31,866 - INFO - Skip CSV not listed in policy stations: C0F9P0-2026-05-11.csv
+2026-09-07 11:14:31,877 - INFO - Skip CSV not listed in policy stations: C0F9Q0-2026-05-11.csv
+2026-09-07 11:14:31,877 - INFO - Skip CSV not listed in policy stations: C0F9R0-2026-05-11.csv
+2026-09-07 11:14:31,877 - INFO - Skip CSV not listed in policy stations: C0F9S0-2026-05-11.csv
+2026-09-07 11:14:31,877 - INFO - Skip CSV not listed in policy stations: C0F9T0-2026-05-11.csv
+2026-09-07 11:14:31,877 - INFO - Skip CSV not listed in policy stations: C0F9U0-2026-05-11.csv
+2026-09-07 11:14:31,877 - INFO - Skip CSV not listed in policy stations: C0F9V0-2026-05-11.csv
+2026-09-07 11:14:31,877 - INFO - Skip CSV not listed in policy stations: C0F9X0-2026-05-11.csv
+2026-09-07 11:14:31,877 - INFO - Skip CSV not listed in policy stations: C0F9Y0-2026-05-11.csv
+2026-09-07 11:14:31,877 - INFO - Skip CSV not listed in policy stations: C0F9Z0-2026-05-11.csv
+2026-09-07 11:14:31,887 - INFO - Skip CSV not listed in policy stations: C0FA10-2026-05-11.csv
+2026-09-07 11:14:31,887 - INFO - Skip CSV not listed in policy stations: C0FA20-2026-05-11.csv
+2026-09-07 11:14:31,887 - INFO - Skip CSV not listed in policy stations: C0FA30-2026-05-11.csv
+2026-09-07 11:14:31,887 - INFO - Skip CSV not listed in policy stations: C0FA40-2026-05-11.csv
+2026-09-07 11:14:31,887 - INFO - Skip CSV not listed in policy stations: C0FA60-2026-05-11.csv
+2026-09-07 11:14:31,887 - INFO - Skip CSV not listed in policy stations: C0FA70-2026-05-11.csv
+2026-09-07 11:14:31,887 - INFO - Skip CSV not listed in policy stations: C0FA80-2026-05-11.csv
+2026-09-07 11:14:31,887 - INFO - Skip CSV not listed in policy stations: C0FA90-2026-05-11.csv
+2026-09-07 11:14:31,887 - INFO - Skip CSV not listed in policy stations: C0FB00-2026-05-11.csv
+2026-09-07 11:14:31,896 - INFO - Skip CSV not listed in policy stations: C0FB10-2026-05-11.csv
+2026-09-07 11:14:31,896 - INFO - Skip CSV not listed in policy stations: C0FB20-2026-05-11.csv
+2026-09-07 11:14:31,897 - INFO - Skip CSV not listed in policy stations: C0FB30-2026-05-11.csv
+2026-09-07 11:14:31,897 - INFO - Skip CSV not listed in policy stations: C0FB40-2026-05-11.csv
+2026-09-07 11:14:31,897 - INFO - Skip CSV not listed in policy stations: C0FB70-2026-05-11.csv
+2026-09-07 11:14:31,897 - INFO - Skip CSV not listed in policy stations: C0G620-2026-05-11.csv
+2026-09-07 11:14:31,897 - INFO - Skip CSV not listed in policy stations: C0G650-2026-05-11.csv
+2026-09-07 11:14:31,897 - INFO - Skip CSV not listed in policy stations: C0G650-2026-07-09.csv
+2026-09-07 11:14:31,897 - INFO - Skip CSV not listed in policy stations: C0G650-2026-07-10.csv
+2026-09-07 11:14:31,897 - INFO - Skip CSV not listed in policy stations: C0G650-2026-07-11.csv
+2026-09-07 11:14:31,897 - INFO - Skip CSV not listed in policy stations: C0G660-2026-05-11.csv
+2026-09-07 11:14:31,897 - INFO - Skip CSV not listed in policy stations: C0G720-2026-05-11.csv
+2026-09-07 11:14:31,913 - INFO - Skip CSV not listed in policy stations: C0G730-2026-05-11.csv
+2026-09-07 11:14:31,913 - INFO - Skip CSV not listed in policy stations: C0G740-2026-05-11.csv
+2026-09-07 11:14:31,918 - INFO - Skip CSV not listed in policy stations: C0G770-2026-05-11.csv
+2026-09-07 11:14:31,918 - INFO - Skip CSV not listed in policy stations: C0G780-2026-05-11.csv
+2026-09-07 11:14:31,918 - INFO - Skip CSV not listed in policy stations: C0G800-2026-05-11.csv
+2026-09-07 11:14:31,918 - INFO - Skip CSV not listed in policy stations: C0G810-2026-05-11.csv
+2026-09-07 11:14:31,918 - INFO - Skip CSV not listed in policy stations: C0G820-2026-05-11.csv
+2026-09-07 11:14:31,918 - INFO - Skip CSV not listed in policy stations: C0G830-2026-05-11.csv
+2026-09-07 11:14:31,918 - INFO - Skip CSV not listed in policy stations: C0G860-2026-05-11.csv
+2026-09-07 11:14:31,918 - INFO - Skip CSV not listed in policy stations: C0H960-2026-07-09.csv
+2026-09-07 11:14:31,918 - INFO - Skip CSV not listed in policy stations: C0H960-2026-07-10.csv
+2026-09-07 11:14:31,928 - INFO - Skip CSV not listed in policy stations: C0H960-2026-07-11.csv
+2026-09-07 11:14:31,928 - INFO - Skip CSV not listed in policy stations: C0I360-2026-07-09.csv
+2026-09-07 11:14:31,928 - INFO - Skip CSV not listed in policy stations: C0I360-2026-07-10.csv
+2026-09-07 11:14:31,928 - INFO - Skip CSV not listed in policy stations: C0I360-2026-07-11.csv
+2026-09-07 11:14:31,928 - INFO - Skip CSV not listed in policy stations: C0I380-2026-07-09.csv
+2026-09-07 11:14:31,928 - INFO - Skip CSV not listed in policy stations: C0I380-2026-07-10.csv
+2026-09-07 11:14:31,928 - INFO - Skip CSV not listed in policy stations: C0I380-2026-07-11.csv
+2026-09-07 11:14:31,928 - INFO - Skip CSV not listed in policy stations: C0I410-2026-07-09.csv
+2026-09-07 11:14:31,928 - INFO - Skip CSV not listed in policy stations: C0I410-2026-07-10.csv
+2026-09-07 11:14:31,928 - INFO - Skip CSV not listed in policy stations: C0I410-2026-07-11.csv
+2026-09-07 11:14:31,939 - INFO - Skip CSV not listed in policy stations: C0I460-2026-07-09.csv
+2026-09-07 11:14:31,940 - INFO - Skip CSV not listed in policy stations: C0I460-2026-07-10.csv
+2026-09-07 11:14:31,940 - INFO - Skip CSV not listed in policy stations: C0I460-2026-07-11.csv
+2026-09-07 11:14:31,940 - INFO - Skip CSV not listed in policy stations: C0K330-2026-07-09.csv
+2026-09-07 11:14:31,942 - INFO - Skip CSV not listed in policy stations: C0K330-2026-07-10.csv
+2026-09-07 11:14:31,942 - INFO - Skip CSV not listed in policy stations: C0K330-2026-07-11.csv
+2026-09-07 11:14:31,942 - INFO - Skip CSV not listed in policy stations: C0K390-2026-07-09.csv
+2026-09-07 11:14:31,942 - INFO - Skip CSV not listed in policy stations: C0K390-2026-07-10.csv
+2026-09-07 11:14:31,944 - INFO - Skip CSV not listed in policy stations: C0K390-2026-07-11.csv
+2026-09-07 11:14:31,944 - INFO - Skip CSV not listed in policy stations: C0K400-2026-07-09.csv
+2026-09-07 11:14:31,944 - INFO - Skip CSV not listed in policy stations: C0K400-2026-07-10.csv
+2026-09-07 11:14:31,944 - INFO - Skip CSV not listed in policy stations: C0K400-2026-07-11.csv
+2026-09-07 11:14:31,944 - INFO - Skip CSV not listed in policy stations: C0K410-2026-07-09.csv
+2026-09-07 11:14:31,947 - INFO - Skip CSV not listed in policy stations: C0K410-2026-07-10.csv
+2026-09-07 11:14:31,948 - INFO - Skip CSV not listed in policy stations: C0K410-2026-07-11.csv
+2026-09-07 11:14:31,948 - INFO - Skip CSV not listed in policy stations: C0K420-2026-07-09.csv
+2026-09-07 11:14:31,948 - INFO - Skip CSV not listed in policy stations: C0K420-2026-07-10.csv
+2026-09-07 11:14:31,949 - INFO - Skip CSV not listed in policy stations: C0K420-2026-07-11.csv
+2026-09-07 11:14:31,949 - INFO - Skip CSV not listed in policy stations: C0K450-2026-07-09.csv
+2026-09-07 11:14:31,949 - INFO - Skip CSV not listed in policy stations: C0K450-2026-07-10.csv
+2026-09-07 11:14:31,949 - INFO - Skip CSV not listed in policy stations: C0K450-2026-07-11.csv
+2026-09-07 11:14:31,951 - INFO - Skip CSV not listed in policy stations: C0K460-2026-07-09.csv
+2026-09-07 11:14:31,951 - INFO - Skip CSV not listed in policy stations: C0K460-2026-07-10.csv
+2026-09-07 11:14:31,951 - INFO - Skip CSV not listed in policy stations: C0K460-2026-07-11.csv
+2026-09-07 11:14:31,951 - INFO - Skip CSV not listed in policy stations: C0K470-2026-07-09.csv
+2026-09-07 11:14:31,951 - INFO - Skip CSV not listed in policy stations: C0K470-2026-07-10.csv
+2026-09-07 11:14:31,951 - INFO - Skip CSV not listed in policy stations: C0K470-2026-07-11.csv
+2026-09-07 11:14:31,951 - INFO - Skip CSV not listed in policy stations: C0K480-2026-07-09.csv
+2026-09-07 11:14:31,951 - INFO - Skip CSV not listed in policy stations: C0K480-2026-07-10.csv
+2026-09-07 11:14:31,951 - INFO - Skip CSV not listed in policy stations: C0K480-2026-07-11.csv
+2026-09-07 11:14:31,951 - INFO - Skip CSV not listed in policy stations: C0K550-2026-07-09.csv
+2026-09-07 11:14:31,951 - INFO - Skip CSV not listed in policy stations: C0K550-2026-07-10.csv
+2026-09-07 11:14:31,951 - INFO - Skip CSV not listed in policy stations: C0K550-2026-07-11.csv
+2026-09-07 11:14:31,951 - INFO - Skip CSV not listed in policy stations: C0K560-2026-07-09.csv
+2026-09-07 11:14:31,951 - INFO - Skip CSV not listed in policy stations: C0K560-2026-07-10.csv
+2026-09-07 11:14:31,951 - INFO - Skip CSV not listed in policy stations: C0K560-2026-07-11.csv
+2026-09-07 11:14:31,951 - INFO - Skip CSV not listed in policy stations: C0K580-2026-07-09.csv
+2026-09-07 11:14:31,951 - INFO - Skip CSV not listed in policy stations: C0K580-2026-07-10.csv
+2026-09-07 11:14:31,951 - INFO - Skip CSV not listed in policy stations: C0K580-2026-07-11.csv
+2026-09-07 11:14:31,959 - INFO - Skip CSV not listed in policy stations: C0M520-2026-07-09.csv
+2026-09-07 11:14:31,959 - INFO - Skip CSV not listed in policy stations: C0M520-2026-07-10.csv
+2026-09-07 11:14:31,959 - INFO - Skip CSV not listed in policy stations: C0M520-2026-07-11.csv
+2026-09-07 11:14:31,959 - INFO - Skip CSV not listed in policy stations: C0M640-2026-07-09.csv
+2026-09-07 11:14:31,959 - INFO - Skip CSV not listed in policy stations: C0M640-2026-07-10.csv
+2026-09-07 11:14:31,959 - INFO - Skip CSV not listed in policy stations: C0M640-2026-07-11.csv
+2026-09-07 11:14:31,959 - INFO - Skip CSV not listed in policy stations: C0M660-2026-07-09.csv
+2026-09-07 11:14:31,963 - INFO - Skip CSV not listed in policy stations: C0M660-2026-07-10.csv
+2026-09-07 11:14:31,963 - INFO - Skip CSV not listed in policy stations: C0M660-2026-07-11.csv
+2026-09-07 11:14:31,964 - INFO - Skip CSV not listed in policy stations: C0M670-2026-07-09.csv
+2026-09-07 11:14:31,964 - INFO - Skip CSV not listed in policy stations: C0M670-2026-07-10.csv
+2026-09-07 11:14:31,964 - INFO - Skip CSV not listed in policy stations: C0M670-2026-07-11.csv
+2026-09-07 11:14:31,964 - INFO - Skip CSV not listed in policy stations: C0M690-2026-07-09.csv
+2026-09-07 11:14:31,964 - INFO - Skip CSV not listed in policy stations: C0M690-2026-07-10.csv
+2026-09-07 11:14:31,964 - INFO - Skip CSV not listed in policy stations: C0M690-2026-07-11.csv
+2026-09-07 11:14:31,964 - INFO - Skip CSV not listed in policy stations: C0M700-2026-07-09.csv
+2026-09-07 11:14:31,964 - INFO - Skip CSV not listed in policy stations: C0M700-2026-07-10.csv
+2026-09-07 11:14:31,964 - INFO - Skip CSV not listed in policy stations: C0M700-2026-07-11.csv
+2026-09-07 11:14:31,964 - INFO - Skip CSV not listed in policy stations: C0M720-2026-07-09.csv
+2026-09-07 11:14:31,964 - INFO - Skip CSV not listed in policy stations: C0M720-2026-07-10.csv
+2026-09-07 11:14:31,964 - INFO - Skip CSV not listed in policy stations: C0M720-2026-07-11.csv
+2026-09-07 11:14:31,964 - INFO - Skip CSV not listed in policy stations: C0M730-2026-07-09.csv
+2026-09-07 11:14:31,969 - INFO - Skip CSV not listed in policy stations: C0M730-2026-07-10.csv
+2026-09-07 11:14:31,969 - INFO - Skip CSV not listed in policy stations: C0M730-2026-07-11.csv
+2026-09-07 11:14:31,972 - INFO - Skip CSV not listed in policy stations: C0M740-2026-07-09.csv
+2026-09-07 11:14:31,972 - INFO - Skip CSV not listed in policy stations: C0M740-2026-07-10.csv
+2026-09-07 11:14:31,972 - INFO - Skip CSV not listed in policy stations: C0M740-2026-07-11.csv
+2026-09-07 11:14:31,974 - INFO - Skip CSV not listed in policy stations: C0M760-2026-07-09.csv
+2026-09-07 11:14:31,974 - INFO - Skip CSV not listed in policy stations: C0M760-2026-07-10.csv
+2026-09-07 11:14:31,974 - INFO - Skip CSV not listed in policy stations: C0M760-2026-07-11.csv
+2026-09-07 11:14:31,974 - INFO - Skip CSV not listed in policy stations: C0M770-2026-07-09.csv
+2026-09-07 11:14:31,974 - INFO - Skip CSV not listed in policy stations: C0M770-2026-07-10.csv
+2026-09-07 11:14:31,974 - INFO - Skip CSV not listed in policy stations: C0M770-2026-07-11.csv
+2026-09-07 11:14:31,974 - INFO - Skip CSV not listed in policy stations: C0M790-2026-07-09.csv
+2026-09-07 11:14:31,974 - INFO - Skip CSV not listed in policy stations: C0M790-2026-07-10.csv
+2026-09-07 11:14:31,974 - INFO - Skip CSV not listed in policy stations: C0M790-2026-07-11.csv
+2026-09-07 11:14:31,974 - INFO - Skip CSV not listed in policy stations: C0O830-2026-07-09.csv
+2026-09-07 11:14:31,974 - INFO - Skip CSV not listed in policy stations: C0O830-2026-07-10.csv
+2026-09-07 11:14:31,974 - INFO - Skip CSV not listed in policy stations: C0O830-2026-07-11.csv
+2026-09-07 11:14:31,980 - INFO - Skip CSV not listed in policy stations: C0O960-2026-07-09.csv
+2026-09-07 11:14:31,980 - INFO - Skip CSV not listed in policy stations: C0O960-2026-07-10.csv
+2026-09-07 11:14:31,980 - INFO - Skip CSV not listed in policy stations: C0O960-2026-07-11.csv
+2026-09-07 11:14:31,980 - INFO - Skip CSV not listed in policy stations: C0R150-2026-07-09.csv
+2026-09-07 11:14:31,980 - INFO - Skip CSV not listed in policy stations: C0R150-2026-07-10.csv
+2026-09-07 11:14:31,980 - INFO - Skip CSV not listed in policy stations: C0R150-2026-07-11.csv
+2026-09-07 11:14:31,980 - INFO - Skip CSV not listed in policy stations: C0R160-2026-07-09.csv
+2026-09-07 11:14:31,980 - INFO - Skip CSV not listed in policy stations: C0R160-2026-07-10.csv
+2026-09-07 11:14:31,980 - INFO - Skip CSV not listed in policy stations: C0R160-2026-07-11.csv
+2026-09-07 11:14:31,980 - INFO - Skip CSV not listed in policy stations: C0R190-2026-07-09.csv
+2026-09-07 11:14:31,980 - INFO - Skip CSV not listed in policy stations: C0R190-2026-07-10.csv
+2026-09-07 11:14:31,980 - INFO - Skip CSV not listed in policy stations: C0R190-2026-07-11.csv
+2026-09-07 11:14:31,980 - INFO - Skip CSV not listed in policy stations: C0R220-2026-07-09.csv
+2026-09-07 11:14:31,980 - INFO - Skip CSV not listed in policy stations: C0R220-2026-07-10.csv
+2026-09-07 11:14:31,980 - INFO - Skip CSV not listed in policy stations: C0R220-2026-07-11.csv
+2026-09-07 11:14:31,980 - INFO - Skip CSV not listed in policy stations: C0R470-2026-07-09.csv
+2026-09-07 11:14:31,980 - INFO - Skip CSV not listed in policy stations: C0R470-2026-07-10.csv
+2026-09-07 11:14:31,980 - INFO - Skip CSV not listed in policy stations: C0R470-2026-07-11.csv
+2026-09-07 11:14:31,980 - INFO - Skip CSV not listed in policy stations: C0R480-2026-07-09.csv
+2026-09-07 11:14:31,980 - INFO - Skip CSV not listed in policy stations: C0R480-2026-07-10.csv
+2026-09-07 11:14:31,980 - INFO - Skip CSV not listed in policy stations: C0R480-2026-07-11.csv
+2026-09-07 11:14:31,980 - INFO - Skip CSV not listed in policy stations: C0R520-2026-07-09.csv
+2026-09-07 11:14:31,980 - INFO - Skip CSV not listed in policy stations: C0R520-2026-07-10.csv
+2026-09-07 11:14:31,990 - INFO - Skip CSV not listed in policy stations: C0R520-2026-07-11.csv
+2026-09-07 11:14:31,990 - INFO - Skip CSV not listed in policy stations: C0R540-2026-07-09.csv
+2026-09-07 11:14:31,990 - INFO - Skip CSV not listed in policy stations: C0R540-2026-07-10.csv
+2026-09-07 11:14:31,990 - INFO - Skip CSV not listed in policy stations: C0R540-2026-07-11.csv
+2026-09-07 11:14:31,990 - INFO - Skip CSV not listed in policy stations: C0R560-2026-07-09.csv
+2026-09-07 11:14:31,990 - INFO - Skip CSV not listed in policy stations: C0R560-2026-07-10.csv
+2026-09-07 11:14:31,990 - INFO - Skip CSV not listed in policy stations: C0R560-2026-07-11.csv
+2026-09-07 11:14:31,990 - INFO - Skip CSV not listed in policy stations: C0R570-2026-07-09.csv
+2026-09-07 11:14:31,990 - INFO - Skip CSV not listed in policy stations: C0R570-2026-07-10.csv
+2026-09-07 11:14:31,990 - INFO - Skip CSV not listed in policy stations: C0R570-2026-07-11.csv
+2026-09-07 11:14:31,990 - INFO - Skip CSV not listed in policy stations: C0R580-2026-07-09.csv
+2026-09-07 11:14:31,996 - INFO - Skip CSV not listed in policy stations: C0R580-2026-07-10.csv
+2026-09-07 11:14:31,996 - INFO - Skip CSV not listed in policy stations: C0R580-2026-07-11.csv
+2026-09-07 11:14:31,996 - INFO - Skip CSV not listed in policy stations: C0R590-2026-07-09.csv
+2026-09-07 11:14:31,996 - INFO - Skip CSV not listed in policy stations: C0R590-2026-07-10.csv
+2026-09-07 11:14:31,996 - INFO - Skip CSV not listed in policy stations: C0R590-2026-07-11.csv
+2026-09-07 11:14:31,996 - INFO - Skip CSV not listed in policy stations: C0R650-2026-07-09.csv
+2026-09-07 11:14:31,996 - INFO - Skip CSV not listed in policy stations: C0R650-2026-07-10.csv
+2026-09-07 11:14:31,996 - INFO - Skip CSV not listed in policy stations: C0R650-2026-07-11.csv
+2026-09-07 11:14:31,996 - INFO - Skip CSV not listed in policy stations: C0R850-2026-07-09.csv
+2026-09-07 11:14:31,996 - INFO - Skip CSV not listed in policy stations: C0R850-2026-07-10.csv
+2026-09-07 11:14:32,000 - INFO - Skip CSV not listed in policy stations: C0R850-2026-07-11.csv
+2026-09-07 11:14:32,001 - INFO - Skip CSV not listed in policy stations: C0R890-2026-05-10.csv
+2026-09-07 11:14:32,001 - INFO - Skip CSV not listed in policy stations: C0R900-2026-05-10.csv
+2026-09-07 11:14:32,001 - INFO - Skip CSV not listed in policy stations: C0R910-2026-07-09.csv
+2026-09-07 11:14:32,001 - INFO - Skip CSV not listed in policy stations: C0R910-2026-07-10.csv
+2026-09-07 11:14:32,001 - INFO - Skip CSV not listed in policy stations: C0R910-2026-07-11.csv
+2026-09-07 11:14:32,001 - INFO - Skip CSV not listed in policy stations: C0R930-2026-07-09.csv
+2026-09-07 11:14:32,001 - INFO - Skip CSV not listed in policy stations: C0R930-2026-07-10.csv
+2026-09-07 11:14:32,001 - INFO - Skip CSV not listed in policy stations: C0R930-2026-07-11.csv
+2026-09-07 11:14:32,001 - INFO - Skip CSV not listed in policy stations: C0R950-2026-07-09.csv
+2026-09-07 11:14:32,001 - INFO - Skip CSV not listed in policy stations: C0R950-2026-07-10.csv
+2026-09-07 11:14:32,001 - INFO - Skip CSV not listed in policy stations: C0R950-2026-07-11.csv
+2026-09-07 11:14:32,001 - INFO - Skip CSV not listed in policy stations: C0R960-2026-07-09.csv
+2026-09-07 11:14:32,001 - INFO - Skip CSV not listed in policy stations: C0R960-2026-07-10.csv
+2026-09-07 11:14:32,001 - INFO - Skip CSV not listed in policy stations: C0R960-2026-07-11.csv
+2026-09-07 11:14:32,008 - INFO - Skip CSV not listed in policy stations: C0S710-2026-07-09.csv
+2026-09-07 11:14:32,008 - INFO - Skip CSV not listed in policy stations: C0S710-2026-07-10.csv
+2026-09-07 11:14:32,008 - INFO - Skip CSV not listed in policy stations: C0S710-2026-07-11.csv
+2026-09-07 11:14:32,008 - INFO - Skip CSV not listed in policy stations: C0S740-2026-07-09.csv
+2026-09-07 11:14:32,008 - INFO - Skip CSV not listed in policy stations: C0S740-2026-07-10.csv
+2026-09-07 11:14:32,008 - INFO - Skip CSV not listed in policy stations: C0S740-2026-07-11.csv
+2026-09-07 11:14:32,010 - INFO - Skip CSV not listed in policy stations: C0S930-2026-07-09.csv
+2026-09-07 11:14:32,010 - INFO - Skip CSV not listed in policy stations: C0S930-2026-07-10.csv
+2026-09-07 11:14:32,010 - INFO - Skip CSV not listed in policy stations: C0S930-2026-07-11.csv
+2026-09-07 11:14:32,010 - INFO - Skip CSV not listed in policy stations: C0S970-2026-05-10.csv
+2026-09-07 11:14:32,010 - INFO - Skip CSV not listed in policy stations: C0S980-2026-05-10.csv
+2026-09-07 11:14:32,010 - INFO - Skip CSV not listed in policy stations: C0S990-2026-05-10.csv
+2026-09-07 11:14:32,010 - INFO - Skip CSV not listed in policy stations: C0SA10-2026-07-09.csv
+2026-09-07 11:14:32,010 - INFO - Skip CSV not listed in policy stations: C0SA10-2026-07-10.csv
+2026-09-07 11:14:32,010 - INFO - Skip CSV not listed in policy stations: C0SA10-2026-07-11.csv
+2026-09-07 11:14:32,010 - INFO - Skip CSV not listed in policy stations: C0SA30-2026-05-10.csv
+2026-09-07 11:14:32,010 - INFO - Skip CSV not listed in policy stations: C0SA60-2026-05-10.csv
+2026-09-07 11:14:32,010 - INFO - Skip CSV not listed in policy stations: C0SA60-2026-07-09.csv
+2026-09-07 11:14:32,010 - INFO - Skip CSV not listed in policy stations: C0SA60-2026-07-10.csv
+2026-09-07 11:14:32,010 - INFO - Skip CSV not listed in policy stations: C0SA60-2026-07-11.csv
+2026-09-07 11:14:32,010 - INFO - Skip CSV not listed in policy stations: C0SA80-2026-05-10.csv
+2026-09-07 11:14:32,010 - INFO - Skip CSV not listed in policy stations: C0SA90-2026-05-10.csv
+2026-09-07 11:14:32,010 - INFO - Skip CSV not listed in policy stations: C0SB10-2026-05-10.csv
+2026-09-07 11:14:32,010 - INFO - Skip CSV not listed in policy stations: C0SB10-2026-07-09.csv
+2026-09-07 11:14:32,010 - INFO - Skip CSV not listed in policy stations: C0SB10-2026-07-10.csv
+2026-09-07 11:14:32,010 - INFO - Skip CSV not listed in policy stations: C0SB10-2026-07-11.csv
+2026-09-07 11:14:32,010 - INFO - Skip CSV not listed in policy stations: C0SB20-2026-07-09.csv
+2026-09-07 11:14:32,010 - INFO - Skip CSV not listed in policy stations: C0SB20-2026-07-10.csv
+2026-09-07 11:14:32,021 - INFO - Skip CSV not listed in policy stations: C0SB20-2026-07-11.csv
+2026-09-07 11:14:32,021 - INFO - Skip CSV not listed in policy stations: C0SB60-2026-05-10.csv
+2026-09-07 11:14:32,022 - INFO - Skip CSV not listed in policy stations: C0SB70-2026-05-10.csv
+2026-09-07 11:14:32,022 - INFO - Skip CSV not listed in policy stations: C0SD20-2026-07-09.csv
+2026-09-07 11:14:32,023 - INFO - Skip CSV not listed in policy stations: C0SD20-2026-07-10.csv
+2026-09-07 11:14:32,023 - INFO - Skip CSV not listed in policy stations: C0SD20-2026-07-11.csv
+2026-09-07 11:14:32,023 - INFO - Skip CSV not listed in policy stations: C0T9B0-2026-07-09.csv
+2026-09-07 11:14:32,023 - INFO - Skip CSV not listed in policy stations: C0T9B0-2026-07-10.csv
+2026-09-07 11:14:32,023 - INFO - Skip CSV not listed in policy stations: C0T9B0-2026-07-11.csv
+2026-09-07 11:14:32,023 - INFO - Skip CSV not listed in policy stations: C0T9I0-2026-05-10.csv
+2026-09-07 11:14:32,023 - INFO - Skip CSV not listed in policy stations: C0T9M0-2026-05-10.csv
+2026-09-07 11:14:32,023 - INFO - Skip CSV not listed in policy stations: C0T9N0-2026-07-09.csv
+2026-09-07 11:14:32,023 - INFO - Skip CSV not listed in policy stations: C0T9N0-2026-07-10.csv
+2026-09-07 11:14:32,023 - INFO - Skip CSV not listed in policy stations: C0T9N0-2026-07-11.csv
+2026-09-07 11:14:32,023 - INFO - Skip CSV not listed in policy stations: C0TA80-2026-05-10.csv
+2026-09-07 11:14:32,023 - INFO - Skip CSV not listed in policy stations: C0TA80-2026-05-11.csv
+2026-09-07 11:14:32,030 - INFO - Skip CSV not listed in policy stations: C0TB40-2026-05-11.csv
+2026-09-07 11:14:32,031 - INFO - Skip CSV not listed in policy stations: C0U520-2026-05-11.csv
+2026-09-07 11:14:32,031 - INFO - Skip CSV not listed in policy stations: C0U600-2026-05-11.csv
+2026-09-07 11:14:32,032 - INFO - Skip CSV not listed in policy stations: C0U650-2026-05-11.csv
+2026-09-07 11:14:32,032 - INFO - Skip CSV not listed in policy stations: C0U710-2026-05-11.csv
+2026-09-07 11:14:32,032 - INFO - Skip CSV not listed in policy stations: C0U720-2026-05-11.csv
+2026-09-07 11:14:32,032 - INFO - Skip CSV not listed in policy stations: C0U750-2026-05-11.csv
+2026-09-07 11:14:32,034 - INFO - Skip CSV not listed in policy stations: C0U760-2026-05-11.csv
+2026-09-07 11:14:32,034 - INFO - Skip CSV not listed in policy stations: C0U770-2026-05-11.csv
+2026-09-07 11:14:32,034 - INFO - Skip CSV not listed in policy stations: C0U780-2026-05-11.csv
+2026-09-07 11:14:32,036 - INFO - Skip CSV not listed in policy stations: C0U860-2026-05-10.csv
+2026-09-07 11:14:32,036 - INFO - Skip CSV not listed in policy stations: C0U860-2026-05-11.csv
+2026-09-07 11:14:32,036 - INFO - Skip CSV not listed in policy stations: C0U870-2026-05-10.csv
+2026-09-07 11:14:32,036 - INFO - Skip CSV not listed in policy stations: C0U870-2026-05-11.csv
+2026-09-07 11:14:32,036 - INFO - Skip CSV not listed in policy stations: C0U890-2026-05-10.csv
+2026-09-07 11:14:32,036 - INFO - Skip CSV not listed in policy stations: C0U890-2026-05-11.csv
+2026-09-07 11:14:32,036 - INFO - Skip CSV not listed in policy stations: C0U900-2026-05-10.csv
+2026-09-07 11:14:32,036 - INFO - Skip CSV not listed in policy stations: C0U900-2026-05-11.csv
+2026-09-07 11:14:32,036 - INFO - Skip CSV not listed in policy stations: C0U910-2026-05-10.csv
+2026-09-07 11:14:32,036 - INFO - Skip CSV not listed in policy stations: C0U910-2026-05-11.csv
+2026-09-07 11:14:32,036 - INFO - Skip CSV not listed in policy stations: C0U940-2026-05-10.csv
+2026-09-07 11:14:32,041 - INFO - Skip CSV not listed in policy stations: C0U940-2026-05-11.csv
+2026-09-07 11:14:32,041 - INFO - Skip CSV not listed in policy stations: C0U950-2026-05-10.csv
+2026-09-07 11:14:32,041 - INFO - Skip CSV not listed in policy stations: C0U950-2026-05-11.csv
+2026-09-07 11:14:32,041 - INFO - Skip CSV not listed in policy stations: C0U960-2026-05-10.csv
+2026-09-07 11:14:32,041 - INFO - Skip CSV not listed in policy stations: C0U960-2026-05-11.csv
+2026-09-07 11:14:32,041 - INFO - Skip CSV not listed in policy stations: C0U970-2026-05-10.csv
+2026-09-07 11:14:32,041 - INFO - Skip CSV not listed in policy stations: C0U970-2026-05-11.csv
+2026-09-07 11:14:32,041 - INFO - Skip CSV not listed in policy stations: C0U980-2026-05-10.csv
+2026-09-07 11:14:32,041 - INFO - Skip CSV not listed in policy stations: C0U980-2026-05-11.csv
+2026-09-07 11:14:32,041 - INFO - Skip CSV not listed in policy stations: C0U990-2026-05-10.csv
+2026-09-07 11:14:32,041 - INFO - Skip CSV not listed in policy stations: C0U990-2026-05-11.csv
+2026-09-07 11:14:32,041 - INFO - Skip CSV not listed in policy stations: C0UA00-2026-05-10.csv
+2026-09-07 11:14:32,041 - INFO - Skip CSV not listed in policy stations: C0UA00-2026-05-11.csv
+2026-09-07 11:14:32,041 - INFO - Skip CSV not listed in policy stations: C0UA10-2026-05-10.csv
+2026-09-07 11:14:32,041 - INFO - Skip CSV not listed in policy stations: C0UA10-2026-05-11.csv
+2026-09-07 11:14:32,041 - INFO - Skip CSV not listed in policy stations: C0UA20-2026-05-10.csv
+2026-09-07 11:14:32,041 - INFO - Skip CSV not listed in policy stations: C0UA20-2026-05-11.csv
+2026-09-07 11:14:32,041 - INFO - Skip CSV not listed in policy stations: C0UA30-2026-05-10.csv
+2026-09-07 11:14:32,041 - INFO - Skip CSV not listed in policy stations: C0UA30-2026-05-11.csv
+2026-09-07 11:14:32,041 - INFO - Skip CSV not listed in policy stations: C0UA40-2026-05-11.csv
+2026-09-07 11:14:32,041 - INFO - Skip CSV not listed in policy stations: C0UA50-2026-05-11.csv
+2026-09-07 11:14:32,041 - INFO - Skip CSV not listed in policy stations: C0UA60-2026-05-11.csv
+2026-09-07 11:14:32,041 - INFO - Skip CSV not listed in policy stations: C0UA70-2026-05-11.csv
+2026-09-07 11:14:32,041 - INFO - Skip CSV not listed in policy stations: C0UA80-2026-05-11.csv
+2026-09-07 11:14:32,041 - INFO - Skip CSV not listed in policy stations: C0UA90-2026-05-11.csv
+2026-09-07 11:14:32,041 - INFO - Skip CSV not listed in policy stations: C0UB00-2026-05-11.csv
+2026-09-07 11:14:32,051 - INFO - Skip CSV not listed in policy stations: C0UB10-2026-05-11.csv
+2026-09-07 11:14:32,051 - INFO - Skip CSV not listed in policy stations: C0UB20-2026-05-11.csv
+2026-09-07 11:14:32,051 - INFO - Skip CSV not listed in policy stations: C0UB60-2026-05-11.csv
+2026-09-07 11:14:32,051 - INFO - Skip CSV not listed in policy stations: C0UB70-2026-05-11.csv
+2026-09-07 11:14:32,051 - INFO - Skip CSV not listed in policy stations: C0UB80-2026-05-11.csv
+2026-09-07 11:14:32,051 - INFO - Skip CSV not listed in policy stations: C0UB90-2026-05-11.csv
+2026-09-07 11:14:32,051 - INFO - Skip CSV not listed in policy stations: C0V210-2026-05-11.csv
+2026-09-07 11:14:32,051 - INFO - Skip CSV not listed in policy stations: C0V350-2026-05-11.csv
+2026-09-07 11:14:32,051 - INFO - Skip CSV not listed in policy stations: C0V350-2026-07-09.csv
+2026-09-07 11:14:32,051 - INFO - Skip CSV not listed in policy stations: C0V350-2026-07-10.csv
+2026-09-07 11:14:32,051 - INFO - Skip CSV not listed in policy stations: C0V350-2026-07-11.csv
+2026-09-07 11:14:32,051 - INFO - Skip CSV not listed in policy stations: C0V360-2026-05-11.csv
+2026-09-07 11:14:32,051 - INFO - Skip CSV not listed in policy stations: C0V360-2026-07-09.csv
+2026-09-07 11:14:32,051 - INFO - Skip CSV not listed in policy stations: C0V360-2026-07-10.csv
+2026-09-07 11:14:32,051 - INFO - Skip CSV not listed in policy stations: C0V360-2026-07-11.csv
+2026-09-07 11:14:32,051 - INFO - Skip CSV not listed in policy stations: C0V370-2026-05-11.csv
+2026-09-07 11:14:32,051 - INFO - Skip CSV not listed in policy stations: C0V370-2026-07-09.csv
+2026-09-07 11:14:32,051 - INFO - Skip CSV not listed in policy stations: C0V370-2026-07-10.csv
+2026-09-07 11:14:32,051 - INFO - Skip CSV not listed in policy stations: C0V370-2026-07-11.csv
+2026-09-07 11:14:32,051 - INFO - Skip CSV not listed in policy stations: C0V400-2026-05-11.csv
+2026-09-07 11:14:32,051 - INFO - Skip CSV not listed in policy stations: C0V440-2026-05-11.csv
+2026-09-07 11:14:32,051 - INFO - Skip CSV not listed in policy stations: C0V440-2026-07-09.csv
+2026-09-07 11:14:32,051 - INFO - Skip CSV not listed in policy stations: C0V440-2026-07-10.csv
+2026-09-07 11:14:32,051 - INFO - Skip CSV not listed in policy stations: C0V440-2026-07-11.csv
+2026-09-07 11:14:32,051 - INFO - Skip CSV not listed in policy stations: C0V450-2026-05-11.csv
+2026-09-07 11:14:32,062 - INFO - Skip CSV not listed in policy stations: C0V490-2026-05-11.csv
+2026-09-07 11:14:32,062 - INFO - Skip CSV not listed in policy stations: C0V530-2026-05-11.csv
+2026-09-07 11:14:32,062 - INFO - Skip CSV not listed in policy stations: C0V610-2026-05-11.csv
+2026-09-07 11:14:32,062 - INFO - Skip CSV not listed in policy stations: C0V620-2026-05-11.csv
+2026-09-07 11:14:32,062 - INFO - Skip CSV not listed in policy stations: C0V630-2026-05-11.csv
+2026-09-07 11:14:32,062 - INFO - Skip CSV not listed in policy stations: C0V640-2026-05-11.csv
+2026-09-07 11:14:32,062 - INFO - Skip CSV not listed in policy stations: C0V650-2026-05-11.csv
+2026-09-07 11:14:32,062 - INFO - Skip CSV not listed in policy stations: C0V660-2026-05-11.csv
+2026-09-07 11:14:32,062 - INFO - Skip CSV not listed in policy stations: C0V680-2026-05-11.csv
+2026-09-07 11:14:32,062 - INFO - Skip CSV not listed in policy stations: C0V680-2026-07-09.csv
+2026-09-07 11:14:32,062 - INFO - Skip CSV not listed in policy stations: C0V680-2026-07-10.csv
+2026-09-07 11:14:32,062 - INFO - Skip CSV not listed in policy stations: C0V680-2026-07-11.csv
+2026-09-07 11:14:32,062 - INFO - Skip CSV not listed in policy stations: C0V690-2026-05-11.csv
+2026-09-07 11:14:32,062 - INFO - Skip CSV not listed in policy stations: C0V700-2026-05-11.csv
+2026-09-07 11:14:32,062 - INFO - Skip CSV not listed in policy stations: C0V710-2026-05-11.csv
+2026-09-07 11:14:32,062 - INFO - Skip CSV not listed in policy stations: C0V720-2026-05-11.csv
+2026-09-07 11:14:32,062 - INFO - Skip CSV not listed in policy stations: C0V730-2026-05-11.csv
+2026-09-07 11:14:32,062 - INFO - Skip CSV not listed in policy stations: C0V730-2026-07-09.csv
+2026-09-07 11:14:32,062 - INFO - Skip CSV not listed in policy stations: C0V730-2026-07-10.csv
+2026-09-07 11:14:32,062 - INFO - Skip CSV not listed in policy stations: C0V730-2026-07-11.csv
+2026-09-07 11:14:32,062 - INFO - Skip CSV not listed in policy stations: C0V740-2026-05-11.csv
+2026-09-07 11:14:32,062 - INFO - Skip CSV not listed in policy stations: C0V740-2026-07-09.csv
+2026-09-07 11:14:32,062 - INFO - Skip CSV not listed in policy stations: C0V740-2026-07-10.csv
+2026-09-07 11:14:32,062 - INFO - Skip CSV not listed in policy stations: C0V740-2026-07-11.csv
+2026-09-07 11:14:32,072 - INFO - Skip CSV not listed in policy stations: C0V750-2026-05-11.csv
+2026-09-07 11:14:32,072 - INFO - Skip CSV not listed in policy stations: C0V760-2026-05-11.csv
+2026-09-07 11:14:32,072 - INFO - Skip CSV not listed in policy stations: C0V760-2026-07-09.csv
+2026-09-07 11:14:32,072 - INFO - Skip CSV not listed in policy stations: C0V760-2026-07-10.csv
+2026-09-07 11:14:32,072 - INFO - Skip CSV not listed in policy stations: C0V760-2026-07-11.csv
+2026-09-07 11:14:32,072 - INFO - Skip CSV not listed in policy stations: C0V770-2026-05-11.csv
+2026-09-07 11:14:32,072 - INFO - Skip CSV not listed in policy stations: C0V770-2026-07-09.csv
+2026-09-07 11:14:32,072 - INFO - Skip CSV not listed in policy stations: C0V770-2026-07-10.csv
+2026-09-07 11:14:32,072 - INFO - Skip CSV not listed in policy stations: C0V770-2026-07-11.csv
+2026-09-07 11:14:32,072 - INFO - Skip CSV not listed in policy stations: C0V790-2026-05-11.csv
+2026-09-07 11:14:32,072 - INFO - Skip CSV not listed in policy stations: C0V790-2026-07-09.csv
+2026-09-07 11:14:32,072 - INFO - Skip CSV not listed in policy stations: C0V790-2026-07-10.csv
+2026-09-07 11:14:32,072 - INFO - Skip CSV not listed in policy stations: C0V790-2026-07-11.csv
+2026-09-07 11:14:32,072 - INFO - Skip CSV not listed in policy stations: C0V800-2026-05-11.csv
+2026-09-07 11:14:32,072 - INFO - Skip CSV not listed in policy stations: C0V800-2026-07-09.csv
+2026-09-07 11:14:32,072 - INFO - Skip CSV not listed in policy stations: C0V800-2026-07-10.csv
+2026-09-07 11:14:32,072 - INFO - Skip CSV not listed in policy stations: C0V800-2026-07-11.csv
+2026-09-07 11:14:32,072 - INFO - Skip CSV not listed in policy stations: C0V810-2026-05-11.csv
+2026-09-07 11:14:32,072 - INFO - Skip CSV not listed in policy stations: C0V840-2026-05-11.csv
+2026-09-07 11:14:32,072 - INFO - Skip CSV not listed in policy stations: C0V850-2026-05-11.csv
+2026-09-07 11:14:32,072 - INFO - Skip CSV not listed in policy stations: C0V860-2026-05-11.csv
+2026-09-07 11:14:32,072 - INFO - Skip CSV not listed in policy stations: C0V870-2026-05-11.csv
+2026-09-07 11:14:32,072 - INFO - Skip CSV not listed in policy stations: C0V880-2026-05-11.csv
+2026-09-07 11:14:32,072 - INFO - Skip CSV not listed in policy stations: C0V890-2026-05-11.csv
+2026-09-07 11:14:32,072 - INFO - Skip CSV not listed in policy stations: C0V900-2026-05-11.csv
+2026-09-07 11:14:32,072 - INFO - Skip CSV not listed in policy stations: C0V900-2026-07-09.csv
+2026-09-07 11:14:32,082 - INFO - Skip CSV not listed in policy stations: C0V900-2026-07-10.csv
+2026-09-07 11:14:32,083 - INFO - Skip CSV not listed in policy stations: C0V900-2026-07-11.csv
+2026-09-07 11:14:32,083 - INFO - Skip CSV not listed in policy stations: C0V910-2026-05-11.csv
+2026-09-07 11:14:32,083 - INFO - Skip CSV not listed in policy stations: C0V910-2026-07-09.csv
+2026-09-07 11:14:32,083 - INFO - Skip CSV not listed in policy stations: C0V910-2026-07-10.csv
+2026-09-07 11:14:32,083 - INFO - Skip CSV not listed in policy stations: C0V910-2026-07-11.csv
+2026-09-07 11:14:32,083 - INFO - Skip CSV not listed in policy stations: C0W110-2026-05-11.csv
+2026-09-07 11:14:32,083 - INFO - Skip CSV not listed in policy stations: C0W120-2026-05-11.csv
+2026-09-07 11:14:32,083 - INFO - Skip CSV not listed in policy stations: C0W140-2026-05-11.csv
+2026-09-07 11:14:32,083 - INFO - Skip CSV not listed in policy stations: C0W150-2026-05-11.csv
+2026-09-07 11:14:32,083 - INFO - Skip CSV not listed in policy stations: C0W160-2026-05-11.csv
+2026-09-07 11:14:32,083 - INFO - Skip CSV not listed in policy stations: C0W180-2026-05-11.csv
+2026-09-07 11:14:32,083 - INFO - Skip CSV not listed in policy stations: C0W190-2026-05-11.csv
+2026-09-07 11:14:32,083 - INFO - Skip CSV not listed in policy stations: C0W200-2026-05-11.csv
+2026-09-07 11:14:32,083 - INFO - Skip CSV not listed in policy stations: C0W220-2026-05-11.csv
+2026-09-07 11:14:32,083 - INFO - Skip CSV not listed in policy stations: C0W240-2026-05-11.csv
+2026-09-07 11:14:32,083 - INFO - Skip CSV not listed in policy stations: C0X050-2026-05-11.csv
+2026-09-07 11:14:32,083 - INFO - Skip CSV not listed in policy stations: C0X080-2026-05-11.csv
+2026-09-07 11:14:32,083 - INFO - Skip CSV not listed in policy stations: C0X100-2026-05-11.csv
+2026-09-07 11:14:32,083 - INFO - Skip CSV not listed in policy stations: C0X110-2026-05-11.csv
+2026-09-07 11:14:32,083 - INFO - Skip CSV not listed in policy stations: C0X120-2026-05-11.csv
+2026-09-07 11:14:32,083 - INFO - Skip CSV not listed in policy stations: C0X130-2026-05-11.csv
+2026-09-07 11:14:32,083 - INFO - Skip CSV not listed in policy stations: C0X140-2026-05-11.csv
+2026-09-07 11:14:32,083 - INFO - Skip CSV not listed in policy stations: C0X150-2026-05-11.csv
+2026-09-07 11:14:32,083 - INFO - Skip CSV not listed in policy stations: C0X160-2026-05-11.csv
+2026-09-07 11:14:32,083 - INFO - Skip CSV not listed in policy stations: C0X170-2026-05-11.csv
+2026-09-07 11:14:32,092 - INFO - Skip CSV not listed in policy stations: C0X180-2026-05-11.csv
+2026-09-07 11:14:32,092 - INFO - Skip CSV not listed in policy stations: C0X180-2026-07-09.csv
+2026-09-07 11:14:32,092 - INFO - Skip CSV not listed in policy stations: C0X180-2026-07-10.csv
+2026-09-07 11:14:32,092 - INFO - Skip CSV not listed in policy stations: C0X180-2026-07-11.csv
+2026-09-07 11:14:32,092 - INFO - Skip CSV not listed in policy stations: C0X190-2026-05-11.csv
+2026-09-07 11:14:32,096 - INFO - Skip CSV not listed in policy stations: C0X200-2026-07-09.csv
+2026-09-07 11:14:32,096 - INFO - Skip CSV not listed in policy stations: C0X200-2026-07-10.csv
+2026-09-07 11:14:32,096 - INFO - Skip CSV not listed in policy stations: C0X200-2026-07-11.csv
+2026-09-07 11:14:32,096 - INFO - Skip CSV not listed in policy stations: C0X210-2026-07-09.csv
+2026-09-07 11:14:32,096 - INFO - Skip CSV not listed in policy stations: C0X210-2026-07-10.csv
+2026-09-07 11:14:32,096 - INFO - Skip CSV not listed in policy stations: C0X210-2026-07-11.csv
+2026-09-07 11:14:32,096 - INFO - Skip CSV not listed in policy stations: C0X240-2026-07-09.csv
+2026-09-07 11:14:32,096 - INFO - Skip CSV not listed in policy stations: C0X240-2026-07-10.csv
+2026-09-07 11:14:32,096 - INFO - Skip CSV not listed in policy stations: C0X240-2026-07-11.csv
+2026-09-07 11:14:32,096 - INFO - Skip CSV not listed in policy stations: C0X300-2026-07-09.csv
+2026-09-07 11:14:32,096 - INFO - Skip CSV not listed in policy stations: C0X300-2026-07-10.csv
+2026-09-07 11:14:32,096 - INFO - Skip CSV not listed in policy stations: C0X300-2026-07-11.csv
+2026-09-07 11:14:32,096 - INFO - Skip CSV not listed in policy stations: C2A540-2026-05-11.csv
+2026-09-07 11:14:32,096 - INFO - Skip CSV not listed in policy stations: C2A560-2026-05-11.csv
+2026-09-07 11:14:32,096 - INFO - Skip CSV not listed in policy stations: C2A650-2026-05-11.csv
+2026-09-07 11:14:32,096 - INFO - Skip CSV not listed in policy stations: C2A660-2026-05-11.csv
+2026-09-07 11:14:32,096 - INFO - Skip CSV not listed in policy stations: C2A880-2026-05-11.csv
+2026-09-07 11:14:32,102 - INFO - Skip CSV not listed in policy stations: C2A920-2026-05-11.csv
+2026-09-07 11:14:32,102 - INFO - Skip CSV not listed in policy stations: C2AA10-2026-05-11.csv
+2026-09-07 11:14:32,102 - INFO - Skip CSV not listed in policy stations: C2AK30-2026-05-11.csv
+2026-09-07 11:14:32,102 - INFO - Skip CSV not listed in policy stations: C2AK40-2026-05-11.csv
+2026-09-07 11:14:32,104 - INFO - Skip CSV not listed in policy stations: C2C410-2026-05-11.csv
+2026-09-07 11:14:32,104 - INFO - Skip CSV not listed in policy stations: C2C480-2026-05-11.csv
+2026-09-07 11:14:32,106 - INFO - Skip CSV not listed in policy stations: C2C590-2026-05-11.csv
+2026-09-07 11:14:32,106 - INFO - Skip CSV not listed in policy stations: C2C810-2026-05-11.csv
+2026-09-07 11:14:32,108 - INFO - Skip CSV not listed in policy stations: C2C830-2026-05-11.csv
+2026-09-07 11:14:32,108 - INFO - Skip CSV not listed in policy stations: C2D480-2026-05-11.csv
+2026-09-07 11:14:32,108 - INFO - Skip CSV not listed in policy stations: C2D720-2026-05-11.csv
+2026-09-07 11:14:32,110 - INFO - Skip CSV not listed in policy stations: C2D730-2026-05-11.csv
+2026-09-07 11:14:32,112 - INFO - Skip CSV not listed in policy stations: C2D770-2026-05-11.csv
+2026-09-07 11:14:32,115 - INFO - Skip CSV not listed in policy stations: C2D790-2026-05-11.csv
+2026-09-07 11:14:32,117 - INFO - Skip CSV not listed in policy stations: C2E420-2026-05-11.csv
+2026-09-07 11:14:32,119 - INFO - Skip CSV not listed in policy stations: C2E430-2026-05-11.csv
+2026-09-07 11:14:32,119 - INFO - Skip CSV not listed in policy stations: C2E520-2026-05-11.csv
+2026-09-07 11:14:32,121 - INFO - Skip CSV not listed in policy stations: C2E540-2026-05-11.csv
+2026-09-07 11:14:32,121 - INFO - Skip CSV not listed in policy stations: C2E880-2026-05-11.csv
+2026-09-07 11:14:32,121 - INFO - Skip CSV not listed in policy stations: C2E970-2026-05-11.csv
+2026-09-07 11:14:32,124 - INFO - Skip CSV not listed in policy stations: C2E980-2026-05-11.csv
+2026-09-07 11:14:32,124 - INFO - Skip CSV not listed in policy stations: C2E990-2026-05-11.csv
+2026-09-07 11:14:32,124 - INFO - Skip CSV not listed in policy stations: C2EA10-2026-05-11.csv
+2026-09-07 11:14:32,124 - INFO - Skip CSV not listed in policy stations: C2F000-2026-05-11.csv
+2026-09-07 11:14:32,124 - INFO - Skip CSV not listed in policy stations: C2F860-2026-05-11.csv
+2026-09-07 11:14:32,124 - INFO - Skip CSV not listed in policy stations: C2F930-2026-05-11.csv
+2026-09-07 11:14:32,124 - INFO - Skip CSV not listed in policy stations: C2F990-2026-05-11.csv
+2026-09-07 11:14:32,124 - INFO - Skip CSV not listed in policy stations: C2FA00-2026-05-11.csv
+2026-09-07 11:14:32,124 - INFO - Skip CSV not listed in policy stations: C2FB50-2026-05-11.csv
+2026-09-07 11:14:32,124 - INFO - Skip CSV not listed in policy stations: C2H950-2026-07-09.csv
+2026-09-07 11:14:32,124 - INFO - Skip CSV not listed in policy stations: C2H950-2026-07-10.csv
+2026-09-07 11:14:32,124 - INFO - Skip CSV not listed in policy stations: C2H950-2026-07-11.csv
+2026-09-07 11:14:32,124 - INFO - Skip CSV not listed in policy stations: C2H9E0-2026-07-09.csv
+2026-09-07 11:14:32,124 - INFO - Skip CSV not listed in policy stations: C2H9E0-2026-07-10.csv
+2026-09-07 11:14:32,124 - INFO - Skip CSV not listed in policy stations: C2H9E0-2026-07-11.csv
+2026-09-07 11:14:32,124 - INFO - Skip CSV not listed in policy stations: C2H9F0-2026-07-09.csv
+2026-09-07 11:14:32,124 - INFO - Skip CSV not listed in policy stations: C2H9F0-2026-07-10.csv
+2026-09-07 11:14:32,124 - INFO - Skip CSV not listed in policy stations: C2H9F0-2026-07-11.csv
+2026-09-07 11:14:32,124 - INFO - Skip CSV not listed in policy stations: C2H9H0-2026-07-09.csv
+2026-09-07 11:14:32,133 - INFO - Skip CSV not listed in policy stations: C2H9H0-2026-07-10.csv
+2026-09-07 11:14:32,133 - INFO - Skip CSV not listed in policy stations: C2H9H0-2026-07-11.csv
+2026-09-07 11:14:32,133 - INFO - Skip CSV not listed in policy stations: C2H9S0-2026-07-09.csv
+2026-09-07 11:14:32,133 - INFO - Skip CSV not listed in policy stations: C2H9S0-2026-07-10.csv
+2026-09-07 11:14:32,133 - INFO - Skip CSV not listed in policy stations: C2H9S0-2026-07-11.csv
+2026-09-07 11:14:32,133 - INFO - Skip CSV not listed in policy stations: C2H9U0-2026-07-09.csv
+2026-09-07 11:14:32,133 - INFO - Skip CSV not listed in policy stations: C2H9U0-2026-07-10.csv
+2026-09-07 11:14:32,133 - INFO - Skip CSV not listed in policy stations: C2H9U0-2026-07-11.csv
+2026-09-07 11:14:32,133 - INFO - Skip CSV not listed in policy stations: C2I210-2026-07-09.csv
+2026-09-07 11:14:32,133 - INFO - Skip CSV not listed in policy stations: C2I210-2026-07-10.csv
+2026-09-07 11:14:32,133 - INFO - Skip CSV not listed in policy stations: C2I210-2026-07-11.csv
+2026-09-07 11:14:32,133 - INFO - Skip CSV not listed in policy stations: C2K620-2026-07-09.csv
+2026-09-07 11:14:32,133 - INFO - Skip CSV not listed in policy stations: C2K620-2026-07-10.csv
+2026-09-07 11:14:32,133 - INFO - Skip CSV not listed in policy stations: C2K620-2026-07-11.csv
+2026-09-07 11:14:32,133 - INFO - Skip CSV not listed in policy stations: C2K630-2026-07-09.csv
+2026-09-07 11:14:32,133 - INFO - Skip CSV not listed in policy stations: C2K630-2026-07-10.csv
+2026-09-07 11:14:32,133 - INFO - Skip CSV not listed in policy stations: C2K630-2026-07-11.csv
+2026-09-07 11:14:32,133 - INFO - Skip CSV not listed in policy stations: C2M410-2026-07-09.csv
+2026-09-07 11:14:32,133 - INFO - Skip CSV not listed in policy stations: C2M410-2026-07-10.csv
+2026-09-07 11:14:32,133 - INFO - Skip CSV not listed in policy stations: C2M410-2026-07-11.csv
+2026-09-07 11:14:32,133 - INFO - Skip CSV not listed in policy stations: C2M910-2026-07-09.csv
+2026-09-07 11:14:32,133 - INFO - Skip CSV not listed in policy stations: C2M910-2026-07-10.csv
+2026-09-07 11:14:32,133 - INFO - Skip CSV not listed in policy stations: C2M910-2026-07-11.csv
+2026-09-07 11:14:32,133 - INFO - Skip CSV not listed in policy stations: C2M920-2026-07-09.csv
+2026-09-07 11:14:32,133 - INFO - Skip CSV not listed in policy stations: C2M920-2026-07-10.csv
+2026-09-07 11:14:32,143 - INFO - Skip CSV not listed in policy stations: C2M920-2026-07-11.csv
+2026-09-07 11:14:32,143 - INFO - Skip CSV not listed in policy stations: C2M970-2026-07-09.csv
+2026-09-07 11:14:32,143 - INFO - Skip CSV not listed in policy stations: C2M970-2026-07-10.csv
+2026-09-07 11:14:32,145 - INFO - Skip CSV not listed in policy stations: C2M970-2026-07-11.csv
+2026-09-07 11:14:32,147 - INFO - Skip CSV not listed in policy stations: C2M980-2026-07-09.csv
+2026-09-07 11:14:32,147 - INFO - Skip CSV not listed in policy stations: C2M980-2026-07-10.csv
+2026-09-07 11:14:32,147 - INFO - Skip CSV not listed in policy stations: C2M980-2026-07-11.csv
+2026-09-07 11:14:32,147 - INFO - Skip CSV not listed in policy stations: C2M990-2026-07-09.csv
+2026-09-07 11:14:32,147 - INFO - Skip CSV not listed in policy stations: C2M990-2026-07-10.csv
+2026-09-07 11:14:32,147 - INFO - Skip CSV not listed in policy stations: C2M990-2026-07-11.csv
+2026-09-07 11:14:32,147 - INFO - Skip CSV not listed in policy stations: C2M9C0-2026-07-09.csv
+2026-09-07 11:14:32,147 - INFO - Skip CSV not listed in policy stations: C2M9C0-2026-07-10.csv
+2026-09-07 11:14:32,147 - INFO - Skip CSV not listed in policy stations: C2M9C0-2026-07-11.csv
+2026-09-07 11:14:32,147 - INFO - Skip CSV not listed in policy stations: C2M9D0-2026-07-09.csv
+2026-09-07 11:14:32,147 - INFO - Skip CSV not listed in policy stations: C2M9D0-2026-07-10.csv
+2026-09-07 11:14:32,147 - INFO - Skip CSV not listed in policy stations: C2M9D0-2026-07-11.csv
+2026-09-07 11:14:32,147 - INFO - Skip CSV not listed in policy stations: C2M9E0-2026-07-09.csv
+2026-09-07 11:14:32,147 - INFO - Skip CSV not listed in policy stations: C2M9E0-2026-07-10.csv
+2026-09-07 11:14:32,147 - INFO - Skip CSV not listed in policy stations: C2M9E0-2026-07-11.csv
+2026-09-07 11:14:32,153 - INFO - Skip CSV not listed in policy stations: C2M9F0-2026-07-09.csv
+2026-09-07 11:14:32,153 - INFO - Skip CSV not listed in policy stations: C2M9F0-2026-07-10.csv
+2026-09-07 11:14:32,153 - INFO - Skip CSV not listed in policy stations: C2M9F0-2026-07-11.csv
+2026-09-07 11:14:32,153 - INFO - Skip CSV not listed in policy stations: C2M9G0-2026-07-09.csv
+2026-09-07 11:14:32,153 - INFO - Skip CSV not listed in policy stations: C2M9G0-2026-07-10.csv
+2026-09-07 11:14:32,153 - INFO - Skip CSV not listed in policy stations: C2M9G0-2026-07-11.csv
+2026-09-07 11:14:32,153 - INFO - Skip CSV not listed in policy stations: C2R170-2026-07-09.csv
+2026-09-07 11:14:32,153 - INFO - Skip CSV not listed in policy stations: C2R170-2026-07-10.csv
+2026-09-07 11:14:32,153 - INFO - Skip CSV not listed in policy stations: C2R170-2026-07-11.csv
+2026-09-07 11:14:32,153 - INFO - Skip CSV not listed in policy stations: C2R240-2026-07-09.csv
+2026-09-07 11:14:32,153 - INFO - Skip CSV not listed in policy stations: C2R240-2026-07-10.csv
+2026-09-07 11:14:32,153 - INFO - Skip CSV not listed in policy stations: C2R240-2026-07-11.csv
+2026-09-07 11:14:32,153 - INFO - Skip CSV not listed in policy stations: C2R490-2026-07-09.csv
+2026-09-07 11:14:32,153 - INFO - Skip CSV not listed in policy stations: C2R490-2026-07-10.csv
+2026-09-07 11:14:32,153 - INFO - Skip CSV not listed in policy stations: C2R490-2026-07-11.csv
+2026-09-07 11:14:32,153 - INFO - Skip CSV not listed in policy stations: C2R550-2026-07-09.csv
+2026-09-07 11:14:32,153 - INFO - Skip CSV not listed in policy stations: C2R550-2026-07-10.csv
+2026-09-07 11:14:32,153 - INFO - Skip CSV not listed in policy stations: C2R550-2026-07-11.csv
+2026-09-07 11:14:32,153 - INFO - Skip CSV not listed in policy stations: C2R970-2026-07-09.csv
+2026-09-07 11:14:32,153 - INFO - Skip CSV not listed in policy stations: C2R970-2026-07-10.csv
+2026-09-07 11:14:32,153 - INFO - Skip CSV not listed in policy stations: C2R970-2026-07-11.csv
+2026-09-07 11:14:32,153 - INFO - Skip CSV not listed in policy stations: C2R980-2026-07-09.csv
+2026-09-07 11:14:32,153 - INFO - Skip CSV not listed in policy stations: C2R980-2026-07-10.csv
+2026-09-07 11:14:32,153 - INFO - Skip CSV not listed in policy stations: C2R980-2026-07-11.csv
+2026-09-07 11:14:32,153 - INFO - Skip CSV not listed in policy stations: C2RA10-2026-07-09.csv
+2026-09-07 11:14:32,164 - INFO - Skip CSV not listed in policy stations: C2RA10-2026-07-10.csv
+2026-09-07 11:14:32,164 - INFO - Skip CSV not listed in policy stations: C2RA10-2026-07-11.csv
+2026-09-07 11:14:32,164 - INFO - Skip CSV not listed in policy stations: C2S800-2026-07-09.csv
+2026-09-07 11:14:32,164 - INFO - Skip CSV not listed in policy stations: C2S800-2026-07-10.csv
+2026-09-07 11:14:32,164 - INFO - Skip CSV not listed in policy stations: C2S800-2026-07-11.csv
+2026-09-07 11:14:32,164 - INFO - Skip CSV not listed in policy stations: C2S890-2026-07-09.csv
+2026-09-07 11:14:32,164 - INFO - Skip CSV not listed in policy stations: C2S890-2026-07-10.csv
+2026-09-07 11:14:32,164 - INFO - Skip CSV not listed in policy stations: C2S890-2026-07-11.csv
+2026-09-07 11:14:32,164 - INFO - Skip CSV not listed in policy stations: C2S9A0-2026-07-09.csv
+2026-09-07 11:14:32,164 - INFO - Skip CSV not listed in policy stations: C2S9A0-2026-07-10.csv
+2026-09-07 11:14:32,164 - INFO - Skip CSV not listed in policy stations: C2S9A0-2026-07-11.csv
+2026-09-07 11:14:32,164 - INFO - Skip CSV not listed in policy stations: C2S9B0-2026-07-09.csv
+2026-09-07 11:14:32,164 - INFO - Skip CSV not listed in policy stations: C2S9B0-2026-07-10.csv
+2026-09-07 11:14:32,164 - INFO - Skip CSV not listed in policy stations: C2S9B0-2026-07-11.csv
+2026-09-07 11:14:32,164 - INFO - Skip CSV not listed in policy stations: C2SA40-2026-07-09.csv
+2026-09-07 11:14:32,164 - INFO - Skip CSV not listed in policy stations: C2SA40-2026-07-10.csv
+2026-09-07 11:14:32,164 - INFO - Skip CSV not listed in policy stations: C2SA40-2026-07-11.csv
+2026-09-07 11:14:32,164 - INFO - Skip CSV not listed in policy stations: C2SD60-2026-07-09.csv
+2026-09-07 11:14:32,164 - INFO - Skip CSV not listed in policy stations: C2SD60-2026-07-10.csv
+2026-09-07 11:14:32,164 - INFO - Skip CSV not listed in policy stations: C2SD60-2026-07-11.csv
+2026-09-07 11:14:32,164 - INFO - Skip CSV not listed in policy stations: C2SD70-2026-07-09.csv
+2026-09-07 11:14:32,164 - INFO - Skip CSV not listed in policy stations: C2SD70-2026-07-10.csv
+2026-09-07 11:14:32,164 - INFO - Skip CSV not listed in policy stations: C2SD70-2026-07-11.csv
+2026-09-07 11:14:32,164 - INFO - Skip CSV not listed in policy stations: C2TB30-2026-07-09.csv
+2026-09-07 11:14:32,174 - INFO - Skip CSV not listed in policy stations: C2TB30-2026-07-10.csv
+2026-09-07 11:14:32,174 - INFO - Skip CSV not listed in policy stations: C2TB30-2026-07-11.csv
+2026-09-07 11:14:32,174 - INFO - Skip CSV not listed in policy stations: C2V260-2026-07-09.csv
+2026-09-07 11:14:32,174 - INFO - Skip CSV not listed in policy stations: C2V260-2026-07-10.csv
+2026-09-07 11:14:32,174 - INFO - Skip CSV not listed in policy stations: C2V260-2026-07-11.csv
+2026-09-07 11:14:32,174 - INFO - Skip CSV not listed in policy stations: C2V310-2026-07-09.csv
+2026-09-07 11:14:32,174 - INFO - Skip CSV not listed in policy stations: C2V310-2026-07-10.csv
+2026-09-07 11:14:32,174 - INFO - Skip CSV not listed in policy stations: C2V310-2026-07-11.csv
+2026-09-07 11:14:32,174 - INFO - Skip CSV not listed in policy stations: C2V570-2026-07-09.csv
+2026-09-07 11:14:32,174 - INFO - Skip CSV not listed in policy stations: C2V570-2026-07-10.csv
+2026-09-07 11:14:32,174 - INFO - Skip CSV not listed in policy stations: C2V570-2026-07-11.csv
+2026-09-07 11:14:32,174 - INFO - Skip CSV not listed in policy stations: C2V580-2026-07-09.csv
+2026-09-07 11:14:32,174 - INFO - Skip CSV not listed in policy stations: C2V580-2026-07-10.csv
+2026-09-07 11:14:32,174 - INFO - Skip CSV not listed in policy stations: C2V580-2026-07-11.csv
+2026-09-07 11:14:32,174 - INFO - Skip CSV not listed in policy stations: C2V920-2026-07-09.csv
+2026-09-07 11:14:32,174 - INFO - Skip CSV not listed in policy stations: C2V920-2026-07-10.csv
+2026-09-07 11:14:32,174 - INFO - Skip CSV not listed in policy stations: C2V920-2026-07-11.csv
+2026-09-07 11:14:32,174 - INFO - Skip CSV not listed in policy stations: CAL110-2026-07-09.csv
+2026-09-07 11:14:32,174 - INFO - Skip CSV not listed in policy stations: CAL110-2026-07-10.csv
+2026-09-07 11:14:32,174 - INFO - Skip CSV not listed in policy stations: CAL110-2026-07-11.csv
+2026-09-07 11:14:32,174 - INFO - Skip CSV not listed in policy stations: E2P980-2026-07-09.csv
+2026-09-07 11:14:32,174 - INFO - Skip CSV not listed in policy stations: E2P980-2026-07-10.csv
+2026-09-07 11:14:32,174 - INFO - Skip CSV not listed in policy stations: E2P980-2026-07-11.csv
+2026-09-07 11:14:32,174 - INFO - Skip CSV not listed in policy stations: E2P990-2026-07-09.csv
+2026-09-07 11:14:32,174 - INFO - Skip CSV not listed in policy stations: E2P990-2026-07-10.csv
+2026-09-07 11:14:32,184 - INFO - Skip CSV not listed in policy stations: E2P990-2026-07-11.csv
+2026-09-07 11:14:32,184 - INFO - Skip CSV not listed in policy stations: G2L020-2026-07-09.csv
+2026-09-07 11:14:32,184 - INFO - Skip CSV not listed in policy stations: G2L020-2026-07-10.csv
+2026-09-07 11:14:32,184 - INFO - Skip CSV not listed in policy stations: G2L020-2026-07-11.csv
+2026-09-07 11:14:32,184 - INFO - Skip CSV not listed in policy stations: G2M350-2026-07-09.csv
+2026-09-07 11:14:32,184 - INFO - Skip CSV not listed in policy stations: G2M350-2026-07-10.csv
+2026-09-07 11:14:32,184 - INFO - Skip CSV not listed in policy stations: G2M350-2026-07-11.csv
+2026-09-07 11:14:32,184 - INFO - Skip CSV not listed in policy stations: G2P820-2026-07-09.csv
+2026-09-07 11:14:32,184 - INFO - Skip CSV not listed in policy stations: G2P820-2026-07-10.csv
+2026-09-07 11:14:32,184 - INFO - Skip CSV not listed in policy stations: G2P820-2026-07-11.csv
+2026-09-07 11:14:32,184 - INFO - Skip CSV not listed in policy stations: U2HA40-2026-05-10.csv
+2026-09-07 11:14:32,184 - INFO - 根據日期範圍篩選: 2026-07-10-01 至 2026-07-11-24
+2026-09-07 11:14:32,184 - INFO - 過濾後 24 個CSV檔案
+2026-09-07 11:14:32,184 - INFO - 正在處理: C0D540-2026-07-10.csv
+2026-09-07 11:14:32,196 - INFO - 完成: C0D540-2026-07-10.csv - 觀測站: C0D540 - WSGust 欄位索引: 6
+2026-09-07 11:14:32,196 - INFO - 正在處理: C0D540-2026-07-11.csv
+2026-09-07 11:14:32,205 - INFO - 完成: C0D540-2026-07-11.csv - 觀測站: C0D540 - WSGust 欄位索引: 6
+2026-09-07 11:14:32,205 - INFO - 正在處理: C0D580-2026-07-10.csv
+2026-09-07 11:14:32,215 - INFO - 完成: C0D580-2026-07-10.csv - 觀測站: C0D580 - WSGust 欄位索引: 6
+2026-09-07 11:14:32,215 - INFO - 正在處理: C0D580-2026-07-11.csv
+2026-09-07 11:14:32,225 - INFO - 完成: C0D580-2026-07-11.csv - 觀測站: C0D580 - WSGust 欄位索引: 6
+2026-09-07 11:14:32,225 - INFO - 正在處理: C0F0B0-2026-07-10.csv
+2026-09-07 11:14:32,225 - INFO - 完成: C0F0B0-2026-07-10.csv - 觀測站: C0F0B0 - WSGust 欄位索引: 6
+2026-09-07 11:14:32,225 - INFO - 正在處理: C0F0B0-2026-07-11.csv
+2026-09-07 11:14:32,235 - INFO - 完成: C0F0B0-2026-07-11.csv - 觀測站: C0F0B0 - WSGust 欄位索引: 6
+2026-09-07 11:14:32,235 - INFO - 正在處理: C0F850-2026-07-10.csv
+2026-09-07 11:14:32,245 - INFO - 完成: C0F850-2026-07-10.csv - 觀測站: C0F850 - WSGust 欄位索引: 6
+2026-09-07 11:14:32,245 - INFO - 正在處理: C0F850-2026-07-11.csv
+2026-09-07 11:14:32,257 - INFO - 完成: C0F850-2026-07-11.csv - 觀測站: C0F850 - WSGust 欄位索引: 6
+2026-09-07 11:14:32,257 - INFO - 正在處理: C0F9N0-2026-07-10.csv
+2026-09-07 11:14:32,265 - INFO - 完成: C0F9N0-2026-07-10.csv - 觀測站: C0F9N0 - WSGust 欄位索引: 6
+2026-09-07 11:14:32,265 - INFO - 正在處理: C0F9N0-2026-07-11.csv
+2026-09-07 11:14:32,276 - INFO - 完成: C0F9N0-2026-07-11.csv - 觀測站: C0F9N0 - WSGust 欄位索引: 6
+2026-09-07 11:14:32,276 - INFO - 正在處理: C0FA50-2026-07-10.csv
+2026-09-07 11:14:32,276 - INFO - 完成: C0FA50-2026-07-10.csv - 觀測站: C0FA50 - WSGust 欄位索引: 6
+2026-09-07 11:14:32,286 - INFO - 正在處理: C0FA50-2026-07-11.csv
+2026-09-07 11:14:32,286 - INFO - 完成: C0FA50-2026-07-11.csv - 觀測站: C0FA50 - WSGust 欄位索引: 6
+2026-09-07 11:14:32,286 - INFO - 正在處理: C2D430-2026-07-10.csv
+2026-09-07 11:14:32,296 - INFO - 完成: C2D430-2026-07-10.csv - 觀測站: C2D430 - WSGust 欄位索引: 8
+2026-09-07 11:14:32,296 - INFO - 正在處理: C2D430-2026-07-11.csv
+2026-09-07 11:14:32,306 - INFO - 完成: C2D430-2026-07-11.csv - 觀測站: C2D430 - WSGust 欄位索引: 8
+2026-09-07 11:14:32,306 - INFO - 正在處理: C2F9A0-2026-07-10.csv
+2026-09-07 11:14:32,322 - INFO - 完成: C2F9A0-2026-07-10.csv - 觀測站: C2F9A0 - WSGust 欄位索引: 8
+2026-09-07 11:14:32,322 - INFO - 正在處理: C2F9A0-2026-07-11.csv
+2026-09-07 11:14:32,327 - INFO - 完成: C2F9A0-2026-07-11.csv - 觀測站: C2F9A0 - WSGust 欄位索引: 8
+2026-09-07 11:14:32,333 - INFO - 正在處理: C2FB60-2026-07-10.csv
+2026-09-07 11:14:32,341 - INFO - 完成: C2FB60-2026-07-10.csv - 觀測站: C2FB60 - WSGust 欄位索引: 8
+2026-09-07 11:14:32,341 - INFO - 正在處理: C2FB60-2026-07-11.csv
+2026-09-07 11:14:32,358 - INFO - 完成: C2FB60-2026-07-11.csv - 觀測站: C2FB60 - WSGust 欄位索引: 8
+2026-09-07 11:14:32,358 - INFO - 正在處理: C2H9D0-2026-07-10.csv
+2026-09-07 11:14:32,374 - INFO - 完成: C2H9D0-2026-07-10.csv - 觀測站: C2H9D0 - WSGust 欄位索引: 8
+2026-09-07 11:14:32,374 - INFO - 正在處理: C2H9D0-2026-07-11.csv
+2026-09-07 11:14:32,387 - INFO - 完成: C2H9D0-2026-07-11.csv - 觀測站: C2H9D0 - WSGust 欄位索引: 8
+2026-09-07 11:14:32,387 - INFO - 正在處理: G2F820-2026-07-10.csv
+2026-09-07 11:14:32,402 - INFO - 完成: G2F820-2026-07-10.csv - 觀測站: G2F820 - WSGust 欄位索引: 8
+2026-09-07 11:14:32,402 - INFO - 正在處理: G2F820-2026-07-11.csv
+2026-09-07 11:14:32,417 - INFO - 完成: G2F820-2026-07-11.csv - 觀測站: G2F820 - WSGust 欄位索引: 8
+2026-09-07 11:14:32,417 - INFO - 正在處理: K2F750-2026-07-10.csv
+2026-09-07 11:14:32,433 - INFO - 完成: K2F750-2026-07-10.csv - 觀測站: K2F750 - WSGust 欄位索引: 8
+2026-09-07 11:14:32,433 - INFO - 正在處理: K2F750-2026-07-11.csv
+2026-09-07 11:14:32,447 - INFO - 完成: K2F750-2026-07-11.csv - 觀測站: K2F750 - WSGust 欄位索引: 8
+2026-09-07 11:14:32,447 - INFO - 提取到 12 個觀測站
+2026-09-07 11:14:32,447 - INFO - 提取到 48 個時間戳記錄
+2026-09-07 11:14:32,512 - INFO - Excel檔案已保存: C:\Python\P0019-WSGust\OUTPUT\merged_WSGust.xlsx
+2026-09-07 11:14:32,512 - INFO - ==================================================
+2026-09-07 11:14:32,514 - INFO - 合併完成!
+2026-09-07 11:14:32,514 - INFO - 觀測站數: 12
+2026-09-07 11:14:32,514 - INFO - 時間戳數: 48
+2026-09-07 11:14:32,516 - INFO - 輸出檔案: C:\Python\P0019-WSGust\OUTPUT\merged_WSGust.xlsx
+2026-09-07 11:14:32,516 - INFO - ==================================================
+2026-09-07 11:14:32,516 - INFO - 執行成功
+2026-09-07 11:14:32,847 - INFO - 保單 0326EBW0000001: 最大風速=8.5, 日期時間=2026-07-11-05, 測站=C2D430, 賠付比例=0, 預估理賠金額=0.0
+2026-09-07 11:14:32,847 - INFO - WSGust LOG: c:\Python\P0019-WSGust\LOG\0326EBW0000001-WSGust-2026-09-07-11-14.txt
+2026-09-07 11:14:32,860 - INFO - 保單 0426EBW0000001: 最大風速=20.6, 日期時間=2026-07-11-08, 測站=C0F0B0, 賠付比例=5, 預估理賠金額=3696.25
+2026-09-07 11:14:32,863 - INFO - WSGust LOG: c:\Python\P0019-WSGust\LOG\0426EBW0000001-WSGust-2026-09-07-11-14.txt
+2026-09-07 11:14:32,872 - INFO - 保單 0426EBW0000002: 最大風速=15.1, 日期時間=2026-07-11-08, 測站=C0FA50, 賠付比例=2, 預估理賠金額=800.8
+2026-09-07 11:14:32,872 - INFO - WSGust LOG: c:\Python\P0019-WSGust\LOG\0426EBW0000002-WSGust-2026-09-07-11-14.txt
+2026-09-07 11:14:32,901 - INFO - 保單 0426EBW0000003: 最大風速=16.3, 日期時間=2026-07-11-10, 測站=C2F9A0, 賠付比例=2, 預估理賠金額=6174.6
+2026-09-07 11:14:32,902 - INFO - WSGust LOG: c:\Python\P0019-WSGust\LOG\0426EBW0000003-WSGust-2026-09-07-11-14.txt
+2026-09-07 11:14:32,915 - INFO - 保單 0426EBW0000004: 最大風速=16.3, 日期時間=2026-07-11-10, 測站=C2F9A0, 賠付比例=2, 預估理賠金額=5345.5
+2026-09-07 11:14:32,916 - INFO - WSGust LOG: c:\Python\P0019-WSGust\LOG\0426EBW0000004-WSGust-2026-09-07-11-14.txt
+2026-09-07 11:14:33,501 - INFO - 已清空保單 Excel 第 2 列以下的 I 至 O 欄舊資料
+2026-09-07 11:14:34,127 - INFO - 已更新保單觀測站檔案: C:\Python\P0019-WSGust\香蕉參數險_保單觀測站資訊.xlsx
